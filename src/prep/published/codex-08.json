@@ -751,7 +751,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Constrained quadratic lagrange geometry",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Tối thiểu hóa ∥x∥² dưới điều kiện aᵀx=1 với a≠0. Hướng của nghiệm tối ưu so với a là gì?",
@@ -785,7 +785,7 @@
         "bank-group:math",
         "Constrained quadratic lagrange geometry"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -793,15 +793,15 @@
         "locator": "batch-08/a/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "3d9d161554d5c9c7",
       "semanticFingerprint": "36b02b1d88fc4e0e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.793Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -1330,12 +1330,12 @@
       "id": "ai20k-codex-08-bp-10",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Moving iterator exactly exhausting deque",
+      "subtopic": "Deque endpoint operations",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "code-output",
       "question": "Đoạn mã dưới đây in phần tử nào?",
-      "codeSnippet": "d = deque([2])\nd.appendleft(1)\nprint(d.pop())",
+      "codeSnippet": "from collections import deque\n\nd = deque([2])\nd.appendleft(1)\nprint(d.pop())",
       "options": [
         {
           "key": "A",
@@ -1363,7 +1363,7 @@
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Moving iterator exactly exhausting deque"
+        "Deque endpoint operations"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -1373,15 +1373,19 @@
         "locator": "batch-08/bp/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "fa39254c9a0c6697",
-      "semanticFingerprint": "e106d21a407fd73b",
+      "contentHash": "db9e946a5ad134f9",
+      "semanticFingerprint": "b1467e8518ae7a2b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.794Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Import deque từ collections để snippet chạy độc lập."
+      },
+      "check": {
+        "kind": "python-output",
+        "language": "python"
       }
     },
     {
@@ -1795,10 +1799,10 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Code audit off by one at upper limit",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Cần duyệt đúng indices 0..len(xs)−1. Loop while i <= len(xs) và truy cập xs[i] lúc cuối lỗi. Guard đúng là gì?",
+      "question": "Với danh sách xs không đổi, i bắt đầu từ 0 và tăng 1 sau mỗi lần đọc xs[i]. Điều kiện while nào duyệt đúng mọi phần tử mà không truy cập ngoài danh sách?",
       "codeSnippet": "",
       "options": [
         {
@@ -1811,25 +1815,25 @@
         },
         {
           "key": "C",
-          "text": "i >= 0 mà không có cận trên"
+          "text": "i >= 0"
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Chỉ số bằng len nằm ngoài mảng.",
+      "explanation": "Các chỉ số hợp lệ là 0 đến len(xs)−1. Điều kiện cũng bỏ qua thân vòng lặp nếu xs rỗng.",
       "optionExplanations": {
-        "A": "Chỉ số bằng len nằm ngoài mảng.",
+        "A": "Các chỉ số hợp lệ là 0 đến len(xs)−1. Điều kiện cũng bỏ qua thân vòng lặp nếu xs rỗng.",
         "B": "Cho thêm chỉ số ngoài miền.",
         "C": "Mọi i không âm vẫn có thể vượt cuối mảng."
       },
-      "takeaways": "Chỉ số bằng len nằm ngoài mảng.",
+      "takeaways": "Các chỉ số hợp lệ là 0 đến len(xs)−1. Điều kiện cũng bỏ qua thân vòng lặp nếu xs rỗng.",
       "hints": [],
       "tags": [
         "bank-group:programming",
         "Code audit off by one at upper limit"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1837,15 +1841,15 @@
         "locator": "batch-08/bp/18"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "d637566280694785",
-      "semanticFingerprint": "f4bc4a2ec3855953",
+      "contentHash": "f3fd6896a8e9b428",
+      "semanticFingerprint": "f6af5a674bd16eda",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.795Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu điểm bắt đầu và bước tăng của chỉ số. Hiệu chỉnh độ khó."
       }
     },
     {
@@ -1857,19 +1861,19 @@
       "targetTrack": "Foundation",
       "questionType": "code-output",
       "question": "Đoạn bên dưới cho kết quả nào?",
-      "codeSnippet": "a = np.array([10, 20, 30, 40, 50])\nprint(a[[4, 0, 4]])",
+      "codeSnippet": "import numpy as np\n\na = np.array([10, 20, 30, 40, 50])\nprint(a[[4, 0, 4]].tolist())",
       "options": [
         {
           "key": "A",
-          "text": "[50,10,50]"
+          "text": "[50, 10, 50]"
         },
         {
           "key": "B",
-          "text": "[10,50]"
+          "text": "[10, 50]"
         },
         {
           "key": "C",
-          "text": "[10,30,50]"
+          "text": "[10, 30, 50]"
         }
       ],
       "correctAnswers": [
@@ -1895,15 +1899,15 @@
         "locator": "batch-08/bd/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "b6934d3c0e8b25f3",
-      "semanticFingerprint": "d5282d6fb192199b",
+      "contentHash": "130bd5f596b7c8a9",
+      "semanticFingerprint": "2289902804c9f96c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.795Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Bổ sung import NumPy và đối chiếu kết quả chạy."
       }
     },
     {

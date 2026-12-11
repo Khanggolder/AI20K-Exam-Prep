@@ -172,12 +172,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Các yêu cầu thành công độc lập với xác suất cố định. Cần mô hình số lần thử tính đến khi có thành công thứ 4. Chọn phân phối phù hợp.",
+      "question": "Các yêu cầu thành công độc lập với xác suất cố định p, 0<p<1. Cần mô hình số lần thử tính đến khi có thành công thứ 4. Chọn phân phối phù hợp.",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Negative binomial với tham số số thành công r=4"
+          "text": "Negative binomial với r=4, theo quy ước đếm tổng số lần thử."
         },
         {
           "key": "B",
@@ -191,13 +191,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Dừng theo số thành công, số lượt thử là biến ngẫu nhiên.",
+      "explanation": "Số lần thử để đạt thành công thứ tư là số thất bại trước đó cộng 4. Cả hai quy ước đếm xuất hiện trong tài liệu về negative binomial.",
       "optionExplanations": {
-        "A": "Dừng theo số thành công, số lượt thử là biến ngẫu nhiên.",
+        "A": "Số lần thử để đạt thành công thứ tư là số thất bại trước đó cộng 4. Cả hai quy ước đếm xuất hiện trong tài liệu về negative binomial.",
         "B": "Binomial cố định số lần thử và đếm số lần thành công.",
         "C": "Geometric mô hình r=1 nên đánh mất điều kiện thành công thứ 4."
       },
-      "takeaways": "Dừng theo số thành công, số lượt thử là biến ngẫu nhiên.",
+      "takeaways": "Số lần thử để đạt thành công thứ tư là số thất bại trước đó cộng 4. Cả hai quy ước đếm xuất hiện trong tài liệu về negative binomial.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -211,15 +211,15 @@
         "locator": "batch-02/a/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "8d057401774a17b2",
-      "semanticFingerprint": "03a958f09b8084f6",
+      "contentHash": "368e366a19c524d1",
+      "semanticFingerprint": "3c046806c8cc6a2e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.063Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu tham số hóa theo tổng lượt thử thay vì số thất bại."
       }
     },
     {
@@ -230,7 +230,7 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Chọn ngẫu nhiên 80 hồ sơ không hoàn lại từ đúng 100 hồ sơ. Nếu dùng công thức standard error cho mẫu i.i.d. từ tổng thể rất lớn, sai lệch thường theo hướng nào?",
+      "question": "Chọn ngẫu nhiên đơn 80 hồ sơ không hoàn lại từ đúng 100 hồ sơ. Một chỉ số có phương sai tổng thể dương. Nếu tính standard error của trung bình mẫu bằng công thức lấy mẫu có hoàn lại, kết quả so với standard error đúng sẽ thế nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -269,15 +269,15 @@
         "locator": "batch-02/a/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "3bc15917cb434e22",
-      "semanticFingerprint": "c2c0e23f1c643850",
+      "contentHash": "2cbfbb9214af50ac",
+      "semanticFingerprint": "30febd99cd31f9e6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.063Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Xác định thống kê và tổng thể có phương sai dương."
       }
     },
     {
@@ -391,7 +391,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Cùng 50 câu hỏi, người đánh giá đánh dấu model A hoặc B đúng/sai. Bạn so sánh tỷ lệ đúng có chênh lệch hệ thống không. Kiểm định thích hợp với các cặp nhị phân là gì?",
+      "question": "Chọn 50 câu hỏi độc lập. Trên mỗi câu, ghi một cặp kết quả đúng/sai, một kết quả cho model A và một cho B. Kiểm định nào phù hợp để so sánh hai tỷ lệ đúng được ghép cặp?",
       "codeSnippet": "",
       "options": [
         {
@@ -430,15 +430,15 @@
         "locator": "batch-02/a/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "d3f44d810b4313bf",
-      "semanticFingerprint": "a10562c48d2a747c",
+      "contentHash": "03306e09fc6d9c4e",
+      "semanticFingerprint": "44f843adcca508e7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.063Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Xác định đơn vị ghép cặp trong kiểm định McNemar."
       }
     },
     {
@@ -987,7 +987,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Lagrange multiplier intuition",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Tại nghiệm tối ưu khả vi dưới một ràng buộc đẳng thức g(x)=0 với ∇g khác 0, quan hệ gradient bậc nhất cần có là gì?",
@@ -1021,7 +1021,7 @@
         "bank-group:math",
         "Lagrange multiplier intuition"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1029,15 +1029,15 @@
         "locator": "batch-02/a/19"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "e7b0a45d408e1af8",
       "semanticFingerprint": "720a7bbb4de1b614",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.064Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -1767,7 +1767,7 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Một coroutine giữ lease trong khi await. Task có thể bị cancel giữa chừng. Cấu trúc nào hoàn trả lease theo đường control-flow thông thường và vẫn cho cancellation lan ra?",
+      "question": "Một coroutine đã lấy lease, đang dùng lease trong khi await, và có thể bị hủy. Hàm release lease đồng bộ. Cấu trúc nào bảo đảm gọi release khi thoát qua đường xử lý bình thường của Python và vẫn truyền cancellation ra ngoài?",
       "codeSnippet": "",
       "options": [
         {
@@ -1806,15 +1806,15 @@
         "locator": "batch-02/bp/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f00d1494486b7524",
-      "semanticFingerprint": "a1f7ff035030bade",
+      "contentHash": "dc20dfb7ee4bf8d9",
+      "semanticFingerprint": "055d31f291253127",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.065Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ lease đã lấy và cleanup đồng bộ khi task bị hủy."
       }
     },
     {
@@ -1999,7 +1999,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Hàm đếm đường đi từ ô (r,c) có thêm giới hạn số lần được vượt ô cấm còn lại k. Memo chỉ theo (r,c) cho đáp án sai. Điều chỉnh gì?",
+      "question": "Đếm số đường đến một ô đích trên lưới, mỗi bước chỉ đi phải hoặc xuống. Khi bước vào ô cấm, giảm ngân sách k đi 1; nếu k=0 thì không được vào ô cấm. Memo chỉ theo vị trí (r,c) cho kết quả sai. Cần sửa khóa memo thế nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -2038,15 +2038,15 @@
         "locator": "batch-02/bp/17"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7200e5bc839f9e8e",
-      "semanticFingerprint": "ed3472c68c346bca",
+      "contentHash": "fbc0c10bc279a82f",
+      "semanticFingerprint": "f5ac1e8e70233f68",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.065Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu quy tắc di chuyển làm bài toán phụ thuộc đúng vào (r,c,k)."
       }
     },
     {
@@ -2170,7 +2170,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Reservoir sampling",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Stream dài chưa biết n. Muốn giữ một mẫu đều trên tất cả mục đã thấy và chỉ giữ một item. Khi mục thứ t đến, cập nhật thế nào?",
@@ -2192,19 +2192,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Mục cũ giữ lại với (t−1)/t, nhân xác suất cũ 1/(t−1) thành 1/t.",
+      "explanation": "Tại t=1, giữ mục đầu với xác suất 1. Khi t>1, xác suất giữ một mục cũ là 1/(t−1) × (t−1)/t = 1/t. Mục mới cũng có xác suất 1/t.",
       "optionExplanations": {
-        "A": "Mục cũ giữ lại với (t−1)/t, nhân xác suất cũ 1/(t−1) thành 1/t.",
+        "A": "Tại t=1, giữ mục đầu với xác suất 1. Khi t>1, xác suất giữ một mục cũ là 1/(t−1) × (t−1)/t = 1/t. Mục mới cũng có xác suất 1/t.",
         "B": "Sau cùng chỉ giữ mục cuối với xác suất 1.",
         "C": "Mục gần cuối được thiên vị."
       },
-      "takeaways": "Mục cũ giữ lại với (t−1)/t, nhân xác suất cũ 1/(t−1) thành 1/t.",
+      "takeaways": "Tại t=1, giữ mục đầu với xác suất 1. Khi t>1, xác suất giữ một mục cũ là 1/(t−1) × (t−1)/t = 1/t. Mục mới cũng có xác suất 1/t.",
       "hints": [],
       "tags": [
         "bank-group:programming",
         "Reservoir sampling"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2212,15 +2212,15 @@
         "locator": "batch-02/bp/20"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 3,
       "validationStatus": "Approved",
       "contentHash": "a8fcafd39b1a4327",
       "semanticFingerprint": "a03a761848cfa28d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.065Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -2405,8 +2405,8 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "code-output",
-      "question": "X là matrix 2×3 như snippet. Kết quả np.argmax(X, axis=1) là gì?",
-      "codeSnippet": "X = np.array([[2, 9, 1], [8, 0, 4]])",
+      "question": "X là ndarray 2×3 như snippet. Kết quả np.argmax(X, axis=1) là gì?",
+      "codeSnippet": "import numpy as np\n\nX = np.array([[2, 9, 1], [8, 0, 4]])",
       "options": [
         {
           "key": "A",
@@ -2444,15 +2444,15 @@
         "locator": "batch-02/bd/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "99952c554ae5ff6c",
-      "semanticFingerprint": "bde88495b934863a",
+      "contentHash": "44ea593ff605f104",
+      "semanticFingerprint": "a65c09116e1fe01a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.065Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Bổ sung import NumPy và đối chiếu kết quả chạy."
       }
     },
     {
@@ -2927,7 +2927,7 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "numerical",
-      "question": "Bảng samples có id 2 với value NULL. SELECT COALESCE(value, 99) FROM samples WHERE id = 2 trả bao nhiêu?",
+      "question": "Trong bảng samples, id là khóa chính và dòng id=2 có value NULL. SELECT COALESCE(value, 99) FROM samples WHERE id = 2 trả bao nhiêu?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
@@ -2949,7 +2949,7 @@
         "locator": "batch-02/bd/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "sql-fixture",
@@ -2960,13 +2960,13 @@
           ]
         ]
       },
-      "contentHash": "3303cf8f0df0858d",
-      "semanticFingerprint": "dd2dbcde4def1450",
+      "contentHash": "9fea2c71a6459548",
+      "semanticFingerprint": "56926f0af0f2a089",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.066Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu kết quả truy vấn trên fixture SQLite của bank:review."
+        "notes": "Chỉ rõ id là khóa duy nhất cho truy vấn trả một giá trị."
       }
     },
     {
@@ -2977,7 +2977,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Trong SQL, điều kiện nào chọn đúng các dòng mà status thiếu vì NULL?",
+      "question": "Trong SQLite, điều kiện nào chọn đúng các dòng mà status thiếu vì NULL?",
       "codeSnippet": "",
       "options": [
         {
@@ -3000,7 +3000,7 @@
       "optionExplanations": {
         "A": "IS NULL là phép kiểm tra tường minh cho NULL.",
         "B": "Cho UNKNOWN theo SQL three-valued logic, WHERE không giữ UNKNOWN.",
-        "C": "Chuỗi rỗng không tương đương NULL trong hệ quản trị đang xét thông thường."
+        "C": "SQLite phân biệt chuỗi rỗng với NULL. Điều kiện này chỉ giữ hàng chứa chuỗi rỗng."
       },
       "takeaways": "IS NULL là phép kiểm tra tường minh cho NULL.",
       "hints": [],
@@ -3016,15 +3016,15 @@
         "locator": "batch-02/bd/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "1422078590bf456f",
-      "semanticFingerprint": "2be028d09285f7bb",
+      "contentHash": "5f466ad2870b4a57",
+      "semanticFingerprint": "ae6eff0e9dd64271",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.132Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định dialect SQLite để tách chuỗi rỗng và NULL."
       }
     },
     {
@@ -3093,7 +3093,7 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "code-output",
-      "question": "Tính running total với timestamp trùng. Muốn mỗi event trong tie cộng vào một lượt riêng theo event_id, cần cấu hình frame nào rõ ràng?",
+      "question": "Tính running total với timestamp trùng và event_id duy nhất. Muốn mỗi event trong tie cộng vào một lượt riêng theo event_id, cần cấu hình frame nào rõ ràng?",
       "codeSnippet": "",
       "options": [
         {
@@ -3112,13 +3112,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Thứ tự xác định và ROWS giới hạn theo từng hàng vật lý trong thứ tự window.",
+      "explanation": "ORDER BY ts, event_id đặt thứ tự xác định. ROWS giới hạn frame theo từng hàng trong thứ tự này, kể cả khi nhiều hàng có cùng ts.",
       "optionExplanations": {
-        "A": "Thứ tự xác định và ROWS giới hạn theo từng hàng vật lý trong thứ tự window.",
+        "A": "ORDER BY ts, event_id đặt thứ tự xác định. ROWS giới hạn frame theo từng hàng trong thứ tự này, kể cả khi nhiều hàng có cùng ts.",
         "B": "Frame RANGE theo ts có thể gộp tất cả peer cùng timestamp vào cùng kết quả.",
         "C": "Không định nghĩa thứ tự chạy tổng trong SQL."
       },
-      "takeaways": "Thứ tự xác định và ROWS giới hạn theo từng hàng vật lý trong thứ tự window.",
+      "takeaways": "ORDER BY ts, event_id đặt thứ tự xác định. ROWS giới hạn frame theo từng hàng trong thứ tự này, kể cả khi nhiều hàng có cùng ts.",
       "hints": [],
       "tags": [
         "bank-group:data",
@@ -3132,15 +3132,15 @@
         "locator": "batch-02/bd/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f36687abecd8439e",
-      "semanticFingerprint": "852b1449c6edb46b",
+      "contentHash": "44e6d0b1eee45c07",
+      "semanticFingerprint": "cc7115541e55f1b6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.132Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định tie-breaker và mô tả ROWS theo thứ tự window."
       }
     },
     {
@@ -3683,7 +3683,7 @@
       "optionExplanations": {
         "A": "Với y=1, loss −log(p) tăng khi xác suất gán cho nhãn thật giảm.",
         "B": "Cả hai đều là dự đoán nhãn sai nên accuracy cho mỗi ca bằng 0.",
-        "C": "Làm mất bằng chứng calibration và chất lượng xác suất."
+        "C": "Bỏ hai ca không tạo phép so sánh xác suất gán cho nhãn thật. Ngưỡng 0,5 chỉ phục vụ quyết định nhãn cứng."
       },
       "takeaways": "Với y=1, loss −log(p) tăng khi xác suất gán cho nhãn thật giảm.",
       "hints": [],
@@ -3699,15 +3699,15 @@
         "locator": "batch-02/cm/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "8c3525a0bfc47408",
       "semanticFingerprint": "a5635899edd306e7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.133Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Giải thích lựa chọn bỏ ca bằng mục tiêu đo xác suất từng ca."
       }
     },
     {
@@ -3840,13 +3840,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Chỉ cho phép sự kiện có sẵn tại mốc dự báo, kể cả khi event time cũ nhưng dữ liệu đến muộn.",
+      "explanation": "Một bản ghi chỉ được dùng nếu event time phù hợp với cửa sổ lịch sử và bản ghi thực sự đã đến trước hoặc đúng mốc dự báo. Nhãn refund được dùng sau khi đã đủ thời gian quan sát theo định nghĩa nhãn.",
       "optionExplanations": {
-        "A": "Chỉ cho phép sự kiện có sẵn tại mốc dự báo, kể cả khi event time cũ nhưng dữ liệu đến muộn.",
+        "A": "Một bản ghi chỉ được dùng nếu event time phù hợp với cửa sổ lịch sử và bản ghi thực sự đã đến trước hoặc đúng mốc dự báo. Nhãn refund được dùng sau khi đã đủ thời gian quan sát theo định nghĩa nhãn.",
         "B": "Bản mới có thể tổng hợp thông tin chưa available tại ngày dự báo.",
         "C": "Leakage phát sinh từ nguồn giá trị, không phải chỉ cột timestamp."
       },
-      "takeaways": "Chỉ cho phép sự kiện có sẵn tại mốc dự báo, kể cả khi event time cũ nhưng dữ liệu đến muộn.",
+      "takeaways": "Một bản ghi chỉ được dùng nếu event time phù hợp với cửa sổ lịch sử và bản ghi thực sự đã đến trước hoặc đúng mốc dự báo. Nhãn refund được dùng sau khi đã đủ thời gian quan sát theo định nghĩa nhãn.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -3860,15 +3860,15 @@
         "locator": "batch-02/cm/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "6d2dfee21e8bb064",
       "semanticFingerprint": "43ab0ec25ae4e65c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.133Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Làm rõ hai mốc thời gian cần thỏa khi dựng feature."
       }
     },
     {
@@ -3934,7 +3934,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Nested CV",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Bạn chọn siêu tham số bằng điểm CV rồi dùng chính giá trị tối ưu đó báo cáo tổng quát. Vai trò riêng của hai vòng nested CV là gì?",
@@ -3968,7 +3968,7 @@
         "bank-group:ml",
         "Nested CV"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3976,15 +3976,15 @@
         "locator": "batch-02/cm/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "b8bb9edc0a91575c",
       "semanticFingerprint": "e107ce44c94a580d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.133Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -4732,40 +4732,40 @@
       "id": "ai20k-codex-02-cv-08",
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
-      "subtopic": "Video split scenes",
+      "subtopic": "Rolling shutter geometric distortion in CV",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Frame cùng clip rất giống nhau. Train và test bị chia theo từng frame ngẫu nhiên, nhưng production gặp clip mới. Sửa phép split thế nào?",
+      "question": "Camera gắn cố định theo dõi sản phẩm di chuyển ngang. Viền thẳng đứng nghiêng dần qua các hàng ảnh khi băng chuyền tăng tốc, dù thời gian phơi sáng mỗi hàng rất ngắn. Vật đứng yên vẫn có viền thẳng. Nếu mục tiêu là giảm biến dạng ngay ở khâu chụp, nên thử gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Giữ mọi frame một clip trong một split, và cân nhắc group theo phiên quay nếu clip liên quan"
+          "text": "Giữ cảm biến và giảm tiếp thời gian phơi sáng mỗi hàng, giữ khoảng lệch thời điểm đọc giữa các hàng."
         },
         {
           "key": "B",
-          "text": "Tăng số crop từ mỗi frame rồi chia ngẫu nhiên"
+          "text": "Dùng cảm biến global shutter phơi sáng các hàng đồng thời, với thời gian phơi sáng đủ ngắn."
         },
         {
           "key": "C",
-          "text": "Dùng một frame cuối mỗi clip làm test và mọi frame khác làm train"
+          "text": "Hiệu chỉnh lại hệ số méo ống kính một lần từ bảng chuẩn đứng yên, rồi giữ nguyên cơ chế chụp."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Đơn vị held-out phải đại diện nguồn mới, tránh chia ngoài cùng scene.",
+      "explanation": "Global shutter loại chênh lệch thời điểm phơi sáng giữa các hàng. Thời gian phơi sáng ngắn vẫn cần thiết để hạn chế nhòe chuyển động.",
       "optionExplanations": {
-        "A": "Đơn vị held-out phải đại diện nguồn mới, tránh chia ngoài cùng scene.",
-        "B": "Tạo thêm ảnh gần trùng giữa hai tập.",
-        "C": "Vẫn rò nội dung cùng clip."
+        "A": "Rút ngắn cửa sổ phơi sáng giảm nhòe trong một hàng. Độ lệch thời điểm giữa các hàng vẫn tạo biến dạng hình học khi vật đang dịch chuyển.",
+        "B": "Global shutter loại chênh lệch thời điểm phơi sáng giữa các hàng. Thời gian phơi sáng ngắn vẫn cần thiết để hạn chế nhòe chuyển động.",
+        "C": "Méo ống kính theo hệ tọa độ ảnh khác với biến dạng thay đổi theo tốc độ vật. Bảng chuẩn đứng yên không quan sát được độ lệch do vật chuyển động giữa các hàng."
       },
-      "takeaways": "Đơn vị held-out phải đại diện nguồn mới, tránh chia ngoài cùng scene.",
+      "takeaways": "Global shutter loại chênh lệch thời điểm phơi sáng giữa các hàng. Thời gian phơi sáng ngắn vẫn cần thiết để hạn chế nhòe chuyển động.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
-        "Video split scenes"
+        "Rolling shutter geometric distortion in CV"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -4775,15 +4775,15 @@
         "locator": "batch-02/cv/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "3a29c2460da33755",
-      "semanticFingerprint": "7c25c76dd4433e85",
+      "contentHash": "7e19633f254aa153",
+      "semanticFingerprint": "b4dbf221d081a4ff",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.134Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay tình huống group split lặp bằng chẩn đoán méo rolling shutter."
       }
     },
     {
@@ -5071,7 +5071,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Mô hình tạo token embedding rồi mean pooling, nhưng vector câu ngắn thay đổi khi batch với câu dài hơn. Padding đúng zero chưa đủ nếu chia theo chiều dài padded. Sửa gì?",
+      "question": "Mô hình tạo token embedding rồi mean pooling, nhưng vector câu ngắn thay đổi khi batch với câu dài hơn. Mỗi câu có ít nhất một token thực. Padding đúng zero chưa đủ nếu chia theo chiều dài padded. Sửa gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -5110,15 +5110,15 @@
         "locator": "batch-02/cl/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "e23fb5ebb97a99e9",
-      "semanticFingerprint": "f22f354712dd2f66",
+      "contentHash": "3338f97d521d4247",
+      "semanticFingerprint": "93641e034006aecc",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.135Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thêm giả thiết mẫu có ít nhất một token hợp lệ."
       }
     },
     {
@@ -5358,7 +5358,7 @@
       "module": "C",
       "topic": "LLM, RAG & Agent",
       "subtopic": "Reranker scoring mismatch",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Cross-encoder reranker có điểm relevance trong từng query. Đội vận hành dùng một threshold tuyệt đối chung nhưng tỷ lệ bỏ kết quả lệch giữa ngôn ngữ. Thử kiểm tra nào trước?",
@@ -5392,7 +5392,7 @@
         "bank-group:llm",
         "Reranker scoring mismatch"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5400,15 +5400,15 @@
         "locator": "batch-02/cl/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "5cc54629508808fc",
       "semanticFingerprint": "77fbf91219280702",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.135Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -5532,7 +5532,7 @@
       "module": "C",
       "topic": "LLM, RAG & Agent",
       "subtopic": "Tokenizer normalization offsets",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Pipeline lưu offset citation theo ký tự văn bản sau chuẩn hóa Unicode, nhưng viewer highlight trên bản gốc. Một số dấu tổ hợp làm lệch offset. Thiết kế nào sửa căn nguyên?",
@@ -5566,7 +5566,7 @@
         "bank-group:llm",
         "Tokenizer normalization offsets"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5574,15 +5574,15 @@
         "locator": "batch-02/cl/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "4569ef3ce79654b3",
       "semanticFingerprint": "19ac16af2390f130",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.135Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -6289,7 +6289,7 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "logical",
-      "question": "Y phải chờ X, Z phải chờ Y. Không có cơ chế bỏ qua. Trước khi Z chạy, điều gì bắt buộc đã xảy ra?",
+      "question": "Y chỉ được bắt đầu sau khi X hoàn thành, Z chỉ được bắt đầu sau khi Y hoàn thành. Không có cơ chế bỏ qua. Trước khi Z bắt đầu, điều gì bắt buộc đã xảy ra?",
       "codeSnippet": "",
       "options": [
         {
@@ -6328,15 +6328,15 @@
         "locator": "batch-02/d/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "d7f178f70ce14d4b",
-      "semanticFingerprint": "17d8b2b965237298",
+      "contentHash": "13391d59f880807d",
+      "semanticFingerprint": "7ade33ae00c1f61e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.137Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt yêu cầu hoàn thành với yêu cầu bắt đầu."
       }
     },
     {
@@ -6990,7 +6990,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Tổng thời gian xử lý end-to-end và độ trễ theo nhóm độ khó/route"
+          "text": "Tổng giờ xử lý của nhân viên trên cùng số ticket đủ điều kiện và độ trễ end-to-end, phân tách theo độ khó và tuyến xử lý."
         },
         {
           "key": "B",
@@ -7004,13 +7004,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Volume giảm không đảm bảo workload giảm nếu lời giải còn lại mất nhiều thời gian.",
+      "explanation": "Giờ xử lý cho biết công sức nhân viên. Độ trễ theo nhóm cho biết tác động tới khách. Ít ticket chuyển người vẫn có thể tốn nhiều giờ hơn nếu các ca còn lại khó hơn.",
       "optionExplanations": {
-        "A": "Volume giảm không đảm bảo workload giảm nếu lời giải còn lại mất nhiều thời gian.",
+        "A": "Giờ xử lý cho biết công sức nhân viên. Độ trễ theo nhóm cho biết tác động tới khách. Ít ticket chuyển người vẫn có thể tốn nhiều giờ hơn nếu các ca còn lại khó hơn.",
         "B": "Bot giữ được nhiều case nhưng chưa đo công việc còn lại.",
         "C": "Không đo công sức tuyến người hoặc kết quả khách hàng."
       },
-      "takeaways": "Volume giảm không đảm bảo workload giảm nếu lời giải còn lại mất nhiều thời gian.",
+      "takeaways": "Giờ xử lý cho biết công sức nhân viên. Độ trễ theo nhóm cho biết tác động tới khách. Ít ticket chuyển người vẫn có thể tốn nhiều giờ hơn nếu các ca còn lại khó hơn.",
       "hints": [],
       "tags": [
         "bank-group:logic",
@@ -7024,15 +7024,15 @@
         "locator": "batch-02/d/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "940ed430fd92a433",
+      "contentHash": "3905f437a03d2a18",
       "semanticFingerprint": "5fe4d0dd53c9fa37",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:39:24.138Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Tách công sức tuyến người và độ trễ khách nhận được."
       }
     },
     {

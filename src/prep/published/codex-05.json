@@ -146,13 +146,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Bình phương độ lệch trung bình bằng 0 chỉ khi không có độ lệch với xác suất dương.",
+      "explanation": "Phương sai là kỳ vọng của (X−E[X])², một biến không âm. Nếu kỳ vọng này bằng 0, X bằng E[X] với xác suất 1.",
       "optionExplanations": {
-        "A": "Bình phương độ lệch trung bình bằng 0 chỉ khi không có độ lệch với xác suất dương.",
+        "A": "Phương sai là kỳ vọng của (X−E[X])², một biến không âm. Nếu kỳ vọng này bằng 0, X bằng E[X] với xác suất 1.",
         "B": "Phương sai không xác định mean là giá trị nào.",
         "C": "Hai giá trị khác nhau cùng có xác suất dương cho phương sai dương."
       },
-      "takeaways": "Bình phương độ lệch trung bình bằng 0 chỉ khi không có độ lệch với xác suất dương.",
+      "takeaways": "Phương sai là kỳ vọng của (X−E[X])², một biến không âm. Nếu kỳ vọng này bằng 0, X bằng E[X] với xác suất 1.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -166,15 +166,15 @@
         "locator": "batch-05/a/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "be8ccd40df1dcb05",
       "semanticFingerprint": "bb5d910350272934",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.219Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nói đúng kỳ vọng của bình phương độ lệch."
       }
     },
     {
@@ -346,7 +346,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Một model đúng 10/10 ca hiếm. Đồng nghiệp khẳng định accuracy thật bằng 100%, không có bất định. Cách báo cáo đúng hơn?",
+      "question": "Một model đúng 10/10 ca lấy mẫu độc lập từ cùng nhóm ca hiếm mục tiêu. Đồng nghiệp khẳng định accuracy thật bằng 100%, không có bất định. Cách báo cáo đúng hơn?",
       "codeSnippet": "",
       "options": [
         {
@@ -365,13 +365,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Không có lỗi trong một mẫu nhỏ không loại xác suất sai khác 0.",
+      "explanation": "Tỷ lệ quan sát là 100%. Khoảng tin cậy nhị thức, chẳng hạn Wilson hoặc Clopper–Pearson, vẫn có cận dưới thấp hơn 100% khi chỉ có 10 ca.",
       "optionExplanations": {
-        "A": "Không có lỗi trong một mẫu nhỏ không loại xác suất sai khác 0.",
+        "A": "Tỷ lệ quan sát là 100%. Khoảng tin cậy nhị thức, chẳng hạn Wilson hoặc Clopper–Pearson, vẫn có cận dưới thấp hơn 100% khi chỉ có 10 ca.",
         "B": "Biến thiên mẫu còn hiện hữu với chỉ 10 quan sát.",
         "C": "Số chữ số không cung cấp bằng chứng thêm."
       },
-      "takeaways": "Không có lỗi trong một mẫu nhỏ không loại xác suất sai khác 0.",
+      "takeaways": "Tỷ lệ quan sát là 100%. Khoảng tin cậy nhị thức, chẳng hạn Wilson hoặc Clopper–Pearson, vẫn có cận dưới thấp hơn 100% khi chỉ có 10 ca.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -385,15 +385,15 @@
         "locator": "batch-05/a/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "0b66768517c5f00d",
-      "semanticFingerprint": "7d6b3d789205af1e",
+      "contentHash": "1f028ae34ecde75f",
+      "semanticFingerprint": "faf6cbc745adf59a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.220Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thêm giả thiết mô hình nhị thức trong lựa chọn khoảng."
       }
     },
     {
@@ -404,7 +404,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Mọi request vượt 2 giây đều bị ngắt và log duration=2. Vì sao p99 từ cột duration không thể cho biết p99 thời gian xử lý thật nếu chạy đến hết?",
+      "question": "Mọi request cần nhiều hơn 2 giây để hoàn tất đều bị ngắt đúng ở giây thứ 2. Hệ thống ghi duration=2 cho 5% request bị ngắt; các request còn lại có duration ghi đúng. Vì sao p99 của duration ghi được không xác định được p99 thời gian hoàn tất nếu các request được chạy đến hết?",
       "codeSnippet": "",
       "options": [
         {
@@ -423,13 +423,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Mọi thời gian thật lớn hơn ngưỡng bị gộp thành cùng quan sát.",
+      "explanation": "Ít nhất 5% thời gian hoàn tất thật lớn hơn 2 giây. P99 nằm trong phần này, nhưng dữ liệu chỉ ghi cận dưới 2 giây cho cả nhóm nên không xác định được giá trị p99 thật.",
       "optionExplanations": {
-        "A": "Mọi thời gian thật lớn hơn ngưỡng bị gộp thành cùng quan sát.",
+        "A": "Ít nhất 5% thời gian hoàn tất thật lớn hơn 2 giây. P99 nằm trong phần này, nhưng dữ liệu chỉ ghi cận dưới 2 giây cho cả nhóm nên không xác định được giá trị p99 thật.",
         "B": "Tăng số mẫu không khôi phục phần thời gian sau timeout.",
         "C": "Khi đó đang đo phân phối có điều kiện trên các request nhanh hơn."
       },
-      "takeaways": "Mọi thời gian thật lớn hơn ngưỡng bị gộp thành cùng quan sát.",
+      "takeaways": "Ít nhất 5% thời gian hoàn tất thật lớn hơn 2 giây. P99 nằm trong phần này, nhưng dữ liệu chỉ ghi cận dưới 2 giây cho cả nhóm nên không xác định được giá trị p99 thật.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -443,15 +443,15 @@
         "locator": "batch-05/a/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "893f688bc0cfbfe9",
-      "semanticFingerprint": "75bf274b85771522",
+      "contentHash": "e46312ed8187ddac",
+      "semanticFingerprint": "0e6f280dd0a186f6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.220Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu tỷ lệ kiểm duyệt đủ để p99 nằm trong phần đuôi bị ngắt."
       }
     },
     {
@@ -794,10 +794,10 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Damped Newton behavior",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Newton step dùng Hessian tại điểm không lồi và Hessian có hướng cong âm. Vì sao không mặc định chấp nhận step khi tối thiểu hóa?",
+      "question": "Tại một điểm có gradient khác 0, Hessian khả nghịch nhưng có trị riêng âm. Vì sao không mặc định chấp nhận bước Newton khi tối thiểu hóa?",
       "codeSnippet": "",
       "options": [
         {
@@ -816,19 +816,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Newton giải điều kiện dừng cục bộ, không tự đảm bảo giảm objective trong vùng không lồi.",
+      "explanation": "Hướng Newton là d=−H⁻¹g. Với độ cong âm, gᵀd có thể dương, chẳng hạn khi g nằm theo eigenvector ứng với trị riêng âm. Khi đó bước đủ nhỏ theo d vẫn làm mục tiêu tăng.",
       "optionExplanations": {
-        "A": "Newton giải điều kiện dừng cục bộ, không tự đảm bảo giảm objective trong vùng không lồi.",
+        "A": "Hướng Newton là d=−H⁻¹g. Với độ cong âm, gᵀd có thể dương, chẳng hạn khi g nằm theo eigenvector ứng với trị riêng âm. Khi đó bước đủ nhỏ theo d vẫn làm mục tiêu tăng.",
         "B": "Điều này cần điều kiện độ cong hoặc chiến lược đảm bảo giảm.",
-        "C": "Dịch dữ liệu không có bảo đảm như vậy."
+        "C": "Sửa một hằng số bias trong dữ liệu không bảo đảm Hessian sẽ xác định dương."
       },
-      "takeaways": "Newton giải điều kiện dừng cục bộ, không tự đảm bảo giảm objective trong vùng không lồi.",
+      "takeaways": "Hướng Newton là d=−H⁻¹g. Với độ cong âm, gᵀd có thể dương, chẳng hạn khi g nằm theo eigenvector ứng với trị riêng âm. Khi đó bước đủ nhỏ theo d vẫn làm mục tiêu tăng.",
       "hints": [],
       "tags": [
         "bank-group:math",
         "Damped Newton behavior"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -836,15 +836,15 @@
         "locator": "batch-05/a/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 3,
       "validationStatus": "Approved",
-      "contentHash": "67bfb5c942582b29",
-      "semanticFingerprint": "4a77477d35c9c828",
+      "contentHash": "73005f1dfd4104b8",
+      "semanticFingerprint": "f9ff6906e6fc1841",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.221Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -913,7 +913,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Hai biến đo bằng đơn vị rất khác nhau và tương quan mạnh. Khoảng cách Mahalanobis thay Euclid bằng điều chỉnh nào?",
+      "question": "Hai biến đo bằng đơn vị rất khác nhau và tương quan mạnh, nhưng ma trận hiệp phương sai khả nghịch. Khoảng cách Mahalanobis thay Euclid bằng điều chỉnh nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -952,15 +952,15 @@
         "locator": "batch-05/a/17"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "1fc3323c6dba44e3",
-      "semanticFingerprint": "e150686823979482",
+      "contentHash": "6658d2993b86e941",
+      "semanticFingerprint": "5f276d724eeef31e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.221Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thêm điều kiện nghịch đảo covariance tồn tại."
       }
     },
     {
@@ -1352,11 +1352,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Chỉ số chẵn lúc đầu; list còn [11,13]::Slice"
+          "text": "Xóa phần tử ở chỉ số ban đầu 0 và 2. In [11, 13]."
         },
         {
           "key": "B",
-          "text": "Chỉ số lẻ lúc đầu; list còn [10,12]"
+          "text": "Xóa phần tử ở chỉ số ban đầu 1 và 3. In [10, 12]."
         },
         {
           "key": "C",
@@ -1366,13 +1366,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "2 chọn 0 và 2 trước khi xóa các thành phần.",
+      "explanation": "Vì bước nhảy là 2 và không có start/stop, a[::2] chọn các chỉ số ban đầu 0 và 2. Lệnh del xóa 10 và 12, giữ thứ tự của 11 và 13. Dòng cuối in [11, 13].",
       "optionExplanations": {
-        "A": "2 chọn 0 và 2 trước khi xóa các thành phần.",
-        "B": "Bước 2 mặc định bắt đầu tại chỉ số 0.",
-        "C": "Bước 2 không chọn toàn list."
+        "A": "Vì bước nhảy là 2 và không có start/stop, a[::2] chọn các chỉ số ban đầu 0 và 2. Lệnh del xóa 10 và 12, giữ thứ tự của 11 và 13. Dòng cuối in [11, 13].",
+        "B": "Bước dương bắt đầu mặc định ở chỉ số 0. Cần a[1::2] để chọn 1 và 3.",
+        "C": "Bỏ start và stop chỉ mở rộng phạm vi. Bước nhảy 2 vẫn chỉ chọn cách một phần tử."
       },
-      "takeaways": "2 chọn 0 và 2 trước khi xóa các thành phần.",
+      "takeaways": "Vì bước nhảy là 2 và không có start/stop, a[::2] chọn các chỉ số ban đầu 0 và 2. Lệnh del xóa 10 và 12, giữ thứ tự của 11 và 13. Dòng cuối in [11, 13].",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -1386,15 +1386,15 @@
         "locator": "batch-05/bp/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "22355a9ece33741a",
+      "contentHash": "b9f4250dee7ae269",
       "semanticFingerprint": "c64be24004f4473d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.222Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Bỏ chuỗi thừa và nêu chỉ số được tính trước khi xóa slice."
       }
     },
     {

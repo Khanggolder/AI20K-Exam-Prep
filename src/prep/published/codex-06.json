@@ -487,13 +487,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Trimming loại bỏ các mẫu ngoài biên.",
+      "explanation": "Winsorization chặn giá trị dưới ngưỡng thấp và trên ngưỡng cao về đúng hai ngưỡng, giữ nguyên số dòng. Trimming bỏ các quan sát thuộc phần đuôi đã chọn.",
       "optionExplanations": {
-        "A": "Trimming loại bỏ các mẫu ngoài biên.",
+        "A": "Winsorization chặn giá trị dưới ngưỡng thấp và trên ngưỡng cao về đúng hai ngưỡng, giữ nguyên số dòng. Trimming bỏ các quan sát thuộc phần đuôi đã chọn.",
         "B": "Đây là trimming.",
         "C": "Winsorization chỉ sửa phần ngoài biên đã chọn."
       },
-      "takeaways": "Trimming loại bỏ các mẫu ngoài biên.",
+      "takeaways": "Winsorization chặn giá trị dưới ngưỡng thấp và trên ngưỡng cao về đúng hai ngưỡng, giữ nguyên số dòng. Trimming bỏ các quan sát thuộc phần đuôi đã chọn.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -507,15 +507,15 @@
         "locator": "batch-06/a/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "0d3572e6c5ca0628",
       "semanticFingerprint": "5bfa44313e61ea57",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.849Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Giải thích đầy đủ cả winsorization và trimming."
       }
     },
     {
@@ -535,7 +535,7 @@
         },
         {
           "key": "B",
-          "text": "Tích độ lệch trung bình theo quy ước covariance là dương"
+          "text": "Trung bình của các tích (xᵢ−x̄)(yᵢ−ȳ) là số dương."
         },
         {
           "key": "C",
@@ -548,7 +548,7 @@
       "explanation": "Covariance dương đo xu hướng tuyến tính gộp, không bảo đảm đơn điệu hay nhân quả.",
       "optionExplanations": {
         "A": "Covariance dương đo xu hướng tuyến tính gộp, không bảo đảm đơn điệu hay nhân quả.",
-        "B": "Đây là nội dung của covariance dương đã cho.",
+        "B": "Covariance mẫu chia tổng các tích này cho n−1, hoặc cho n theo một quy ước khác. Cả hai mẫu số đều dương khi covariance mẫu được xác định.",
         "C": "Tính tuyến tính theo đối số cho kết quả này."
       },
       "takeaways": "Covariance dương đo xu hướng tuyến tính gộp, không bảo đảm đơn điệu hay nhân quả.",
@@ -565,15 +565,15 @@
         "locator": "batch-06/a/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "d7b34c951572a311",
+      "contentHash": "6b54058d593db66c",
       "semanticFingerprint": "8b075fac1eba5511",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.849Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt trung bình tích độ lệch với tích hai trung bình."
       }
     },
     {
@@ -2736,7 +2736,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "numerical",
-      "question": "Với fixture samples, truy vấn SELECT COALESCE(NULLIF(MAX(value), 8), 7) FROM samples trả số nào?",
+      "question": "Bảng samples có đúng bốn dòng, với value lần lượt là 2, NULL, 2 và 8. Truy vấn SELECT COALESCE(NULLIF(MAX(value), 8), 7) FROM samples trả về số nào?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
@@ -2758,7 +2758,7 @@
         "locator": "batch-06/bd/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "sql-fixture",
@@ -2769,13 +2769,13 @@
           ]
         ]
       },
-      "contentHash": "b4b97e19b9754040",
-      "semanticFingerprint": "c312ae3b99ef9179",
+      "contentHash": "80821784783b81b3",
+      "semanticFingerprint": "73e5aa1b45299717",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.852Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu kết quả truy vấn trên fixture SQLite của bank:review."
+        "notes": "Đưa toàn bộ dữ liệu cột value của fixture vào câu hỏi."
       }
     },
     {
@@ -2832,11 +2832,11 @@
       "id": "ai20k-codex-06-bd-13",
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
-      "subtopic": "SQL NULL-sensitive sum lower",
+      "subtopic": "SQL NULL count",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "numerical",
-      "question": "Trong fixture samples, SELECT COUNT(*) - COUNT(value) FROM samples đếm gì? Nhập số theo dữ liệu gốc.",
+      "question": "Bảng samples có đúng bốn dòng, với value lần lượt là 2, NULL, 2 và 8. Truy vấn SELECT COUNT(*) - COUNT(value) FROM samples trả về số nào?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
@@ -2848,7 +2848,7 @@
       "hints": [],
       "tags": [
         "bank-group:data",
-        "SQL NULL-sensitive sum lower"
+        "SQL NULL count"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -2858,7 +2858,7 @@
         "locator": "batch-06/bd/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "sql-fixture",
@@ -2869,13 +2869,13 @@
           ]
         ]
       },
-      "contentHash": "e8adac537eb3d466",
-      "semanticFingerprint": "15aba7f91998629c",
+      "contentHash": "95cb941020c3189b",
+      "semanticFingerprint": "b72d6bb498213270",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.978Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu kết quả truy vấn trên fixture SQLite của bank:review."
+        "notes": "Đưa đầy đủ fixture vào đề và yêu cầu đúng dạng đáp án."
       }
     },
     {

@@ -374,11 +374,11 @@
         },
         {
           "key": "B",
-          "text": "Standard deviation của từng request"
+          "text": "Độ lệch chuẩn của latency giữa các request"
         },
         {
           "key": "C",
-          "text": "Max trừ min của từng request"
+          "text": "Latency lớn nhất trừ nhỏ nhất trong mẫu"
         }
       ],
       "correctAnswers": [
@@ -404,15 +404,15 @@
         "locator": "batch-07/a/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "ced02a8ab8811226",
+      "contentHash": "c888fc88efb1f0da",
       "semanticFingerprint": "10f0b14fc0fcdd76",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.275Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Diễn đạt SD/range trên tập quan sát, thay vì trên từng request."
       }
     },
     {
@@ -813,7 +813,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Matrix normalization row-stochastic",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Một hàng transition có trọng số thô [2,3,5]. Chuẩn hóa mỗi phần tử bằng tổng hàng. Xác suất mục thứ hai là bao nhiêu?",
@@ -830,7 +830,7 @@
         "bank-group:math",
         "Matrix normalization row-stochastic"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -838,7 +838,7 @@
         "locator": "batch-07/a/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -847,10 +847,10 @@
       "contentHash": "9b808cafbb166d05",
       "semanticFingerprint": "250bd077eba3be44",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.276Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 3/(2+3+5)."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -1006,7 +1006,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Stable quadratic roots cancellation",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Giải phương trình bậc hai có một nghiệm rất nhỏ, công thức trực tiếp lấy hiệu hai số gần bằng nhau. Rủi ro và một cách xử lý phù hợp?",
@@ -1040,7 +1040,7 @@
         "bank-group:math",
         "Stable quadratic roots cancellation"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1048,15 +1048,15 @@
         "locator": "batch-07/a/20"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "829af72a8d549380",
       "semanticFingerprint": "5e60805357f47444",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.277Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {

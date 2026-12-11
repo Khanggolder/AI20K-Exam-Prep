@@ -267,7 +267,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Pairwise vs joint independence",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "X và Y là hai bit Bernoulli cân bằng độc lập, Z = X XOR Y. Khẳng định nào đúng?",
@@ -301,7 +301,7 @@
         "bank-group:math",
         "Pairwise vs joint independence"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -309,15 +309,15 @@
         "locator": "batch-01/a/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "398921a5ff879333",
       "semanticFingerprint": "3ffa29f4d24cf30b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.597Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -617,7 +617,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Sequential peeking",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Nhóm xem p-value mỗi ngày và dừng ngay khi p<0,05, nhưng đã hứa mức báo động giả toàn thử nghiệm 5%. Sửa protocol thế nào?",
@@ -651,7 +651,7 @@
         "bank-group:math",
         "Sequential peeking"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -659,15 +659,15 @@
         "locator": "batch-01/a/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "d1090c66d344cbbe",
       "semanticFingerprint": "3246d3ec1a3d9c51",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.598Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -675,7 +675,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Eigenvalue repeated",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Một ma trận 2×2 có đúng một eigenvalue λ=2 với bội đại số 2. Khi nào ma trận chéo hóa được trên R?",
@@ -709,7 +709,7 @@
         "bank-group:math",
         "Eigenvalue repeated"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -717,15 +717,15 @@
         "locator": "batch-01/a/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "2794a32f5e090492",
       "semanticFingerprint": "4ba4ca178d8d15e2",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.598Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -733,7 +733,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Orthogonal projection",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Chiếu u=(4,2) lên đường thẳng sinh bởi v=(1,1). Hỏi tọa độ x của hình chiếu.",
@@ -750,7 +750,7 @@
         "bank-group:math",
         "Orthogonal projection"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -758,7 +758,7 @@
         "locator": "batch-01/a/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -767,10 +767,10 @@
       "contentHash": "fe1c12893a133c15",
       "semanticFingerprint": "8c92a2bb5f23916a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.598Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: (4+2)/(1+1)."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -823,7 +823,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Trace cyclic property",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "A có shape (3,2), B có shape (2,3). So sánh trace(AB) và trace(BA).",
@@ -857,7 +857,7 @@
         "bank-group:math",
         "Trace cyclic property"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -865,15 +865,15 @@
         "locator": "batch-01/a/17"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "525d7509477b3309",
       "semanticFingerprint": "59848d9445b7e423",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.598Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -2086,7 +2086,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Binary heap construction",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Xây binary min-heap từ n phần tử bằng bottom-up heapify tốn O(n) vì sao?",
@@ -2120,7 +2120,7 @@
         "bank-group:programming",
         "Binary heap construction"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2128,15 +2128,15 @@
         "locator": "batch-01/bp/19"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "cf5105cef93d6901",
       "semanticFingerprint": "5f867e392bdf1100",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.602Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -2147,7 +2147,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "debugging",
-      "question": "Cần gộp các khoảng nửa mở giao nhau thực sự. Sau khi sắp theo điểm bắt đầu, [1,4) và [4,7) phải được giữ riêng. Điều kiện gộp đúng là gì?",
+      "question": "Cần gộp các khoảng nửa mở không rỗng giao nhau thực sự. Sau khi sắp theo điểm bắt đầu, [1,4) và [4,7) phải được giữ riêng. Điều kiện gộp đúng là gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -2186,15 +2186,15 @@
         "locator": "batch-01/bp/20"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "2998969756ce21c9",
-      "semanticFingerprint": "601b4e2a821668ad",
+      "contentHash": "1aa0d252e9475b9e",
+      "semanticFingerprint": "43869384ef9c1ae2",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.602Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Điều kiện gộp với khoảng nửa mở không rỗng."
       }
     },
     {
@@ -2263,7 +2263,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "scenario",
-      "question": "Hàm sort viết lại đôi khi nhân bản hoặc làm mất một phần tử mặc dù kết quả vẫn tăng dần. Hai thuộc tính tối thiểu để bắt nhóm lỗi này là gì?",
+      "question": "Hàm sort viết lại đôi khi nhân bản hoặc làm mất một phần tử mặc dù kết quả vẫn tăng dần. Cặp hậu điều kiện nào đủ để xác nhận đây là phép sắp xếp tăng dần hợp lệ của đúng các phần tử đầu vào?",
       "codeSnippet": "",
       "options": [
         {
@@ -2302,15 +2302,15 @@
         "locator": "batch-01/bp/22"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f959820131e305ea",
-      "semanticFingerprint": "3b4a8e6b4436f962",
+      "contentHash": "2721f5be606c73a4",
+      "semanticFingerprint": "f6fc70f5d00ae28c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.602Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Tách hai hậu điều kiện cho hàm sắp xếp."
       }
     },
     {
@@ -2322,7 +2322,7 @@
       "targetTrack": "Foundation",
       "questionType": "code-output",
       "question": "Sau lệnh sau, shape của y là gì?",
-      "codeSnippet": "x = np.zeros((2, 3, 4))\ny = x.transpose(2, 0, 1)",
+      "codeSnippet": "import numpy as np\n\nx = np.zeros((2, 3, 4))\ny = x.transpose(2, 0, 1)",
       "options": [
         {
           "key": "A",
@@ -2360,15 +2360,15 @@
         "locator": "batch-01/bd/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "812ed1e8983e719e",
-      "semanticFingerprint": "b3bbc000ce83472f",
+      "contentHash": "5db8b8529371c34e",
+      "semanticFingerprint": "319a689f9865bd1d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.602Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Bổ sung import để chạy snippet NumPy độc lập."
       }
     },
     {
@@ -2541,7 +2541,7 @@
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
       "question": "Sau đoạn mã, buffer gốc đổi dù biến features được tạo bằng slicing. Để phép cập nhật độc lập với buffer, chỉnh câu lệnh nào?",
-      "codeSnippet": "raw = np.zeros((2, 6))\nfeatures = raw[:, ::2]\nfeatures[:] = 1",
+      "codeSnippet": "import numpy as np\n\nraw = np.zeros((2, 6))\nfeatures = raw[:, ::2]\nfeatures[:] = 1",
       "options": [
         {
           "key": "A",
@@ -2579,15 +2579,15 @@
         "locator": "batch-01/bd/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "6f744a4d61aa7d76",
-      "semanticFingerprint": "3d726174f8a61129",
+      "contentHash": "632a547f0c025f0a",
+      "semanticFingerprint": "26fc2b09974fb4c6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.603Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Bổ sung import để chạy snippet NumPy độc lập."
       }
     },
     {
@@ -2714,7 +2714,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Cột feedback có giá trị thiếu. Cần số dòng mỗi khách hàng, kể cả dòng thiếu feedback. Chọn biểu thức phù hợp.",
+      "question": "Cột customer không thiếu giá trị. Cột feedback có thể thiếu. Cần đếm số dòng theo khách hàng, kể cả dòng thiếu feedback. Chọn biểu thức phù hợp.",
       "codeSnippet": "",
       "options": [
         {
@@ -2753,15 +2753,15 @@
         "locator": "batch-01/bd/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "5b1ed08c91c3ea95",
-      "semanticFingerprint": "8a95c7e995988d28",
+      "contentHash": "3dbb4fb5eb1e7992",
+      "semanticFingerprint": "45841f86c287b457",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.603Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Xác định cách xử lý khóa nhóm trong pandas."
       }
     },
     {
@@ -2888,7 +2888,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "Một key xuất hiện 3 lần ở bảng trái và 5 lần ở bảng phải. INNER JOIN theo key, không lọc khác, trả bao nhiêu dòng cho key này?",
+      "question": "Một giá trị khóa khác NULL xuất hiện 3 lần ở bảng trái và 5 lần ở bảng phải. INNER JOIN theo dấu = trên cột khóa, không có bộ lọc khác. Truy vấn trả bao nhiêu dòng cho giá trị khóa này?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
@@ -2910,19 +2910,19 @@
         "locator": "batch-01/bd/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
         "expression": "3*5"
       },
-      "contentHash": "6465c6a59f45c0e6",
-      "semanticFingerprint": "48ea95305247c71e",
+      "contentHash": "61c10350d1b801db",
+      "semanticFingerprint": "559ce0f112d34c71",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.604Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 3*5."
+        "notes": "Giả thiết khóa khác NULL và so sánh bằng dấu =."
       }
     },
     {
@@ -3664,7 +3664,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Macro F1",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Một classifier ba lớp có F1 từng lớp là 0,2, 0,6, 1,0. Tính macro F1 không có trọng số.",
@@ -3681,7 +3681,7 @@
         "bank-group:ml",
         "Macro F1"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3689,7 +3689,7 @@
         "locator": "batch-01/cm/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -3698,10 +3698,10 @@
       "contentHash": "002b4462b1031b98",
       "semanticFingerprint": "b8c0893db536dfbf",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.849Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: (0.2+0.6+1)/3."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -3709,7 +3709,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Confusion matrix specificity",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "targetTrack": "Level 2 → 3",
       "questionType": "numerical",
       "question": "Trong 80 mẫu âm thật, model dự đoán đúng âm 72 mẫu. Specificity bằng bao nhiêu? Nhập tỷ lệ.",
@@ -3726,7 +3726,7 @@
         "bank-group:ml",
         "Confusion matrix specificity"
       ],
-      "estimatedTime": 75,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3734,7 +3734,7 @@
         "locator": "batch-01/cm/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -3743,10 +3743,10 @@
       "contentHash": "8fa8ad6bc0628168",
       "semanticFingerprint": "ad1095fdca1eb066",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.849Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 72/80."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -3820,7 +3820,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Sinh encoding train bằng out-of-fold, fit mapping chỉ trên train toàn phần để biến đổi dữ liệu ngoài train"
+          "text": "Trong mỗi fold đánh giá, sinh encoding cho phần train bằng cross-fitting nội bộ. Dùng mapping fit trên toàn phần train của fold đó để biến đổi phần validation."
         },
         {
           "key": "B",
@@ -3834,13 +3834,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Mỗi dòng train không tham gia tính thống kê dùng để mã hóa chính nó.",
+      "explanation": "Mỗi dòng train không tham gia vào thống kê dùng để mã hóa chính nó. Mapping dùng cho validation của fold không được học từ bất kỳ dòng validation nào.",
       "optionExplanations": {
-        "A": "Mỗi dòng train không tham gia tính thống kê dùng để mã hóa chính nó.",
+        "A": "Mỗi dòng train không tham gia vào thống kê dùng để mã hóa chính nó. Mapping dùng cho validation của fold không được học từ bất kỳ dòng validation nào.",
         "B": "Leakage đã xảy ra trong thống kê mean trước khi one-hot.",
         "C": "Tái tạo leakage và không có nhãn khi phục vụ."
       },
-      "takeaways": "Mỗi dòng train không tham gia tính thống kê dùng để mã hóa chính nó.",
+      "takeaways": "Mỗi dòng train không tham gia vào thống kê dùng để mã hóa chính nó. Mapping dùng cho validation của fold không được học từ bất kỳ dòng validation nào.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -3854,15 +3854,15 @@
         "locator": "batch-01/cm/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "8c51adff5046cac3",
+      "contentHash": "d0d183f0da676aa4",
       "semanticFingerprint": "33a1266a3b224248",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.850Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt cross-fitting encoding với vòng đánh giá CV."
       }
     },
     {
@@ -4053,9 +4053,9 @@
       "correctAnswers": [
         "0.1"
       ],
-      "explanation": "Cảnh báo có chi phí 1−p, bỏ qua có chi phí 9p. Cảnh báo khi p>1/10.",
+      "explanation": "Cảnh báo có chi phí kỳ vọng 1−p, bỏ qua có chi phí 9p. Hai giá trị bằng nhau tại p=0,1. Cảnh báo khi p>0,1, bỏ qua khi p<0,1. Tại ngưỡng, hai quyết định có cùng chi phí.",
       "optionExplanations": {},
-      "takeaways": "Cảnh báo có chi phí 1−p, bỏ qua có chi phí 9p. Cảnh báo khi p>1/10.",
+      "takeaways": "Cảnh báo có chi phí kỳ vọng 1−p, bỏ qua có chi phí 9p. Hai giá trị bằng nhau tại p=0,1. Cảnh báo khi p>0,1, bỏ qua khi p<0,1. Tại ngưỡng, hai quyết định có cùng chi phí.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -4069,7 +4069,7 @@
         "locator": "batch-01/cm/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -4078,10 +4078,10 @@
       "contentHash": "d3fb3522adc9b94f",
       "semanticFingerprint": "9f7a12e5012bc67e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.850Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 1/(1+9)."
+        "notes": "Tách trường hợp hai quyết định có chi phí bằng nhau."
       }
     },
     {
@@ -4347,7 +4347,7 @@
       "optionExplanations": {
         "A": "ReLU là hằng số 0 ở phía âm nên gradient từ nhánh đó bằng 0.",
         "B": "Đạo hàm 1 ở phía dương, không áp dụng cho preactivation âm.",
-        "C": "ReLU không có dạng bình phương cho phía âm."
+        "C": "Preactivation đang âm, còn đạo hàm trên cả miền âm bằng 0."
       },
       "takeaways": "ReLU là hằng số 0 ở phía âm nên gradient từ nhánh đó bằng 0.",
       "hints": [],
@@ -4363,15 +4363,15 @@
         "locator": "batch-01/cv/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "5ffa1d3cfb5eb4ee",
       "semanticFingerprint": "488778554e3cf896",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Giải thích phương án nhiễu theo đúng giá trị đạo hàm."
       }
     },
     {
@@ -4585,7 +4585,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "BCE logits stability",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
       "question": "Binary cross-entropy được tính thủ công sau sigmoid. Với logit rất lớn về độ lớn, thấy log(0) và NaN. Cách thay thế nào xử lý gốc vấn đề?",
@@ -4619,7 +4619,7 @@
         "bank-group:dlcv",
         "BCE logits stability"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4627,15 +4627,15 @@
         "locator": "batch-01/cv/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "076f500703cb9a85",
       "semanticFingerprint": "d91509bb264d2678",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -4643,7 +4643,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Attention quadratic memory",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Một head self-attention đầy đủ biểu diễn ma trận score cho 128 token. Bỏ qua batch và head, bao nhiêu phần tử trong ma trận này?",
@@ -4660,7 +4660,7 @@
         "bank-group:dlcv",
         "Attention quadratic memory"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4668,7 +4668,7 @@
         "locator": "batch-01/cv/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -4677,10 +4677,10 @@
       "contentHash": "d1d8c36d6898e748",
       "semanticFingerprint": "61f36fbd093483bd",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 128^2."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -4749,7 +4749,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "scenario",
-      "question": "Ảnh được scale đồng đều hệ số 0,5 mà không crop hay padding. Box theo tọa độ pixel cần đổi thế nào?",
+      "question": "Ảnh được scale đồng đều hệ số 0,5 mà không crop hay padding. Box được lưu bằng bốn tọa độ cạnh liên tục tính từ góc trên trái của ảnh. Cần đổi bốn tọa độ thế nào trước khi làm tròn?",
       "codeSnippet": "",
       "options": [
         {
@@ -4788,15 +4788,15 @@
         "locator": "batch-01/cv/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7b89f6a1f6320b30",
-      "semanticFingerprint": "43e9be596e02e812",
+      "contentHash": "5eadf6c07eaf692b",
+      "semanticFingerprint": "bb5a2b6ef53b6aa7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định quy ước tọa độ cạnh hộp."
       }
     },
     {
@@ -4915,7 +4915,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Mềm hơn, tăng tương đối xác suất các token thấp logit"
+          "text": "Tỉ số xác suất giữa một token logit thấp hơn và token logit cao hơn tiến gần 1. Thứ hạng giữ nguyên."
         },
         {
           "key": "B",
@@ -4929,13 +4929,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Chia logits cho nhiệt độ lớn hơn làm chênh lệch logits giảm.",
+      "explanation": "Với zᵢ < zⱼ, tỉ số pᵢ/pⱼ = exp((zᵢ−zⱼ)/T) tiến gần 1 khi T tăng. Điều này không có nghĩa xác suất tuyệt đối của mọi token dưới hạng đầu đều tăng.",
       "optionExplanations": {
-        "A": "Chia logits cho nhiệt độ lớn hơn làm chênh lệch logits giảm.",
+        "A": "Với zᵢ < zⱼ, tỉ số pᵢ/pⱼ = exp((zᵢ−zⱼ)/T) tiến gần 1 khi T tăng. Điều này không có nghĩa xác suất tuyệt đối của mọi token dưới hạng đầu đều tăng.",
         "B": "Temperature không tự đặt xác suất token đầu về 0.",
         "C": "Chia mọi logit cùng số dương bảo toàn thứ hạng."
       },
-      "takeaways": "Chia logits cho nhiệt độ lớn hơn làm chênh lệch logits giảm.",
+      "takeaways": "Với zᵢ < zⱼ, tỉ số pᵢ/pⱼ = exp((zᵢ−zⱼ)/T) tiến gần 1 khi T tăng. Điều này không có nghĩa xác suất tuyệt đối của mọi token dưới hạng đầu đều tăng.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -4949,15 +4949,15 @@
         "locator": "batch-01/cl/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "c364677ac9d2ec55",
+      "contentHash": "1ccf402b15eae88d",
       "semanticFingerprint": "d331b3743164407e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.852Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nói rõ thay đổi tỉ số xác suất và giữ thứ hạng."
       }
     },
     {
@@ -6263,7 +6263,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "logical",
-      "question": "Một nhóm gán 13 incident vào 4 ca trực, mỗi incident chỉ thuộc một ca. Số incident nhỏ nhất chắc chắn có trong ít nhất một ca là bao nhiêu?",
+      "question": "Có 13 incident chia vào 4 ca trực, mỗi incident thuộc đúng một ca. Trong mọi cách phân chia, ca bận nhất luôn có ít nhất bao nhiêu incident? Tìm cận lớn nhất được bảo đảm.",
       "codeSnippet": "",
       "options": [
         {
@@ -6302,15 +6302,15 @@
         "locator": "batch-01/d/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f09d9004f7b23392",
-      "semanticFingerprint": "291fee91d84bd359",
+      "contentHash": "8cd39cd90937ab0e",
+      "semanticFingerprint": "423b0d585e511acb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:31:34.855Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Diễn đạt cận dưới đúng của giá trị lớn nhất."
       }
     },
     {

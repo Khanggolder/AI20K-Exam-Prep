@@ -460,7 +460,7 @@
       "options": [
         {
           "key": "A",
-          "text": "So sánh tổng log likelihood, với cùng tập thừa số theo mỗi ứng viên"
+          "text": "Tính tổng log của các thừa số dương trong từng tích rồi so sánh hai tổng."
         },
         {
           "key": "B",
@@ -494,15 +494,15 @@
         "locator": "batch-03/a/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "22c4b79c9aaff0c0",
+      "contentHash": "930c790bbd5fd8c5",
       "semanticFingerprint": "391899e45365e700",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.136Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Làm rõ cách log biến tích các thừa số của từng ứng viên thành tổng."
       }
     },
     {
@@ -571,12 +571,12 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Trong không gian 2D, phép R quay 90° quanh gốc và P chiếu lên trục x. So R(P(1,0)) với P(R(1,0)).",
+      "question": "Trong không gian 2D, phép R quay 90° ngược chiều kim đồng hồ quanh gốc và P chiếu lên trục x. So R(P(1,0)) với P(R(1,0)).",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "R∘P cho (0,1), P∘R cho (0,0) nếu quay ngược chiều kim đồng hồ"
+          "text": "R∘P cho (0,1), P∘R cho (0,0)"
         },
         {
           "key": "B",
@@ -590,13 +590,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Quay và chiếu không giao hoán. Tọa độ phụ thuộc thứ tự tác động.",
+      "explanation": "P giữ nguyên (1,0); khi quay kết quả 90° ngược chiều kim đồng hồ được (0,1). Nếu quay trước, P chiếu (0,1) thành (0,0).",
       "optionExplanations": {
-        "A": "Quay và chiếu không giao hoán. Tọa độ phụ thuộc thứ tự tác động.",
+        "A": "P giữ nguyên (1,0); khi quay kết quả 90° ngược chiều kim đồng hồ được (0,1). Nếu quay trước, P chiếu (0,1) thành (0,0).",
         "B": "Quay vector (1,0) thay đổi hướng và chiếu có thể loại thành phần dọc.",
         "C": "Chiếu (1,0) trước vẫn giữ toàn bộ vector rồi mới quay."
       },
-      "takeaways": "Quay và chiếu không giao hoán. Tọa độ phụ thuộc thứ tự tác động.",
+      "takeaways": "P giữ nguyên (1,0); khi quay kết quả 90° ngược chiều kim đồng hồ được (0,1). Nếu quay trước, P chiếu (0,1) thành (0,0).",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -610,15 +610,15 @@
         "locator": "batch-03/a/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7b2d9e2c71ea3b0a",
-      "semanticFingerprint": "4a9d0798c28c9c1a",
+      "contentHash": "a5c291c4d892020d",
+      "semanticFingerprint": "6b6de9a9aee859a2",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.137Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ hướng quay, tính hai hợp thành theo thứ tự."
       }
     },
     {
@@ -787,7 +787,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Conditioning numerical stability",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Giải Ax=b với A có condition number rất lớn. Một perturbation nhỏ lên b có thể gây điều gì dù thuật toán giải ổn định?",
@@ -821,7 +821,7 @@
         "bank-group:math",
         "Conditioning numerical stability"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -829,15 +829,15 @@
         "locator": "batch-03/a/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "b4aa8e5700b70f47",
       "semanticFingerprint": "e1e44c7778ed3579",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.137Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -1854,7 +1854,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Một số chia hết cả a và b khi và chỉ khi chia hết b và phần dư"
+          "text": "Với mọi số nguyên d dương, d là ước chung của a và b khi và chỉ khi d là ước chung của b và số dư r."
         },
         {
           "key": "B",
@@ -1862,19 +1862,19 @@
         },
         {
           "key": "C",
-          "text": "Phép mod đảm bảo phần dư luôn chia hết a"
+          "text": "Số dư r, khi r khác 0, luôn là ước của a."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "a = qb+r nên có thể biểu diễn r từ a,b và ngược lại.",
+      "explanation": "Vì a=qb+r, một ước của a và b cũng chia r=a−qb. Ngược lại, một ước của b và r cũng chia a=qb+r. Hai cặp có cùng tập ước chung dương.",
       "optionExplanations": {
-        "A": "a = qb+r nên có thể biểu diễn r từ a,b và ngược lại.",
-        "B": "Còn có thể cần lặp nhiều lần.",
-        "C": "Ví dụ a=8,b=3 cho dư 2, nhưng tính đúng của thuật toán không cần r luôn chia hết a."
+        "A": "Vì a=qb+r, một ước của a và b cũng chia r=a−qb. Ngược lại, một ước của b và r cũng chia a=qb+r. Hai cặp có cùng tập ước chung dương.",
+        "B": "Với a=14 và b=9, số dư đầu là 5 nhưng gcd(14,9)=1.",
+        "C": "Ví dụ a=11, b=4 có số dư 3, nhưng 3 không phải ước của 11."
       },
-      "takeaways": "a = qb+r nên có thể biểu diễn r từ a,b và ngược lại.",
+      "takeaways": "Vì a=qb+r, một ước của a và b cũng chia r=a−qb. Ngược lại, một ước của b và r cũng chia a=qb+r. Hai cặp có cùng tập ước chung dương.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -1888,15 +1888,15 @@
         "locator": "batch-03/bp/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "c00961b6e4615a19",
+      "contentHash": "1c21eddc1cc4dbd3",
       "semanticFingerprint": "5a65b5f244e548dd",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.138Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Sửa chiều chia hết của đáp án và thay phản ví dụ không hợp lệ."
       }
     },
     {
@@ -2628,7 +2628,7 @@
       "targetTrack": "Level 2 → 3",
       "questionType": "code-output",
       "question": "Với x=[0,2,0,3] dạng ndarray, đoạn gán sau cho kết quả gì?",
-      "codeSnippet": "x = np.array([0, 2, 0, 3])\nx[x == 0] = 9",
+      "codeSnippet": "import numpy as np\n\nx = np.array([0, 2, 0, 3])\nx[x == 0] = 9",
       "options": [
         {
           "key": "A",
@@ -2666,15 +2666,15 @@
         "locator": "batch-03/bd/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "9b5918338b475370",
-      "semanticFingerprint": "92bf45709d31f6e6",
+      "contentHash": "ac8231afe08ac540",
+      "semanticFingerprint": "465446db5db66074",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.229Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Bổ sung import NumPy và đối chiếu kết quả chạy."
       }
     },
     {

@@ -159,7 +159,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Biến đổi mỗi latency theo hàm log tăng nghiêm ngặt. Về thứ hạng, một quan sát vốn đứng ở p90 có đổi vị trí phần trăm không?",
+      "question": "Biến đổi mỗi latency dương theo hàm log tăng nghiêm ngặt. Về thứ hạng, một quan sát vốn đứng ở p90 có đổi vị trí phần trăm không?",
       "codeSnippet": "",
       "options": [
         {
@@ -198,15 +198,15 @@
         "locator": "batch-09/a/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "da468f417c727972",
-      "semanticFingerprint": "254e30fddb8edd67",
+      "contentHash": "cf3484a18693018a",
+      "semanticFingerprint": "9e6f4030beecf6fb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:22.807Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thêm miền dương cho phép log."
       }
     },
     {
@@ -217,7 +217,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Sensor thường không ghi kết quả với độ ẩm cao, nên giá trị quan sát có mean thấp hơn log kiểm tra độc lập. Vì sao sample mean quan sát không đại diện?",
+      "question": "Cảm biến đo độ ẩm thường không ghi kết quả khi độ ẩm thật cao, nên giá trị quan sát có mean thấp hơn log kiểm tra độc lập. Vì sao sample mean quan sát không đại diện?",
       "codeSnippet": "",
       "options": [
         {
@@ -256,15 +256,15 @@
         "locator": "batch-09/a/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "5fda5c8ece766fc3",
-      "semanticFingerprint": "9a23a4bdab16c016",
+      "contentHash": "4c17d95aa767bed9",
+      "semanticFingerprint": "49993570c7366c28",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:22.807Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu chính độ ẩm là biến đo bị thiếu."
       }
     },
     {
@@ -384,13 +384,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Dấu trừ triệt hiệu dương ở cross covariance bằng 0, không triệt độ bất định.",
+      "explanation": "Var(U−V)=Var(U)+Var(V)−2Cov(U,V). Hai ước lượng độc lập nên covariance bằng 0. Do đó SE của hiệu bằng √(3²+4²)=5.",
       "optionExplanations": {
-        "A": "Dấu trừ triệt hiệu dương ở cross covariance bằng 0, không triệt độ bất định.",
+        "A": "Var(U−V)=Var(U)+Var(V)−2Cov(U,V). Hai ước lượng độc lập nên covariance bằng 0. Do đó SE của hiệu bằng √(3²+4²)=5.",
         "B": "Sai số của hai ước lượng biến thiên độc lập chứ không cùng hướng cố định.",
         "C": "Độc lập không làm mẫu không có nhiễu."
       },
-      "takeaways": "Dấu trừ triệt hiệu dương ở cross covariance bằng 0, không triệt độ bất định.",
+      "takeaways": "Var(U−V)=Var(U)+Var(V)−2Cov(U,V). Hai ước lượng độc lập nên covariance bằng 0. Do đó SE của hiệu bằng √(3²+4²)=5.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -404,15 +404,15 @@
         "locator": "batch-09/a/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "2e8e5d8721743028",
       "semanticFingerprint": "a064ef56aa65f340",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:22.807Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay diễn đạt sai về hạng covariance bằng khai triển phương sai."
       }
     },
     {

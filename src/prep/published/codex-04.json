@@ -230,7 +230,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Lấy đúng năm linh kiện từ lô hữu hạn không hoàn lại, biết trong lô có đúng m linh kiện lỗi. Mô hình số linh kiện lỗi được rút là gì?",
+      "question": "Lấy mẫu ngẫu nhiên đơn gồm đúng năm linh kiện, không hoàn lại, từ một lô hữu hạn, biết trong lô có đúng m linh kiện lỗi. Mô hình số linh kiện lỗi được rút là gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -269,15 +269,15 @@
         "locator": "batch-04/a/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "e2dc34af9e0f15fb",
-      "semanticFingerprint": "a834a351c17ab776",
+      "contentHash": "abb13a734a1a3b58",
+      "semanticFingerprint": "535224e2dad223d1",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.352Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Điều kiện lấy mẫu ngẫu nhiên đơn của phân phối siêu bội."
       }
     },
     {
@@ -736,7 +736,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Normal-equations stability",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Khi giải least squares có feature gần phụ thuộc, vì sao QR thường được ưu tiên hơn việc tạo XᵀX và nghịch đảo trực tiếp?",
@@ -770,7 +770,7 @@
         "bank-group:math",
         "Normal-equations stability"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -778,15 +778,15 @@
         "locator": "batch-04/a/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "be2bd951e2be38e5",
       "semanticFingerprint": "593d9d4a42819fea",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.353Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {

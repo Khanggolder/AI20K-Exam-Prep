@@ -375,7 +375,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Numerical probability log domain",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Natural log probability của một biến cố bằng ln(1/4). Xác suất gốc của biến cố là bao nhiêu?",
@@ -392,7 +392,7 @@
         "bank-group:math",
         "Numerical probability log domain"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -400,7 +400,7 @@
         "locator": "batch-10/a/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -409,10 +409,10 @@
       "contentHash": "1e06bebcc6c6d573",
       "semanticFingerprint": "67ca8ef786a99a21",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:30.013Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 1/4."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -423,7 +423,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Hessian của f(x,y)=x²+4y². Phần tử khác đường chéo biểu diễn gì trong ví dụ này?",
+      "question": "Cho f(x,y)=x²+4y². Hai phần tử ngoài đường chéo của Hessian có giá trị gì và vì sao?",
       "codeSnippet": "",
       "options": [
         {
@@ -462,15 +462,15 @@
         "locator": "batch-10/a/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "c72333232a183641",
-      "semanticFingerprint": "e0973ac3e1cbf64f",
+      "contentHash": "736a54b61ef7eef0",
+      "semanticFingerprint": "ac65a2ac115a8750",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:30.013Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hỏi trực tiếp giá trị hai đạo hàm hỗn hợp."
       }
     },
     {
@@ -767,40 +767,40 @@
       "id": "ai20k-codex-10-bp-05",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Integer quotient negative floor",
+      "subtopic": "Python Unicode code point count and UTF-8 byte length",
       "difficulty": "Easy",
       "targetTrack": "Level 2 → 3",
       "questionType": "code-output",
-      "question": "Python in kết quả nào?",
-      "codeSnippet": "print(-5//2)",
+      "question": "Chuỗi s dưới đây gồm một code point U+00E9. Đoạn Python in cặp số nào?",
+      "codeSnippet": "s = \"\\u00e9\"\nprint(len(s), len(s.encode(\"utf-8\")))",
       "options": [
         {
           "key": "A",
-          "text": "−3"
+          "text": "1 1"
         },
         {
           "key": "B",
-          "text": "−2"
+          "text": "1 2"
         },
         {
           "key": "C",
-          "text": "−2,5"
+          "text": "2 2"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Chia sàn làm tròn xuống số nguyên dưới −2,5.",
+      "explanation": "len(s) đếm một code point. encode tạo bytes và len của kết quả đếm hai byte UTF-8.",
       "optionExplanations": {
-        "A": "Chia sàn làm tròn xuống số nguyên dưới −2,5.",
-        "B": "Đó là làm tròn về 0, khác chia sàn.",
-        "C": "Toán tử / mới cho thương thực ở đây."
+        "A": "U+00E9 không thuộc miền ASCII. UTF-8 cần hai byte cho code point này.",
+        "B": "len(s) đếm một code point. encode tạo bytes và len của kết quả đếm hai byte UTF-8.",
+        "C": "Độ dài hai là số byte sau mã hóa, không phải số code point trong str ban đầu."
       },
-      "takeaways": "Chia sàn làm tròn xuống số nguyên dưới −2,5.",
+      "takeaways": "len(s) đếm một code point. encode tạo bytes và len của kết quả đếm hai byte UTF-8.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Integer quotient negative floor"
+        "Python Unicode code point count and UTF-8 byte length"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -810,15 +810,19 @@
         "locator": "batch-10/bp/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "605667c5c23dc3b1",
-      "semanticFingerprint": "a5e97aa8bda1b4b9",
+      "contentHash": "4e33df441c56c494",
+      "semanticFingerprint": "bb58e91c256f00fd",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:30.013Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Thay bài chia sàn số âm lặp bằng phân biệt độ dài str và UTF-8."
+      },
+      "check": {
+        "kind": "python-output",
+        "language": "python"
       }
     },
     {
@@ -887,40 +891,40 @@
       "id": "ai20k-codex-10-bp-07",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Retrieving missing key fallback no insertion",
+      "subtopic": "Python dict insertion order on reassignment and reinsertion",
       "difficulty": "Easy",
       "targetTrack": "Level 2 → 3",
       "questionType": "code-output",
-      "question": "Sau lời gọi đầu, d có bao nhiêu phần tử theo dòng print?",
-      "codeSnippet": "d={};d.get(\"x\",9);print(len(d))",
+      "question": "Trong Python 3.8+, đoạn mã in danh sách khóa nào?",
+      "codeSnippet": "d = {\"api\": 1, \"ml\": 2, \"ops\": 3}\nd[\"api\"] = 4\ndel d[\"ml\"]\nd[\"ml\"] = 5\nprint(list(d))",
       "options": [
         {
           "key": "A",
-          "text": "0"
+          "text": "['ops', 'api', 'ml']"
         },
         {
           "key": "B",
-          "text": "1"
+          "text": "['api', 'ml', 'ops']"
         },
         {
           "key": "C",
-          "text": "9"
+          "text": "['api', 'ops', 'ml']"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "get trả fallback cho khóa thiếu mà không chèn vào dict.",
+      "explanation": "Cập nhật giá trị giữ vị trí của khóa hiện có. Khóa ml được xóa rồi chèn mới nên được đặt cuối.",
       "optionExplanations": {
-        "A": "get trả fallback cho khóa thiếu mà không chèn vào dict.",
-        "B": "setdefault có thể chèn, còn get không.",
-        "C": "9 là giá trị get trả về, không phải len."
+        "A": "Cập nhật giá trị cho api không đưa khóa đó về cuối.",
+        "B": "Xóa rồi chèn lại ml đưa khóa đó tới cuối, sau ops.",
+        "C": "Cập nhật giá trị giữ vị trí của khóa hiện có. Khóa ml được xóa rồi chèn mới nên được đặt cuối."
       },
-      "takeaways": "get trả fallback cho khóa thiếu mà không chèn vào dict.",
+      "takeaways": "Cập nhật giá trị giữ vị trí của khóa hiện có. Khóa ml được xóa rồi chèn mới nên được đặt cuối.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Retrieving missing key fallback no insertion"
+        "Python dict insertion order on reassignment and reinsertion"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -930,19 +934,19 @@
         "locator": "batch-10/bp/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "python-output",
         "language": "python"
       },
-      "contentHash": "b00d7a0026ddb786",
-      "semanticFingerprint": "46a635e9a91c4b2d",
+      "contentHash": "ad66c48764a891be",
+      "semanticFingerprint": "794ef37548b794fa",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:30.641Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Chạy đoạn Python trong sandbox Docker và so stdout với đáp án."
+        "notes": "Thay câu dict.get trùng bằng quy tắc thứ tự chèn khi sửa và chèn lại khóa."
       }
     },
     {
@@ -1288,40 +1292,40 @@
       "id": "ai20k-codex-10-bp-14",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Python alias nested shared lists fix",
+      "subtopic": "Python JSON object_pairs_hook duplicate keys",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Mỗi hàng kết quả phải là list riêng nhưng phép nhân list bị chia sẻ. Dùng cách nào tạo ba hàng độc lập?",
-      "codeSnippet": "rows=[[]]*3\nrows[0].append(7)",
+      "question": "Ứng dụng dùng Python json để đọc cấu hình và phải từ chối mọi khóa JSON xuất hiện nhiều lần trong cùng object. Decoder mặc định đã gộp hai giá trị port thành một. Cách sửa nào còn quan sát được tất cả cặp khóa–giá trị để phát hiện lỗi?",
+      "codeSnippet": "import json\n\nraw = '{\"port\": 80, \"port\": 443}'\nconfig = json.loads(raw)",
       "options": [
         {
           "key": "A",
-          "text": "Dùng [[] for _ in range(3)]"
+          "text": "Truyền object_hook và đếm khóa trong dict hook nhận được."
         },
         {
           "key": "B",
-          "text": "Dùng [[]]*3"
+          "text": "Truyền object_pairs_hook kiểm tra mỗi khóa trên danh sách các cặp theo thứ tự trước khi tạo dict."
         },
         {
           "key": "C",
-          "text": "Dùng list([[]]*3)"
+          "text": "Đặt strict=True rồi kiểm tra số khóa trong kết quả dict."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Mỗi vòng tạo một list mới.",
+      "explanation": "object_pairs_hook nhận danh sách các cặp cho mỗi object, kể cả khóa lặp. Hook có thể báo lỗi trước khi gộp cặp vào dict.",
       "optionExplanations": {
-        "A": "Mỗi vòng tạo một list mới.",
-        "B": "Các vị trí chia sẻ cùng list con.",
-        "C": "Chỉ tạo bản sao vỏ ngoài, vẫn giữ reference con."
+        "A": "object_hook nhận dict đã được tạo. Hai giá trị port không còn hiện diện dưới dạng hai cặp.",
+        "B": "object_pairs_hook nhận danh sách các cặp cho mỗi object, kể cả khóa lặp. Hook có thể báo lỗi trước khi gộp cặp vào dict.",
+        "C": "strict điều khiển ký tự điều khiển trong chuỗi JSON, không bắt khóa lặp."
       },
-      "takeaways": "Mỗi vòng tạo một list mới.",
+      "takeaways": "object_pairs_hook nhận danh sách các cặp cho mỗi object, kể cả khóa lặp. Hook có thể báo lỗi trước khi gộp cặp vào dict.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Python alias nested shared lists fix"
+        "Python JSON object_pairs_hook duplicate keys"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -1331,15 +1335,15 @@
         "locator": "batch-10/bp/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "dc748c7f228675d9",
-      "semanticFingerprint": "51e69edb00de35c4",
+      "contentHash": "1e4f7bdd2705d7f1",
+      "semanticFingerprint": "fb5c2b6f0daee0aa",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.738Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Thay câu lặp list con bằng phát hiện khóa JSON trùng lúc giải mã."
       }
     },
     {
@@ -3201,23 +3205,40 @@
       "id": "ai20k-codex-10-cv-05",
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
-      "subtopic": "Padding for patch-based vision counts",
+      "subtopic": "ViT absolute spatial position embeddings",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
-      "questionType": "numerical",
-      "question": "Ảnh 48×80 chia thành patch 16×16 không chồng lấp, không thêm token lớp. Có bao nhiêu patch?",
+      "questionType": "single-choice",
+      "question": "Bạn nạp checkpoint ViT có bảng positional embedding tuyệt đối học được, gồm một vị trí dành riêng cho [CLS] và một lưới vị trí cho patch. Khi fine-tune trên ảnh vuông lớn hơn, giữ nguyên kích thước patch, cách nào tái sử dụng bảng mà vẫn bảo toàn lân cận không gian?",
       "codeSnippet": "",
-      "options": [],
-      "correctAnswers": [
-        "15"
+      "options": [
+        {
+          "key": "A",
+          "text": "Nội suy bilinear toàn chuỗi, gồm cả vị trí [CLS], theo thứ tự các token đã làm phẳng."
+        },
+        {
+          "key": "B",
+          "text": "Tách vị trí [CLS]. Nội suy các embedding patch trên lưới hai chiều rồi nối lại vị trí [CLS] cũ."
+        },
+        {
+          "key": "C",
+          "text": "Chèn các bản sao của embedding [CLS] vào cuối bảng vị trí patch cho đến khi đủ độ dài."
+        }
       ],
-      "explanation": "Số vị trí patch theo hai trục là 3 và 5.",
-      "optionExplanations": {},
-      "takeaways": "Số vị trí patch theo hai trục là 3 và 5.",
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Đưa embeddings patch về lưới theo thứ tự tọa độ ban đầu, nội suy theo hai trục và làm phẳng lại. Embedding vị trí [CLS] được giữ riêng.",
+      "optionExplanations": {
+        "A": "Vị trí [CLS] không phải tọa độ ảnh. Chuỗi phẳng còn tạo lân cận giả ở điểm nối giữa hai hàng của lưới.",
+        "B": "Đưa embeddings patch về lưới theo thứ tự tọa độ ban đầu, nội suy theo hai trục và làm phẳng lại. Embedding vị trí [CLS] được giữ riêng.",
+        "C": "Các vị trí bổ sung sẽ mang cùng một vector của token đặc biệt, mất cấu trúc tọa độ của các patch."
+      },
+      "takeaways": "Đưa embeddings patch về lưới theo thứ tự tọa độ ban đầu, nội suy theo hai trục và làm phẳng lại. Embedding vị trí [CLS] được giữ riêng.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
-        "Padding for patch-based vision counts"
+        "ViT absolute spatial position embeddings"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -3227,19 +3248,15 @@
         "locator": "batch-10/cv/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "check": {
-        "kind": "arithmetic",
-        "expression": "3*5"
-      },
-      "contentHash": "8bafe078926b75ac",
-      "semanticFingerprint": "30d6740bfad88615",
+      "contentHash": "6cf8de39d437d830",
+      "semanticFingerprint": "d13fde19f9a07e01",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.740Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 3*5."
+        "notes": "Thay bài đếm patch lặp bằng cách điều chỉnh positional embeddings 2D của ViT."
       }
     },
     {

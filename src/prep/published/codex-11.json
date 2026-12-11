@@ -258,42 +258,25 @@
       "id": "ai20k-codex-11-a-06",
       "module": "A",
       "topic": "Toán & Thống kê",
-      "subtopic": "Matrix product rank composition",
-      "difficulty": "Medium",
+      "subtopic": "Rank and kernel of a rank-one identity update",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
-      "questionType": "single-choice",
-      "question": "A có rank 2, B có rank 1 và tích AB tồn tại. Cận trên mạnh nhất chỉ từ hai thông tin rank cho rank(AB) là gì?",
+      "questionType": "numerical",
+      "question": "Cho hai vector cột u,v trong R⁴ thỏa vᵀu=−1. Ma trận T=I₄+uvᵀ có rank bao nhiêu?",
       "codeSnippet": "",
-      "options": [
-        {
-          "key": "A",
-          "text": "1"
-        },
-        {
-          "key": "B",
-          "text": "2"
-        },
-        {
-          "key": "C",
-          "text": "3"
-        }
-      ],
+      "options": [],
       "correctAnswers": [
-        "A"
+        "3"
       ],
-      "explanation": "Ảnh của phép hợp thành có chiều không vượt ảnh của B và không vượt rank A.",
-      "optionExplanations": {
-        "A": "Ảnh của phép hợp thành có chiều không vượt ảnh của B và không vượt rank A.",
-        "B": "Đúng là một cận, nhưng giới hạn rank B cho cận chặt hơn.",
-        "C": "Rank khi hợp thành không cộng như tổng không gian độc lập."
-      },
-      "takeaways": "Ảnh của phép hợp thành có chiều không vượt ảnh của B và không vượt rank A.",
+      "explanation": "T u = u + u(vᵀu)=0 nên kernel chứa u. Nếu T x=0 thì x=−u(vᵀx), vì vậy mọi nghiệm trong kernel là bội của u. Do u khác 0, kernel có đúng một chiều và rank là 4−1.",
+      "optionExplanations": {},
+      "takeaways": "T u = u + u(vᵀu)=0 nên kernel chứa u. Nếu T x=0 thì x=−u(vᵀx), vì vậy mọi nghiệm trong kernel là bội của u. Do u khác 0, kernel có đúng một chiều và rank là 4−1.",
       "hints": [],
       "tags": [
         "bank-group:math",
-        "Matrix product rank composition"
+        "Rank and kernel of a rank-one identity update"
       ],
-      "estimatedTime": 75,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -301,15 +284,15 @@
         "locator": "batch-11/a/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 3,
       "validationStatus": "Approved",
-      "contentHash": "429b774abc567854",
-      "semanticFingerprint": "98be4f4ba2dc3476",
+      "contentHash": "c7880fe9ca671f7e",
+      "semanticFingerprint": "2dcede70c56695e9",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:22.093Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -374,40 +357,23 @@
       "id": "ai20k-codex-11-a-08",
       "module": "A",
       "topic": "Toán & Thống kê",
-      "subtopic": "Covariance centering constant invariance",
+      "subtopic": "Chebyshev bound within a strict symmetric interval",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
-      "questionType": "scenario",
-      "question": "Thời gian chờ X của mọi quan sát bị lệch thêm đúng 20 ms, còn Y giữ nguyên. Cov(X,Y) theo cùng quy ước mẫu bị ảnh hưởng thế nào?",
+      "questionType": "numerical",
+      "question": "Một đại lượng X có kỳ vọng μ và phương sai 9. Chưa biết dạng phân phối. Theo bất đẳng thức Chebyshev, P(|X−μ|<12) có cận dưới bằng bao nhiêu? Nhập tỉ lệ thập phân.",
       "codeSnippet": "",
-      "options": [
-        {
-          "key": "A",
-          "text": "Giữ nguyên"
-        },
-        {
-          "key": "B",
-          "text": "Tăng đúng 20"
-        },
-        {
-          "key": "C",
-          "text": "Đổi dấu"
-        }
-      ],
+      "options": [],
       "correctAnswers": [
-        "A"
+        "0.9375"
       ],
-      "explanation": "X và mean X cùng dịch 20 ms nên mỗi độ lệch tâm của X không đổi.",
-      "optionExplanations": {
-        "A": "X và mean X cùng dịch 20 ms nên mỗi độ lệch tâm của X không đổi.",
-        "B": "Covariance không cộng offset tuyệt đối của biến.",
-        "C": "Dịch hằng không phản ánh đảo chiều trục dữ liệu."
-      },
-      "takeaways": "X và mean X cùng dịch 20 ms nên mỗi độ lệch tâm của X không đổi.",
+      "explanation": "P(|X−μ|≥12) ≤ 9/12²=1/16. Lấy biến cố bù cho cận dưới 15/16=0,9375.",
+      "optionExplanations": {},
+      "takeaways": "P(|X−μ|≥12) ≤ 9/12²=1/16. Lấy biến cố bù cho cận dưới 15/16=0,9375.",
       "hints": [],
       "tags": [
         "bank-group:math",
-        "Covariance centering constant invariance"
+        "Chebyshev bound within a strict symmetric interval"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -417,38 +383,42 @@
         "locator": "batch-11/a/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "bb26e9c5f8577916",
-      "semanticFingerprint": "cb000ac21dd32650",
+      "contentHash": "ef35b37b2330e339",
+      "semanticFingerprint": "9797fbc2b1d19390",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:22.094Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay bài covariance bất biến khi dịch bằng tính cận Chebyshev."
+      },
+      "check": {
+        "kind": "arithmetic",
+        "expression": "1-9/(12^2)"
       }
     },
     {
       "id": "ai20k-codex-11-a-09",
       "module": "A",
       "topic": "Toán & Thống kê",
-      "subtopic": "Projection residual orthogonal coordinate",
+      "subtopic": "Gershgorin lower bound for a real symmetric matrix",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "Chiếu u=(2,3) trực giao lên span của v=(1,1). Thành phần thứ nhất của residual u−proj_v(u) bằng bao nhiêu?",
+      "question": "Ma trận đối xứng thực có ba hàng (6,−2,1), (−2,5,2), (1,2,7). Cận dưới Gershgorin theo hàng là giá trị nhỏ nhất của aᵢᵢ trừ tổng trị tuyệt đối các phần tử ngoài đường chéo hàng i. Cận dưới này cho trị riêng nhỏ nhất bằng bao nhiêu?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
-        "-0.5"
+        "1"
       ],
-      "explanation": "Hệ số chiếu là (2+3)/2=2,5; sau đó lấy 2−2,5.",
+      "explanation": "Ba bán kính hàng là 3, 4 và 3. Các đầu mút dưới lần lượt là 6−3=3, 5−4=1 và 7−3=4. Lấy giá trị nhỏ nhất là 1.",
       "optionExplanations": {},
-      "takeaways": "Hệ số chiếu là (2+3)/2=2,5; sau đó lấy 2−2,5.",
+      "takeaways": "Ba bán kính hàng là 3, 4 và 3. Các đầu mút dưới lần lượt là 6−3=3, 5−4=1 và 7−3=4. Lấy giá trị nhỏ nhất là 1.",
       "hints": [],
       "tags": [
         "bank-group:math",
-        "Projection residual orthogonal coordinate"
+        "Gershgorin lower bound for a real symmetric matrix"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -458,19 +428,19 @@
         "locator": "batch-11/a/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
-        "expression": "2-(2+3)/(1+1)"
+        "expression": "5-(2+2)"
       },
-      "contentHash": "aa66b59c06b0c289",
-      "semanticFingerprint": "a07757a49cc0ce41",
+      "contentHash": "a250a26a2dfc0b70",
+      "semanticFingerprint": "21786e81d47a2a69",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:22.094Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 2-(2+3)/(1+1)."
+        "notes": "Thay phép chiếu lặp bằng bài tính cận phổ Gershgorin."
       }
     },
     {
@@ -478,7 +448,7 @@
       "module": "A",
       "topic": "Toán & Thống kê",
       "subtopic": "Delta method derivative scale uncertainty",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Ước lượng T gần chuẩn quanh 4 với phương sai nhỏ khoảng 0,04. Dùng delta method bậc nhất cho g(t)=t², phương sai xấp xỉ của g(T) là bao nhiêu?",
@@ -495,7 +465,7 @@
         "bank-group:math",
         "Delta method derivative scale uncertainty"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -503,7 +473,7 @@
         "locator": "batch-11/a/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -512,10 +482,10 @@
       "contentHash": "25009d539f9d81c3",
       "semanticFingerprint": "60c8e64532a79e5a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:22.094Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: (2*4)^2*0.04."
+        "notes": "Hiệu chỉnh độ khó theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -882,40 +852,40 @@
       "id": "ai20k-codex-11-bp-07",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Character in position last index",
+      "subtopic": "Python str.partition at first separator",
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "code-output",
-      "question": "Python in ký tự nào khi dùng index -1?",
-      "codeSnippet": "print(\"abcd\"[-1])",
+      "question": "Đoạn Python sau in tuple nào?",
+      "codeSnippet": "print(\"svc:ready:retry\".partition(\":\"))",
       "options": [
         {
           "key": "A",
-          "text": "d"
+          "text": "('svc:ready', ':', 'retry')"
         },
         {
           "key": "B",
-          "text": "a"
+          "text": "('svc', 'ready', 'retry')"
         },
         {
           "key": "C",
-          "text": "c"
+          "text": "('svc', ':', 'ready:retry')"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "Index -1 lấy phần tử cuối của chuỗi không rỗng.",
+      "explanation": "partition chia tại dấu hai chấm đầu tiên, trả về phần trước, chính dấu phân cách và toàn bộ phần sau.",
       "optionExplanations": {
-        "A": "Index -1 lấy phần tử cuối của chuỗi không rỗng.",
-        "B": "Index 0 lấy ký tự đầu.",
-        "C": "Index -2 lấy ký tự áp cuối."
+        "A": "Đây là kết quả của rpartition, dùng lần xuất hiện cuối cùng.",
+        "B": "partition giữ dấu phân cách được chọn ở phần tử giữa và không tách tiếp phần đuôi.",
+        "C": "partition chia tại dấu hai chấm đầu tiên, trả về phần trước, chính dấu phân cách và toàn bộ phần sau."
       },
-      "takeaways": "Index -1 lấy phần tử cuối của chuỗi không rỗng.",
+      "takeaways": "partition chia tại dấu hai chấm đầu tiên, trả về phần trước, chính dấu phân cách và toàn bộ phần sau.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Character in position last index"
+        "Python str.partition at first separator"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -925,19 +895,19 @@
         "locator": "batch-11/bp/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "python-output",
         "language": "python"
       },
-      "contentHash": "8d3fd1524173fe2b",
-      "semanticFingerprint": "f0071f41ace0661c",
+      "contentHash": "61e74be0f0ea1059",
+      "semanticFingerprint": "76aec38e5d83dc54",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:23.822Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Chạy đoạn Python trong sandbox Docker và so stdout với đáp án."
+        "notes": "Thay bài index -1 lặp bằng quy tắc str.partition tại lần khớp đầu tiên."
       }
     },
     {
