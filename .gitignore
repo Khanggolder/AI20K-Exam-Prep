@@ -2,6 +2,7 @@ node_modules/
 dist/
 .env
 .env.*
+!.env.example
 .dev.vars
 .dev.vars.*
 .DS_Store
@@ -13,6 +14,13 @@ yarn-error.log*
 pnpm-debug.log*
 tsconfig.tsbuildinfo
 .study-cache/
+*.local.json
+*.backup.json
+ai20k-backup.json
+ai20k-error-notebook.*
+ai20k-question-reports.json
+ai20k-question-bank.json
+ai20k-generation.json
 output/playwright/
 .playwright-cli/
 

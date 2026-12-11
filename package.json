@@ -20,10 +20,13 @@
     "validate:finals:complete": "node scripts/validate-finals.mjs --complete",
     "validate:finals:phase1": "node scripts/validate-finals.mjs --phase1-complete",
     "test:crown": "node scripts/test-crown.mjs",
-    "test": "npm run validate",
+    "test": "npm run validate && node --experimental-strip-types --disable-warning=ExperimentalWarning --test scripts/bank-generation.test.mjs",
     "lint": "eslint .",
     "prebank:audit": "npm run materialize:new-exams",
-    "bank:audit": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/audit-bank.mjs"
+    "bank:audit": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/audit-bank.mjs",
+    "bank:generate": "node --env-file-if-exists=.env --experimental-strip-types --disable-warning=ExperimentalWarning scripts/bank-cli.mjs generate",
+    "bank:review": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/bank-cli.mjs review",
+    "bank:check": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/bank-cli.mjs check"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.0",
