@@ -395,15 +395,112 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 03	ai20k-codex-03-a-18	đối chiếu đầy đủ	1	1	Unconstrained update .3−.5*(−2)=1.3, project to upper boundary	—	—
 03	ai20k-codex-03-a-19	đối chiếu đầy đủ	A	A	Jensen; strictness depends on convexity and X distribution	—	—
 03	ai20k-codex-03-a-20	đối chiếu đầy đủ	0.5	0.5	abs(1−2*.25)	—	—
-03	ai20k-codex-03-bp-01	kiểm tra có chọn lọc	—	—	—	python	—
-03	ai20k-codex-03-bp-02	kiểm tra có chọn lọc	—	—	—	python	—
-03	ai20k-codex-03-bp-05	kiểm tra có chọn lọc	—	—	—	python	—
-03	ai20k-codex-03-bp-07	kiểm tra có chọn lọc	—	—	—	python	—
-03	ai20k-codex-03-bp-10	kiểm tra có chọn lọc	—	—	—	python	—
-03	ai20k-codex-03-bp-15	kiểm tra có chọn lọc	—	—	—	—	—
-03	ai20k-codex-03-bd-06	kiểm tra có chọn lọc	—	—	—	sql	—
-03	ai20k-codex-03-bd-07	kiểm tra có chọn lọc	—	—	—	python	—
-03	ai20k-codex-03-bd-15	kiểm tra có chọn lọc	—	—	—	sql	—
+03	ai20k-codex-03-bp-01	đối chiếu đầy đủ	A	A	Start2 step2 exclusive stop8 yields 2,4,6	python	—
+03	ai20k-codex-03-bp-02	đối chiếu đầy đủ	A	A	No-arg split strips/collapses whitespace; join with one separator	python	—
+03	ai20k-codex-03-bp-03	đối chiếu đầy đủ	A	A	Grouping parentheses value int; trailing comma creates tuple	—	—
+03	ai20k-codex-03-bp-04	đối chiếu đầy đủ	A	A	Dict membership tests keys, dark is a value	—	—
+03	ai20k-codex-03-bp-05	đối chiếu đầy đủ	A	A	Exactly two fractional digits and default decimal point	python	—
+03	ai20k-codex-03-bp-06	đối chiếu đầy đủ	A	A	Two stars unpack mapping into kwargs; single star supplies keys as positional	—	—
+03	ai20k-codex-03-bp-07	đối chiếu đầy đủ	A	A	Score 7 first, tie sorted An before Bao	python	—
+03	ai20k-codex-03-bp-08	đối chiếu đầy đủ	A	A	Deepcopy recursively clones plain nested dict; all others shallow	—	—
+03	ai20k-codex-03-bp-09	đối chiếu đầy đủ	A	A	def permits statements; lambda expression only	—	—
+03	ai20k-codex-03-bp-10	đối chiếu đầy đủ	A	A	Outermost iterable evaluated at generator creation, rebinding data later doesn't change it	python	—
+03	ai20k-codex-03-bp-11	đối chiếu đầy đủ	A	A	Catch targeted runtime failure instead of masking other bugs	—	—
+03	ai20k-codex-03-bp-12	đối chiếu đầy đủ	A	A	Close active generator to unwind context; break does not own resource	—	—
+03	ai20k-codex-03-bp-13	đối chiếu đầy đủ	A	A	Atomic logical RMW or serialize full update; write-only lock leaves lost-update race	—	—
+03	ai20k-codex-03-bp-14	đối chiếu đầy đủ	36	36	8*9/2	—	—
+03	ai20k-codex-03-bp-15	đối chiếu đầy đủ	A intended	A	Use divisors d: d divides a,b iff d divides b,r; original says reverse	python	—
+03	ai20k-codex-03-bp-16	đối chiếu đầy đủ	A	A	Distinct preorder root gives unique inorder partition recursively	—	—
+03	ai20k-codex-03-bp-17	đối chiếu đầy đủ	A	A	DAG shortest path relax once in topological order O(V+E), even with negative edges	—	—
+03	ai20k-codex-03-bp-18	đối chiếu đầy đủ	128	128	1024 IDs /8 bits per byte	—	—
+03	ai20k-codex-03-bp-19	đối chiếu đầy đủ	A	A	Hash lookup node then O(1) detach/reinsert via both pointers	—	—
+03	ai20k-codex-03-bp-20	đối chiếu đầy đủ	A	A	Expected O(n) randomized selection with distinct keys or 3-way partition | add distinct keys or partition choice	—	Expert → Hard
+03	ai20k-codex-03-bp-21	đối chiếu đầy đủ	A	A	A cycle among distinct SCCs implies mutual reachability and merge | missing say maximal strongly connected sets	—	Expert → Hard
+03	ai20k-codex-03-bp-22	đối chiếu đầy đủ	A	A	Equivariance to row permutation for independent predictions	—	—
+03	ai20k-codex-03-bd-01	đối chiếu đầy đủ	A	A	Two axes; lengths and total elements separate | duplicate 11-bd-03	python	—
+03	ai20k-codex-03-bd-02	đối chiếu đầy đủ	3	3	Three truthy bool entries	—	—
+03	ai20k-codex-03-bd-03	đối chiếu đầy đủ	A	A	Integer cast truncates toward zero, not floor or round	—	—
+03	ai20k-codex-03-bd-04	đối chiếu đầy đủ	A	A	Rename columns mapping old to new, returns DataFrame, index separate	—	—
+03	ai20k-codex-03-bd-05	đối chiếu đầy đủ	A	A	SELECT aliases output, does not change original schema	—	—
+03	ai20k-codex-03-bd-06	đối chiếu đầy đủ	3	3	Max4 minus min1	sql	—
+03	ai20k-codex-03-bd-07	đối chiếu đầy đủ	A	A	Mask assignment changes positions0,2	python	—
+03	ai20k-codex-03-bd-08	đối chiếu đầy đủ	A	A	Einstein d reduced, batch index reused on both inputs	python	—
+03	ai20k-codex-03-bd-09	đối chiếu đầy đủ	A	A	Real finite array clip clamps both sides; sign and where miss constraints | specify finite reals	—	—
+03	ai20k-codex-03-bd-10	đối chiếu đầy đủ	A	A	Melt wide columns to variable/value for each input row, name subject/score and ensure unique id | missing names or clarify subject coding	python	—
+03	ai20k-codex-03-bd-11	đối chiếu đầy đủ	A	A	Conditional forward fill limited by freshness, never use future readings	—	—
+03	ai20k-codex-03-bd-12	đối chiếu đầy đủ	A	A	Exclusive right edge t removes current and every simultaneous event	—	—
+03	ai20k-codex-03-bd-13	đối chiếu đầy đủ	A	A	SQL arithmetic with null propagates unknown	—	—
+03	ai20k-codex-03-bd-14	đối chiếu đầy đủ	A	A	Composite index order gives contiguous tenant and time scan; planner may use skip scans depending engine	—	—
+03	ai20k-codex-03-bd-15	đối chiếu đầy đủ	10	10	Category b rows 2+8	sql	—
+03	ai20k-codex-03-bd-16	đối chiếu đầy đủ	A	A	LAG gives previous within ordered partition, not LEAD or AVG	—	—
+03	ai20k-codex-03-bd-17	đối chiếu đầy đủ	A	A	Use repeatable snapshot transaction matching actual isolation engine	—	—
+03	ai20k-codex-03-bd-18	đối chiếu đầy đủ	A	A	Separate absent/null/default, deploy backwards compatible staged parser	—	—
+03	ai20k-codex-03-bd-19	đối chiếu đầy đủ	A	A	Preserve good records and quarantine diagnostics for bad records	—	—
+03	ai20k-codex-03-bd-20	đối chiếu đầy đủ	A	A	Lossless decimal string preserves integer outside JS safe range	—	—
+03	ai20k-codex-03-cm-01	đối chiếu đầy đủ	A	A	Daily observed counts matching forecast target date, future covariates not labels	—	—
+03	ai20k-codex-03-cm-02	đối chiếu đầy đủ	A	A	Known binary labels define supervised classification	—	—
+03	ai20k-codex-03-cm-03	đối chiếu đầy đủ	A	A	Positive truth predicted negative	—	—
+03	ai20k-codex-03-cm-04	đối chiếu đầy đủ	10	10	3*4−2	—	—
+03	ai20k-codex-03-cm-05	đối chiếu đầy đủ	A	A	Tune on validation, independent heldout test	—	—
+03	ai20k-codex-03-cm-06	đối chiếu đầy đủ	A	A	β² increases penalty of low recall in harmonic combination	—	—
+03	ai20k-codex-03-cm-07	đối chiếu đầy đủ	A	A	dot=norm product *cos, equal nonzero angles still impacted by norm	—	—
+03	ai20k-codex-03-cm-08	đối chiếu đầy đủ	A	A	Kernel trick evaluates inner product in feature space implicitly	—	—
+03	ai20k-codex-03-cm-09	đối chiếu đầy đủ	A	A	Missingness flag distinguishes imputed values; known at prediction time	—	—
+03	ai20k-codex-03-cm-10	đối chiếu đầy đủ	A	A	Distance/cost-sensitive metrics preserve ordered consequences	—	—
+03	ai20k-codex-03-cm-11	đối chiếu đầy đủ	A	A	Unlabeled positives can appear false positives, depress naive precision	—	—
+03	ai20k-codex-03-cm-12	đối chiếu đầy đủ	A	A	Expected pinball loss minimized by τ-quantile	—	—
+03	ai20k-codex-03-cm-13	đối chiếu đầy đủ	A	A	Residual spread grows with output, heteroscedasticity matters for intervals	—	—
+03	ai20k-codex-03-cm-14	đối chiếu đầy đủ	A	A	OOF base predictions keep each meta feature from same-row fit	—	—
+03	ai20k-codex-03-cm-15	đối chiếu đầy đủ	A	A	P(x | y) stable, p(y) shifts, posterior and calibration can change	—	—
+03	ai20k-codex-03-cv-01	đối chiếu đầy đủ	A	A	max=4, not average2.5	—	—
+03	ai20k-codex-03-cv-02	đối chiếu đầy đủ	A	A	RGB channels not instances or width	—	—
+03	ai20k-codex-03-cv-03	đối chiếu đầy đủ	28	28	4*6 weights +4 biases	—	—
+03	ai20k-codex-03-cv-04	đối chiếu đầy đủ	A	A	Cell tied across time	—	—
+03	ai20k-codex-03-cv-05	đối chiếu đầy đủ	A	A	Independent unit-variance components give dot variance d_k, divide sqrt d to normalize variance | clarify assumptions in explanation	—	—
+03	ai20k-codex-03-cv-06	đối chiếu đầy đủ	A	A	Use velocity units per time and integrate across variable Δt	—	—
+03	ai20k-codex-03-cv-07	đối chiếu đầy đủ	A	A	Nearest neighbor copies valid discrete labels, bilinear/cubic interpolate numeric IDs	—	Hard → Medium
+03	ai20k-codex-03-cv-08	đối chiếu đầy đủ	A	A	Average H,W only, one scalar per channel per sample	—	—
+03	ai20k-codex-03-cv-09	đối chiếu đầy đủ	A	A	Both empty gives 0/0. Convention affects macro average	—	—
+03	ai20k-codex-03-cv-10	đối chiếu đầy đủ	A	A	Global class score learning can use proxies without requiring geometric labels	—	—
+03	ai20k-codex-03-cv-11	đối chiếu đầy đủ	A	A	GroupNorm within sample by channel groups, not batch	—	Expert → Medium
+03	ai20k-codex-03-cl-01	đối chiếu đầy đủ	A	A	Retrieved text context grounds generation and does not update parameters	—	—
+03	ai20k-codex-03-cl-02	đối chiếu đầy đủ	A	A	Prefix condition, can't observe future labels | clarify total n≥5 or existing step	—	—
+03	ai20k-codex-03-cl-03	đối chiếu đầy đủ	k	k	top-k candidate bound	—	—
+03	ai20k-codex-03-cl-04	đối chiếu đầy đủ	A	A	Numerator fixed positive, denominator 4→8 so precision halves, recall constant	—	—
+03	ai20k-codex-03-cl-05	đối chiếu đầy đủ	A	A	Prefill processes prompt and caches keys/values	—	—
+03	ai20k-codex-03-cl-06	đối chiếu đầy đủ	38400	38400	32*12*100 KiB	—	—
+03	ai20k-codex-03-cl-07	đối chiếu đầy đủ	A	A	Align subword to word and consistent loss/decoding; BIO continuation needs explicit policy	—	—
+03	ai20k-codex-03-cl-08	đối chiếu đầy đủ	A	A	Preserve names and units in self-contained table chunks	—	—
+03	ai20k-codex-03-cl-09	đối chiếu đầy đủ	A	A	RRF uses ranks, no need normalize raw score	—	—
+03	ai20k-codex-03-cl-10	đối chiếu đầy đủ	A	A	Dedup and refill by distinct candidates; context copies waste budget	—	—
+03	ai20k-codex-03-cl-11	đối chiếu đầy đủ	A	A	Hold generator and rubric fixed, give oracle evidence then compare	—	—
+03	ai20k-codex-03-cl-12	đối chiếu đầy đủ	A	A	Select lightweight adapter per request against shared base	—	—
+03	ai20k-codex-03-cl-13	đối chiếu đầy đủ	A,B	A,B	Independent inputs permit parallel; ID mapping gives order-invariant correct grouping	—	—
+03	ai20k-codex-03-cl-14	đối chiếu đầy đủ	A	A	Revalidate frozen approved action against current version, if changed obtain new approval	—	—
+03	ai20k-codex-03-ci-01	đối chiếu đầy đủ	A	A	Runtime instance of image with process/writable state, multiple containers per image	—	—
+03	ai20k-codex-03-ci-02	đối chiếu đầy đủ	A	A	Canary bias corrected with representative cohorts and subgroup guardrails	—	—
+03	ai20k-codex-03-ci-03	đối chiếu đầy đủ	A	A	Measure separate cold and warm requests on repeatable worker lifecycle	—	—
+03	ai20k-codex-03-ci-04	đối chiếu đầy đủ	A	A	Enforce byte limit at ingress under streaming, after read too late	—	—
+03	ai20k-codex-03-ci-05	đối chiếu đầy đủ	A	A	Distributed trace decomposition by request, compare stage for same tail request	—	—
+03	ai20k-codex-03-ci-06	đối chiếu đầy đủ	A	A	Similarity in lengths reduces padding; budget token count and wait	—	—
+03	ai20k-codex-03-ci-07	đối chiếu đầy đủ	A	A	Check service healthy plus artifact/config/data consistency for equivalent failover	—	—
+03	ai20k-codex-03-ci-08	đối chiếu đầy đủ	A	A	Tail selection uses status and total latency, sampling strategies might buffer data	—	—
+03	ai20k-codex-03-d-01	đối chiếu đầy đủ	A	A	Biconditional equal truth values	—	—
+03	ai20k-codex-03-d-02	đối chiếu đầy đủ	750	750	.75*1000	—	—
+03	ai20k-codex-03-d-03	đối chiếu đầy đủ	15	15	75−60 percentage points, relative increase25%	—	—
+03	ai20k-codex-03-d-04	đối chiếu đầy đủ	A	A	Clarify eligible users and time window before implementing	—	—
+03	ai20k-codex-03-d-05	đối chiếu đầy đủ	A	A	Urgent entails both high and not high ⇒ no valid urgent assignments	—	—
+03	ai20k-codex-03-d-06	đối chiếu đầy đủ	A	A	Finite passed tests don't prove every input	—	—
+03	ai20k-codex-03-d-07	đối chiếu đầy đủ	A	A	Independent estimates before seeing anchor	—	—
+03	ai20k-codex-03-d-08	đối chiếu đầy đủ	A	A	Explainability requirements depend on affected decision, stakeholder and action	—	—
+03	ai20k-codex-03-d-09	đối chiếu đầy đủ	A	A	Source/version + transformation and schedule lineage	—	—
+03	ai20k-codex-03-d-10	đối chiếu đầy đủ	A	A	Least privilege exact config read scope	—	—
+03	ai20k-codex-03-d-11	đối chiếu đầy đủ	A	A	New environment requires new approval scope and validation	—	—
+03	ai20k-codex-03-d-12	đối chiếu đầy đủ	A	A	Escalate evidence to authorized approver, document decision	—	—
+03	ai20k-codex-03-d-13	đối chiếu đầy đủ	A	A	Review flow, downstream processor controls and approval before sending data	—	—
+03	ai20k-codex-03-d-14	đối chiếu đầy đủ	A	A	Cluster assignment addresses partial interference, cluster-aware analysis	—	—
+03	ai20k-codex-03-d-15	đối chiếu đầy đủ	A	A	Measure resolved outcomes + guardrails + random audit against gaming	—	—
+03	ai20k-codex-03-d-16	đối chiếu đầy đủ	A	A	Revoke privileges in actual systems on role exit then verify	—	—
 04	ai20k-codex-04-a-01	đối chiếu đầy đủ	A	A	Integer 0≤N≤2	—	—
 04	ai20k-codex-04-a-02	đối chiếu đầy đủ	A	A	B three, C two, A one	—	—
 04	ai20k-codex-04-a-03	đối chiếu đầy đủ	1.2	1.2	Positive r²=1.44, r=1.2	—	—
@@ -422,10 +519,114 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 04	ai20k-codex-04-a-16	đối chiếu đầy đủ	A	A	Subtract rounded almost equal values then divide by h amplifies roundoff	—	—
 04	ai20k-codex-04-a-17	đối chiếu đầy đủ	A	A	-w²≤0 equality at 0	—	—
 04	ai20k-codex-04-a-18	đối chiếu đầy đủ	0.25	0.25	Integral 0..1/2 2x dx=(1/2)^2	—	—
-04	ai20k-codex-04-bp-03	kiểm tra có chọn lọc	—	—	—	python	—
-04	ai20k-codex-04-bp-06	kiểm tra có chọn lọc	—	—	—	python	—
-04	ai20k-codex-04-bp-07	kiểm tra có chọn lọc	—	—	—	python	—
-04	ai20k-codex-04-bd-13	kiểm tra có chọn lọc	—	—	—	sql	—
+04	ai20k-codex-04-bp-01	đối chiếu đầy đủ	A	A	Exponentiation right associative; 2^(3²)=512	—	—
+04	ai20k-codex-04-bp-02	đối chiếu đầy đủ	A	A	append mutates and returns None; extend also None	—	—
+04	ai20k-codex-04-bp-03	đối chiếu đầy đủ	A	A	Descending sorted creates list, not in-place return	python	—
+04	ai20k-codex-04-bp-04	đối chiếu đầy đủ	A	A	Slash marks parameters before it positional-only	—	—
+04	ai20k-codex-04-bp-05	đối chiếu đầy đủ	A	A	Star makes following params keyword-only; a required	—	—
+04	ai20k-codex-04-bp-06	đối chiếu đầy đủ	A	A	int accepts whitespace and sign around valid decimal digits	python	—
+04	ai20k-codex-04-bp-07	đối chiếu đầy đủ	A	A	Dynamic view reflects dict changes, no iterator exercised	python	—
+04	ai20k-codex-04-bp-08	đối chiếu đầy đủ	A	A	Advance to suspended yield before non-None send	—	Expert → Medium
+04	ai20k-codex-04-bp-09	đối chiếu đầy đủ	A	A	Construct decimal directly or fixed minor units, avoid binary rounding already incurred	—	—
+04	ai20k-codex-04-bp-10	đối chiếu đầy đủ	A	A	fullmatch covers whole input, re.match allows trailing, search interior anywhere	—	—
+04	ai20k-codex-04-bp-11	đối chiếu đầy đủ	A	A	append file mode, w truncates r cannot write	—	—
+04	ai20k-codex-04-bp-12	đối chiếu đầy đủ	A	A	classmethod receives runtime subclass via cls	—	—
+04	ai20k-codex-04-bp-13	đối chiếu đầy đủ	A	A	wraps copies metadata and provides wrapped attribute	—	—
+04	ai20k-codex-04-bp-14	đối chiếu đầy đủ	A	A	Path joins relative segment with platform delimiter	—	—
+04	ai20k-codex-04-bp-15	đối chiếu đầy đủ	A	A	Queue starts with exactly current level; children appended later not counted	—	—
+04	ai20k-codex-04-bp-16	đối chiếu đầy đủ	A	A	Undo mutable state after returning to isolate siblings	—	—
+04	ai20k-codex-04-bp-17	đối chiếu đầy đủ	A	A	Gray is ancestor in active DFS, back edge closes directed cycle	—	—
+04	ai20k-codex-04-bp-18	đối chiếu đầy đủ	A	A	Component of s cut has no crossing edges, nonnegative means 0 minimum	—	—
+04	ai20k-codex-04-bp-19	đối chiếu đầy đủ	A	A	Store actual edges only, array all Unicode codepoints waste and one child insufficient	—	—
+04	ai20k-codex-04-bp-20	đối chiếu đầy đủ	A	A	Fix digest, encoding and bucket count for reproducible partition	—	—
+04	ai20k-codex-04-bp-21	đối chiếu đầy đủ	A	A	DP state shortest edit distance between prefixes	—	—
+04	ai20k-codex-04-bp-22	đối chiếu đầy đủ	A	A	Schema-matched fixtures plus integration contract validation	—	—
+04	ai20k-codex-04-bd-01	đối chiếu đầy đủ	A	A	1.5 and −.25 exact dyadic rationals in float64, int/bool lose	—	—
+04	ai20k-codex-04-bd-02	đối chiếu đầy đủ	A	A	1*2+3*4=14, elementwise no reduction incorrect	—	—
+04	ai20k-codex-04-bd-03	đối chiếu đầy đủ	A	A	Any true input true | specify ndarray mask, Python list has no .any	python	—
+04	ai20k-codex-04-bd-04	đối chiếu đầy đủ	A	A	Label slice includes both endpoints with given unique order	python	—
+04	ai20k-codex-04-bd-05	đối chiếu đầy đủ	A	A	Sorted unique 2,4; counts 3,2	python	—
+04	ai20k-codex-04-bd-06	đối chiếu đầy đủ	A	A	Strip and mark blanks according to domain; isna only checks missing representations	—	—
+04	ai20k-codex-04-bd-07	đối chiếu đầy đủ	A	A	Observed categorical groups only; dropna controls NA not unused categories	python	—
+04	ai20k-codex-04-bd-08	đối chiếu đầy đủ	A	A	Offline uses future observation beyond prediction cut	—	—
+04	ai20k-codex-04-bd-09	đối chiếu đầy đủ	A	A	DESC numeric high first, explicit NULLS LAST	—	—
+04	ai20k-codex-04-bd-10	đối chiếu đầy đủ	A	A	Scalar AVG subquery distinct scope	—	—
+04	ai20k-codex-04-bd-11	đối chiếu đầy đủ	A	A	Qualify users.id against events.id, assume not aliased	—	—
+04	ai20k-codex-04-bd-12	đối chiếu đầy đủ	A	A	NULLIF zero→NULL, division becomes NULL | missing noninteger arithmetic for a ratio	sql-postgres	—
+04	ai20k-codex-04-bd-13	đối chiếu đầy đủ	2	2	C(2,2)+C(2,2), order prevents symmetric duplicates	sql	—
+04	ai20k-codex-04-bd-14	đối chiếu đầy đủ	A	A	EXCEPT DISTINCT by default difference, not intersection or union	—	—
+04	ai20k-codex-04-bd-15	đối chiếu đầy đủ	A	A	Assert both writes rolled back and state unchanged	—	—
+04	ai20k-codex-04-bd-16	đối chiếu đầy đủ	A	A	Aggregate per category/product then partitioned Row_Number with unique tie-breaker | clarify exactly 3 and specify ROW_NUMBER	python	Expert → Hard
+04	ai20k-codex-04-bd-17	đối chiếu đầy đủ	A	A	Nonoverlap with consistent endpoint convention ensures at most one match	—	—
+04	ai20k-codex-04-bd-18	đối chiếu đầy đủ	A	A	Coalesce small files while retaining safe writes and lineage	—	—
+04	ai20k-codex-04-bd-19	đối chiếu đầy đủ	A	A	Nonmissing and unique fixes required key	—	—
+04	ai20k-codex-04-bd-20	đối chiếu đầy đủ	A	A	Record cutoff plus immutable snapshot identity, current clock is nondeterministic	—	—
+04	ai20k-codex-04-cm-01	đối chiếu đầy đủ	30	30	20+5*2	—	—
+04	ai20k-codex-04-cm-02	đối chiếu đầy đủ	A	A	Maximum .45 at label B, argmax needs no .5	—	—
+04	ai20k-codex-04-cm-03	đối chiếu đầy đủ	A	A	Fit gradients from train, validation reserved for selection	—	—
+04	ai20k-codex-04-cm-04	đối chiếu đầy đủ	A	A	Tree gives explicit root to leaf thresholds	—	—
+04	ai20k-codex-04-cm-05	đối chiếu đầy đủ	A	A	Voting more neighbors usually smooths boundary	—	—
+04	ai20k-codex-04-cm-06	đối chiếu đầy đủ	A	A	X^TX PSD, plus λI shifts spectrum into positive	—	—
+04	ai20k-codex-04-cm-07	đối chiếu đầy đủ	A	A	Unknown 30-day label too early: maturity cohort or censor-aware methods	—	Expert → Hard
+04	ai20k-codex-04-cm-08	đối chiếu đầy đủ	A	A	Observed coverage .7 below claimed .9, on that sample only	—	—
+04	ai20k-codex-04-cm-09	đối chiếu đầy đủ	A	A	Choose pruning on validation, test untouched | possible duplicate standard hyperparameter selection 03-cm-05	—	—
+04	ai20k-codex-04-cm-10	đối chiếu đầy đủ	A	A	Policy separate from scorer: version thresholds and evaluate coverage/metrics	—	—
+04	ai20k-codex-04-cm-11	đối chiếu đầy đủ	A	A	Macro average across customers using defined metric for small groups	—	—
+04	ai20k-codex-04-cm-12	đối chiếu đầy đủ	A	A	Soft uses averaged class probabilities, not hard labels | wording align distributions/calibrated scores	—	—
+04	ai20k-codex-04-cm-13	đối chiếu đầy đủ	A	A	Runs of same residual signs indicate possible autocorrelation, inspect seasonality	—	—
+04	ai20k-codex-04-cm-14	đối chiếu đầy đủ	A	A	Acquisition based on uncertainty distorts evaluation population	—	—
+04	ai20k-codex-04-cm-15	đối chiếu đầy đủ	A	A	Distance over semantic categories and numeric features, arbitrary ordinals spurious	—	—
+04	ai20k-codex-04-cv-01	đối chiếu đầy đủ	0	0	z=2*1−3=-1; ReLU=max(0,z)	—	—
+04	ai20k-codex-04-cv-02	đối chiếu đầy đủ	A	A	Each output filter gives one channel	—	—
+04	ai20k-codex-04-cv-03	đối chiếu đầy đủ	8	8	Chain rule 2*b=2*4	—	—
+04	ai20k-codex-04-cv-04	đối chiếu đầy đủ	A	A	sigmoid(0)=1/(1+1)=.5	—	—
+04	ai20k-codex-04-cv-05	đối chiếu đầy đủ	A	A	Best validation loss at epoch8, patience stops later	—	—
+04	ai20k-codex-04-cv-06	đối chiếu đầy đủ	128	128	32*(16/4)*1*1	—	—
+04	ai20k-codex-04-cv-07	đối chiếu đầy đủ	A	A	Exclude frozen weights from optimizer with stale grad handling; logs/dropout don't freeze	—	—
+04	ai20k-codex-04-cv-08	đối chiếu đầy đủ	A	A	Restore optimizer hidden state, schedule, RNG, input order and possible mixed-precision state	—	—
+04	ai20k-codex-04-cv-09	đối chiếu đầy đủ	A	A	One-stage heads no per-proposal classify/refine stage, can still postprocess	—	—
+04	ai20k-codex-04-cv-10	đối chiếu đầy đủ	A	A	Intersection area0, union positive, exact 0 | word exact instead of approximate	—	—
+04	ai20k-codex-04-cv-11	đối chiếu đầy đủ	A	A	Sigmoid derivative s(1−s) tiny at extremes, chain compounds	—	Expert → Hard
+04	ai20k-codex-04-cl-01	đối chiếu đầy đủ	A	A	Prompt condition changes inputs but not weights/tokenizer	—	—
+04	ai20k-codex-04-cl-02	đối chiếu đầy đủ	-5	-5	Chain rule joint conditional probability product implies logs add	—	—
+04	ai20k-codex-04-cl-03	đối chiếu đầy đủ	A	A	PPL lower iff average NLL lower = higher geometric mean token prob | clarify geometric, not arithmetic mean	—	—
+04	ai20k-codex-04-cl-04	đối chiếu đầy đủ	A	A	Semantic retrieval may match without exact lexical overlap	—	—
+04	ai20k-codex-04-cl-05	đối chiếu đầy đủ	A	A	Separate instruction role and untrusted data, no guarantee of injection defense	—	—
+04	ai20k-codex-04-cl-06	đối chiếu đầy đủ	A	A	Configured EOS ends generation for that sequence	—	—
+04	ai20k-codex-04-cl-07	đối chiếu đầy đủ	A	A	Multiple adjudicated equivalents or claim rubric to separate form from factuality	—	—
+04	ai20k-codex-04-cl-08	đối chiếu đầy đủ	A	A	Vary rank/data independently, include interaction via factorial	—	—
+04	ai20k-codex-04-cl-09	đối chiếu đầy đủ	A	A	Cache depends on exact input tokenization, model and settings	—	—
+04	ai20k-codex-04-cl-10	đối chiếu đầy đủ	A	A	Control query, content, length and reorder evidence alone	—	—
+04	ai20k-codex-04-cl-11	đối chiếu đầy đủ	A	A	Retain original plus expansion and evaluate trade-off under reference data	—	—
+04	ai20k-codex-04-cl-12	đối chiếu đầy đủ	A	A	Finish reason plus usage distinguishes length cap from EOS	—	—
+04	ai20k-codex-04-cl-13	đối chiếu đầy đủ	A	A	Use effective date and authoritative published/corrected version policy | clarify effective at event vs visible at decision	—	—
+04	ai20k-codex-04-cl-14	đối chiếu đầy đủ	A	A	Target disagreement and include unbiased comparator; newer not automatically correct	—	—
+04	ai20k-codex-04-cl-15	đối chiếu đầy đủ	A	A	Refresh stale schema via capability plus version breaking contracts; don't disable validation	—	—
+04	ai20k-codex-04-cl-16	đối chiếu đầy đủ	A	A	Enforce total in executor atomically, per-agent quotas must sum≤10	—	Expert → Medium
+04	ai20k-codex-04-cl-17	đối chiếu đầy đủ	A	A	Deterministic versioned logic in host/tool; model prompts not numerical authority	—	—
+04	ai20k-codex-04-ci-01	đối chiếu đầy đủ	A	A	Rolling restart preserves capacity if ready and enough replicas	—	—
+04	ai20k-codex-04-ci-02	đối chiếu đầy đủ	2	2	120/60	—	—
+04	ai20k-codex-04-ci-03	đối chiếu đầy đủ	A	A	Detect restart per counter before combining derivatives	—	—
+04	ai20k-codex-04-ci-04	đối chiếu đầy đủ	A	A	Separate immediate operational proxies from matured cohort outcome labels	—	—
+04	ai20k-codex-04-ci-05	đối chiếu đầy đủ	A	A	Drain first and complete in-flight bounded time then terminate	—	—
+04	ai20k-codex-04-ci-06	đối chiếu đầy đủ	A	A	Reproduce specific client/schema with redacted examples	—	—
+04	ai20k-codex-04-ci-07	đối chiếu đầy đủ	A	A	Coalesce synchronous same allowed key into one in-flight inference	—	Expert → Hard
+04	ai20k-codex-04-ci-08	đối chiếu đầy đủ	A	A	Multiwindow burn rate catches sustained spikes while suppressing brief isolated alerts	—	—
+04	ai20k-codex-04-d-01	đối chiếu đầy đủ	A	A	Rates need denominators; number of events alone insufficient	—	—
+04	ai20k-codex-04-d-02	đối chiếu đầy đủ	A	A	Team size plausibly predicts infrastructure and outcome, confounder	—	—
+04	ai20k-codex-04-d-03	đối chiếu đầy đủ	30	30	(40−28)/40*100	—	—
+04	ai20k-codex-04-d-04	đối chiếu đầy đủ	60	60	Each task completes both stages before next, 6*(3+7)	—	—
+04	ai20k-codex-04-d-05	đối chiếu đầy đủ	A	A	At least 2 for capacity; split incompatible pairs across two | clarify machine concurrent task slots	—	—
+04	ai20k-codex-04-d-06	đối chiếu đầy đủ	A	A	Concurrent promotion confounds attribution | remove stray Say	—	—
+04	ai20k-codex-04-d-07	đối chiếu đầy đủ	A	A	A no worse all objectives and strictly improves cost and latency	—	—
+04	ai20k-codex-04-d-08	đối chiếu đầy đủ	A	A	Actionable feedback gives repro, expected output and concrete check	—	—
+04	ai20k-codex-04-d-09	đối chiếu đầy đủ	A	A	Verify rights and treatment of copies under the applicable agreement	—	—
+04	ai20k-codex-04-d-10	đối chiếu đầy đủ	A	A	Independent reviewer evidence before recommendation reduces anchoring/automation dependence	—	—
+04	ai20k-codex-04-d-11	đối chiếu đầy đủ	A	A	Audit historical target validity and subgroup impact; high agreement to biased labels doesn't establish fair	—	—
+04	ai20k-codex-04-d-12	đối chiếu đầy đủ	A	A	Communicate verified impact and support steps, limit personal data	—	—
+04	ai20k-codex-04-d-13	đối chiếu đầy đủ	A	A	Set objective thresholds and hard blockers before evaluating	—	—
+04	ai20k-codex-04-d-14	đối chiếu đầy đủ	A	A	Approval tiers based on harm and reversibility, not confidence or duration alone	—	—
+04	ai20k-codex-04-d-15	đối chiếu đầy đủ	A	A	Measure downstream success and friction beyond clicks	—	—
 05	ai20k-codex-05-a-01	đối chiếu đầy đủ	A	A	Denominator 0, ratio undefined	—	—
 05	ai20k-codex-05-a-02	đối chiếu đầy đủ	A	A	Symmetric continuous distribution has equal halves	—	—
 05	ai20k-codex-05-a-03	đối chiếu đầy đủ	A	A	Nonnegative squared deviation has expectation zero iff a.s. zero	—	—

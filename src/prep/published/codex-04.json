@@ -1406,7 +1406,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Generator send initialization",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
       "question": "Generator mới tạo nhận dữ liệu bằng x = yield. Gọi g.send(42) lần đầu gây lỗi. Cần làm gì trước?",
@@ -1440,7 +1440,7 @@
         "bank-group:programming",
         "Generator send initialization"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1448,15 +1448,15 @@
         "locator": "batch-04/bp/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "38a6956ac7ea951f",
       "semanticFingerprint": "328beadde8403039",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.354Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và bước lập luận thực tế."
       }
     },
     {
@@ -2395,7 +2395,7 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "code-output",
-      "question": "Với mask gồm [False,True,False], mask.any() trả giá trị nào?",
+      "question": "Với ndarray Boolean mask gồm [False,True,False], mask.any() trả giá trị nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -2434,15 +2434,15 @@
         "locator": "batch-04/bd/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "b35fe82be96f95a6",
-      "semanticFingerprint": "ea732e1b1c6b0c96",
+      "contentHash": "9af200dda5a8ee8d",
+      "semanticFingerprint": "1e3a889b39039061",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.356Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Xác định mask là ndarray Boolean để .any() có nghĩa."
       }
     },
     {
@@ -2917,7 +2917,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Risk ratio tính numerator/denominator và muốn NULL khi denominator bằng 0. Biểu thức SQL nào dùng được theo mục tiêu đó?",
+      "question": "Trong PostgreSQL, numerator và denominator đều có kiểu NUMERIC. Cần tính tỷ số numerator/denominator và trả NULL khi denominator bằng 0. Dùng biểu thức nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -2956,15 +2956,15 @@
         "locator": "batch-04/bd/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "8324ce2e39c959f7",
-      "semanticFingerprint": "cf111a7ff3c7c012",
+      "contentHash": "797b8b1f2d54d305",
+      "semanticFingerprint": "bcbdf140e64411a6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.356Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định kiểu số để tránh chia nguyên và xác nhận NULL cho mẫu số 0."
       }
     },
     {
@@ -3138,15 +3138,15 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "SQL anti-aggregation order of operations",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Ứng dụng cần top 3 sản phẩm mỗi category theo tổng doanh thu, với tie-breaker xác định. Thứ tự xử lý nào đúng?",
+      "question": "Mỗi category có ít nhất ba sản phẩm. Cần trả đúng ba sản phẩm mỗi category theo tổng doanh thu giảm dần, phá tie bằng product_id duy nhất trong category. Thứ tự xử lý nào đúng?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Aggregate ở grain category/product, đánh số theo category và tổng doanh thu, rồi lọc rank/row number theo chính sách tie"
+          "text": "Tính SUM theo category và product_id, dùng ROW_NUMBER() trong mỗi category theo tổng giảm dần và product_id tăng dần, rồi lọc số hàng ≤ 3."
         },
         {
           "key": "B",
@@ -3160,19 +3160,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Chỉ xếp hạng các tổng đúng grain, rồi mới bỏ hàng ngoài top.",
+      "explanation": "Tổng phải được tính tại grain category/product trước. ROW_NUMBER gán mỗi sản phẩm một số thứ tự trong category, và product_id làm kết quả xác định khi tổng bằng nhau.",
       "optionExplanations": {
-        "A": "Chỉ xếp hạng các tổng đúng grain, rồi mới bỏ hàng ngoài top.",
+        "A": "Tổng phải được tính tại grain category/product trước. ROW_NUMBER gán mỗi sản phẩm một số thứ tự trong category, và product_id làm kết quả xác định khi tổng bằng nhau.",
         "B": "Chỉ lấy vài giao dịch, không tính tổng của mọi sản phẩm.",
         "C": "Xếp hạng grain giao dịch thay vì sản phẩm."
       },
-      "takeaways": "Chỉ xếp hạng các tổng đúng grain, rồi mới bỏ hàng ngoài top.",
+      "takeaways": "Tổng phải được tính tại grain category/product trước. ROW_NUMBER gán mỗi sản phẩm một số thứ tự trong category, và product_id làm kết quả xác định khi tổng bằng nhau.",
       "hints": [],
       "tags": [
         "bank-group:data",
         "SQL anti-aggregation order of operations"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3180,15 +3180,15 @@
         "locator": "batch-04/bd/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "02b1b9224ee26a2c",
-      "semanticFingerprint": "c8c3f3f8916666e0",
+      "contentHash": "51e5e165de3d86b2",
+      "semanticFingerprint": "d12abb18a825e71c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.429Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ dùng ROW_NUMBER với tie-breaker duy nhất để chọn đúng số hàng."
       }
     },
     {
@@ -3315,7 +3315,7 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "single-choice",
-      "question": "Bảng dimension yêu cầu mỗi product_id xác định đúng một bản ghi và không được thiếu mã. Hai quy tắc dữ liệu nào cần áp?",
+      "question": "Mỗi hàng trong bảng dimension phải có product_id, và không hai hàng nào được dùng cùng product_id. Cần áp hai quy tắc dữ liệu nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -3354,15 +3354,15 @@
         "locator": "batch-04/bd/19"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "3bfd8bb22de1dd69",
-      "semanticFingerprint": "af7d42628d3d9cde",
+      "contentHash": "26ca0e30215481b5",
+      "semanticFingerprint": "78443b50779a7b30",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.429Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu ràng buộc cho các dòng trong bảng, không hàm ý kiểm tra phủ mọi ID từ danh mục bên ngoài."
       }
     },
     {
@@ -3763,7 +3763,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Time-dependent labels censoring",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Dự báo khách churn trong 30 ngày. Bản ghi xảy ra 2 ngày trước ngày chốt dữ liệu chưa đủ cửa sổ theo dõi. Cách xử lý nhãn nào có căn cứ?",
@@ -3797,7 +3797,7 @@
         "bank-group:ml",
         "Time-dependent labels censoring"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3805,15 +3805,15 @@
         "locator": "batch-04/cm/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "605130d746c1ba31",
       "semanticFingerprint": "3d3e831d10e79d1d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.430Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và bước lập luận thực tế."
       }
     },
     {
@@ -3878,40 +3878,40 @@
       "id": "ai20k-codex-04-cm-09",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Decision-tree pruning validation",
+      "subtopic": "Decision tree cost-complexity pruning objective",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Cây full-depth memorizes train, các lá chỉ có một mẫu. Bạn còn đủ validation. Cách chọn mức cắt tỉa nào hợp lý?",
+      "question": "Ba cây con có (số lá, tổng impurity lá có trọng số) là T₁=(6; 0,04), T₂=(3; 0,10) và T₃=(1; 0,17). Với tiêu chí cost-complexity Rα(T)=R(T)+α×số lá và α=0,03, cây nào có Rα nhỏ nhất?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "So các mức pruning hoặc max-depth trên validation, giữ test cho báo cáo cuối"
+          "text": "T₁"
         },
         {
           "key": "B",
-          "text": "Chọn cây có train accuracy cao nhất"
+          "text": "T₂"
         },
         {
           "key": "C",
-          "text": "Chọn cây nhỏ nhất bất kể validation"
+          "text": "T₃"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Đánh đổi độ phức tạp và hiệu năng ngoài mẫu bằng split riêng.",
+      "explanation": "Ba tiêu chí lần lượt là 0,22, 0,19 và 0,20. T₂ đạt giá trị thấp nhất.",
       "optionExplanations": {
-        "A": "Đánh đổi độ phức tạp và hiệu năng ngoài mẫu bằng split riêng.",
-        "B": "Thường ưu tiên cây memorization.",
-        "C": "Có thể underfit dù dễ giải thích."
+        "A": "T₁ có impurity nhỏ nhất nhưng hình phạt lớn nhất. Tiêu chí là 0,04+6×0,03=0,22.",
+        "B": "Ba tiêu chí lần lượt là 0,22, 0,19 và 0,20. T₂ đạt giá trị thấp nhất.",
+        "C": "T₃ có ít lá nhất, nhưng tiêu chí là 0,17+1×0,03=0,20, lớn hơn 0,19."
       },
-      "takeaways": "Đánh đổi độ phức tạp và hiệu năng ngoài mẫu bằng split riêng.",
+      "takeaways": "Ba tiêu chí lần lượt là 0,22, 0,19 và 0,20. T₂ đạt giá trị thấp nhất.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Decision-tree pruning validation"
+        "Decision tree cost-complexity pruning objective"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -3921,15 +3921,15 @@
         "locator": "batch-04/cm/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "ac054099100b1b34",
-      "semanticFingerprint": "6dee243cac7fec01",
+      "contentHash": "0c4edd1e63279c75",
+      "semanticFingerprint": "43459ec19fde5819",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.430Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay câu chọn hyperparameter bằng validation lặp bằng bài tính cost-complexity pruning."
       }
     },
     {
@@ -4061,7 +4061,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Xác suất hoặc score đã căn chỉnh theo cùng lớp trước khi lấy trung bình có trọng số"
+          "text": "Xác suất dự báo theo từng lớp, căn cùng thứ tự nhãn rồi lấy trung bình có trọng số."
         },
         {
           "key": "B",
@@ -4075,13 +4075,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Sử dụng mức độ tin cậy và mapping nhãn đúng.",
+      "explanation": "Soft voting lấy trung bình xác suất cho từng lớp rồi chọn lớp có xác suất tổng hợp cao nhất. Hard voting đếm các nhãn cuối mà mỗi mô hình chọn.",
       "optionExplanations": {
-        "A": "Sử dụng mức độ tin cậy và mapping nhãn đúng.",
+        "A": "Soft voting lấy trung bình xác suất cho từng lớp rồi chọn lớp có xác suất tổng hợp cao nhất. Hard voting đếm các nhãn cuối mà mỗi mô hình chọn.",
         "B": "Đó là hard voting khi đếm phiếu theo nhãn.",
         "C": "Không cho biết xác suất dự báo từng lớp."
       },
-      "takeaways": "Sử dụng mức độ tin cậy và mapping nhãn đúng.",
+      "takeaways": "Soft voting lấy trung bình xác suất cho từng lớp rồi chọn lớp có xác suất tổng hợp cao nhất. Hard voting đếm các nhãn cuối mà mỗi mô hình chọn.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -4095,15 +4095,15 @@
         "locator": "batch-04/cm/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "d0ff1a5c4393e12f",
+      "contentHash": "7d0624855561d672",
       "semanticFingerprint": "19aa04eb2dfd7cb0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.430Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Dùng xác suất lớp theo định nghĩa soft voting chuẩn."
       }
     },
     {
@@ -4612,13 +4612,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Cần chặn cả việc tính gradient mới lẫn đường cập nhật từ trạng thái optimizer đã có.",
+      "explanation": "Loại tham số khỏi optimizer là cách trực tiếp giữ trọng số. Có thể đặt requires_grad=False để tránh tính gradient mới và xóa gradient đã tồn tại. Chỉ tắt tính gradient mới trong khi optimizer còn thấy gradient cũ chưa đủ.",
       "optionExplanations": {
-        "A": "Cần chặn cả việc tính gradient mới lẫn đường cập nhật từ trạng thái optimizer đã có.",
+        "A": "Loại tham số khỏi optimizer là cách trực tiếp giữ trọng số. Có thể đặt requires_grad=False để tránh tính gradient mới và xóa gradient đã tồn tại. Chỉ tắt tính gradient mới trong khi optimizer còn thấy gradient cũ chưa đủ.",
         "B": "Không sửa hành vi cập nhật weight.",
         "C": "Thay activation lúc train, không đảm bảo weight bất biến."
       },
-      "takeaways": "Cần chặn cả việc tính gradient mới lẫn đường cập nhật từ trạng thái optimizer đã có.",
+      "takeaways": "Loại tham số khỏi optimizer là cách trực tiếp giữ trọng số. Có thể đặt requires_grad=False để tránh tính gradient mới và xóa gradient đã tồn tại. Chỉ tắt tính gradient mới trong khi optimizer còn thấy gradient cũ chưa đủ.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
@@ -4632,15 +4632,15 @@
         "locator": "batch-04/cv/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "89a28bd12fc1f3ff",
       "semanticFingerprint": "bceb3bf0c9886764",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.431Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt dừng cập nhật trọng số với việc tránh tính gradient dư thừa."
       }
     },
     {
@@ -4767,7 +4767,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Hai hình chữ nhật chỉ chạm một cạnh, có diện tích dương và không chồng diện tích. Với box theo tọa độ liên tục, IoU xấp xỉ gì?",
+      "question": "Hai hình chữ nhật chỉ chạm một cạnh, có diện tích dương và không chồng diện tích. Với box theo tọa độ liên tục, IoU bằng bao nhiêu?",
       "codeSnippet": "",
       "options": [
         {
@@ -4806,15 +4806,15 @@
         "locator": "batch-04/cv/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "0e1f6fd94fe6ead2",
-      "semanticFingerprint": "a1b73b55c0dd7170",
+      "contentHash": "4b343fa55c02c383",
+      "semanticFingerprint": "27429f3d35888835",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.431Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "IoU bằng đúng 0 khi giao chỉ có đoạn thẳng và hợp có diện tích dương."
       }
     },
     {
@@ -4822,7 +4822,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Gradient saturation identification",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Network nhiều tầng sigmoid có preactivation phần lớn rất âm hoặc rất dương từ đầu train. Vì sao gradient về tầng sớm có thể nhỏ?",
@@ -4856,7 +4856,7 @@
         "bank-group:dlcv",
         "Gradient saturation identification"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4864,15 +4864,15 @@
         "locator": "batch-04/cv/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "7f25665ef57ecd19",
       "semanticFingerprint": "8d340643744b3711",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.432Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và bước lập luận thực tế."
       }
     },
     {
@@ -4991,7 +4991,7 @@
       "options": [
         {
           "key": "A",
-          "text": "A gán xác suất trung bình cao hơn cho token theo corpus đó theo cách tính log-likelihood"
+          "text": "Trung bình hình học của xác suất gán cho các token thực tế trên corpus đó cao hơn ở model A."
         },
         {
           "key": "B",
@@ -5005,13 +5005,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Perplexity là exp của negative log-likelihood trung bình.",
+      "explanation": "Perplexity là exp của negative log-likelihood trung bình trên token, bằng nghịch đảo trung bình hình học các xác suất token thực tế. Vì vậy perplexity thấp hơn kéo theo trung bình hình học cao hơn.",
       "optionExplanations": {
-        "A": "Perplexity là exp của negative log-likelihood trung bình.",
+        "A": "Perplexity là exp của negative log-likelihood trung bình trên token, bằng nghịch đảo trung bình hình học các xác suất token thực tế. Vì vậy perplexity thấp hơn kéo theo trung bình hình học cao hơn.",
         "B": "Chất lượng dự báo token không chứng minh mọi nhiệm vụ cụ thể.",
         "C": "Perplexity không đo số tham số hoặc memory."
       },
-      "takeaways": "Perplexity là exp của negative log-likelihood trung bình.",
+      "takeaways": "Perplexity là exp của negative log-likelihood trung bình trên token, bằng nghịch đảo trung bình hình học các xác suất token thực tế. Vì vậy perplexity thấp hơn kéo theo trung bình hình học cao hơn.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -5025,15 +5025,15 @@
         "locator": "batch-04/cl/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "18530201a16f57c4",
+      "contentHash": "fd74ad31bbc71998",
       "semanticFingerprint": "eae68f0ecb32154f",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.433Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu trung bình hình học thay vì trung bình xác suất không định nghĩa."
       }
     },
     {
@@ -5566,12 +5566,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "RAG được hỏi chính sách đúng tại ngày ký hợp đồng năm ngoái. Kho có nhiều version và metadata hiệu lực. Lọc tài liệu theo gì?",
+      "question": "RAG được hỏi chính sách có hiệu lực vào ngày ký hợp đồng năm ngoái. Kho có các bản chính thức với khoảng hiệu lực và ngày upload riêng. Cần ưu tiên bộ lọc nào để trả lời theo hiệu lực nghiệp vụ tại ngày ký?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Khoảng hiệu lực bao trùm ngày được hỏi, kèm ngày truy vấn khi cần phân biệt"
+          "text": "Chọn phiên bản chính thức có khoảng hiệu lực chứa ngày ký hợp đồng."
         },
         {
           "key": "B",
@@ -5585,13 +5585,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Policy đúng tại mốc lịch sử có thể khác bản mới nhất.",
+      "explanation": "Ngày upload mô tả khi tệp được đưa vào kho. Khoảng hiệu lực cho biết thời điểm chính sách áp dụng, nên bộ lọc phải dùng ngày ký và các mốc hiệu lực.",
       "optionExplanations": {
-        "A": "Policy đúng tại mốc lịch sử có thể khác bản mới nhất.",
+        "A": "Ngày upload mô tả khi tệp được đưa vào kho. Khoảng hiệu lực cho biết thời điểm chính sách áp dụng, nên bộ lọc phải dùng ngày ký và các mốc hiệu lực.",
         "B": "Ngày upload mới không quyết định hiệu lực lịch sử.",
         "C": "Alphabet không biểu diễn khoảng hiệu lực."
       },
-      "takeaways": "Policy đúng tại mốc lịch sử có thể khác bản mới nhất.",
+      "takeaways": "Ngày upload mô tả khi tệp được đưa vào kho. Khoảng hiệu lực cho biết thời điểm chính sách áp dụng, nên bộ lọc phải dùng ngày ký và các mốc hiệu lực.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -5605,15 +5605,15 @@
         "locator": "batch-04/cl/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "0e7121b094be8cdf",
-      "semanticFingerprint": "282cc499cbd81552",
+      "contentHash": "a211d9658a82a0cc",
+      "semanticFingerprint": "3372fd687acc57a1",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.434Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt khoảng hiệu lực nghiệp vụ và ngày truy xuất."
       }
     },
     {
@@ -5737,7 +5737,7 @@
       "module": "C",
       "topic": "LLM, RAG & Agent",
       "subtopic": "Agent delegation budget",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Planner có ngân sách 10 tool calls, giao bốn agent phụ mỗi agent 10 calls. Kiểm soát nào bảo toàn ngân sách toàn nhiệm vụ?",
@@ -5771,7 +5771,7 @@
         "bank-group:llm",
         "Agent delegation budget"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5779,15 +5779,15 @@
         "locator": "batch-04/cl/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "1cb90ea22f3f6c7f",
       "semanticFingerprint": "5d834f11c068bee3",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.434Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và bước lập luận thực tế."
       }
     },
     {
@@ -6188,7 +6188,7 @@
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
       "subtopic": "Request coalescing",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Nhiều request đồng thời dùng cùng input deterministic và cache cold. Mỗi request tự gọi model và làm GPU bùng tải. Mẫu nào giảm duplicate compute?",
@@ -6222,7 +6222,7 @@
         "bank-group:mlops",
         "Request coalescing"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -6230,15 +6230,15 @@
         "locator": "batch-04/ci/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "515c9078589ea323",
       "semanticFingerprint": "ef0585ef6623cd33",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.434Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và bước lập luận thực tế."
       }
     },
     {
@@ -6513,7 +6513,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "logical",
-      "question": "Bốn nhiệm vụ kéo dài cả ngày. A và B không được chạy cùng máy, C và D cũng không được chạy cùng máy. Máy mỗi ngày chỉ chạy tối đa hai nhiệm vụ, không có ràng buộc khác. Cần ít nhất bao nhiêu máy?",
+      "question": "Bốn nhiệm vụ kéo dài cả ngày. A và B không được chạy cùng máy, C và D cũng không được chạy cùng máy. Mỗi máy có hai khe chạy đồng thời và mỗi nhiệm vụ chiếm một khe cả ngày, không có ràng buộc khác. Cần ít nhất bao nhiêu máy?",
       "codeSnippet": "",
       "options": [
         {
@@ -6552,15 +6552,15 @@
         "locator": "batch-04/d/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "56616d1cc371852e",
-      "semanticFingerprint": "7048d0982b8e118b",
+      "contentHash": "ccce7929d3309dca",
+      "semanticFingerprint": "a5abf2ce89cea88f",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.435Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu hai khe chạy đồng thời để nhất quán với các nhiệm vụ dài cả ngày."
       }
     },
     {
@@ -6571,7 +6571,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "scenario",
-      "question": "Say dashboard ghi doanh thu tăng sau chatbot. Trong đúng giai đoạn đó đội sales chạy khuyến mại lớn. Báo cáo trung thực nên viết gì?",
+      "question": "Dashboard ghi doanh thu tăng sau chatbot. Trong đúng giai đoạn đó đội sales chạy khuyến mại lớn. Báo cáo trung thực nên viết gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -6610,15 +6610,15 @@
         "locator": "batch-04/d/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "50b134965a4ac385",
-      "semanticFingerprint": "62bf06eb80995083",
+      "contentHash": "6c4dcc5fe1ba78b4",
+      "semanticFingerprint": "9e18d3d50f7b64e2",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:53:18.435Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Bỏ từ tiếng Anh thừa."
       }
     },
     {

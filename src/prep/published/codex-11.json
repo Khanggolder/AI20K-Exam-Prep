@@ -492,40 +492,40 @@
       "id": "ai20k-codex-11-bp-01",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Tuple singleton comma syntax",
+      "subtopic": "Parsing hexadecimal byte pairs in Python",
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "code-output",
-      "question": "Đoạn Python này in gì khi tạo tuple một phần tử?",
-      "codeSnippet": "print(type((7,)).__name__)",
+      "question": "Python in chuỗi nào?",
+      "codeSnippet": "data = bytes.fromhex(\"41 42\")\nprint(data.decode(\"ascii\"))",
       "options": [
         {
           "key": "A",
-          "text": "tuple"
+          "text": "4142"
         },
         {
           "key": "B",
-          "text": "int"
+          "text": "AB"
         },
         {
           "key": "C",
-          "text": "list"
+          "text": "ab"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Dấu phẩy sau giá trị làm literal thành tuple.",
+      "explanation": "0x41 và 0x42 là mã ASCII của A và B. decode diễn giải các byte thành chuỗi.",
       "optionExplanations": {
-        "A": "Dấu phẩy sau giá trị làm literal thành tuple.",
-        "B": "Ngoặc không dấu phẩy mới giữ kiểu int.",
-        "C": "List literal dùng ngoặc vuông."
+        "A": "fromhex chuyển các cặp hex thành byte, không nối văn bản số.",
+        "B": "0x41 và 0x42 là mã ASCII của A và B. decode diễn giải các byte thành chuỗi.",
+        "C": "a và b thường có mã ASCII 0x61 và 0x62."
       },
-      "takeaways": "Dấu phẩy sau giá trị làm literal thành tuple.",
+      "takeaways": "0x41 và 0x42 là mã ASCII của A và B. decode diễn giải các byte thành chuỗi.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Tuple singleton comma syntax"
+        "Parsing hexadecimal byte pairs in Python"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -535,19 +535,19 @@
         "locator": "batch-11/bp/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "python-output",
         "language": "python"
       },
-      "contentHash": "9edd3ca4e257be09",
-      "semanticFingerprint": "e20611c868c79f9b",
+      "contentHash": "e1d9d424fdaed034",
+      "semanticFingerprint": "8c23f39181faebe2",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:22.094Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Chạy đoạn Python trong sandbox Docker và so stdout với đáp án."
+        "notes": "Thay câu singleton tuple trùng bằng giải mã hai byte hex."
       }
     },
     {
@@ -616,40 +616,40 @@
       "id": "ai20k-codex-11-bp-03",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Range negative step endpoint described",
+      "subtopic": "Padding a signed decimal string with str.zfill",
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "code-output",
-      "question": "Giá trị in ra của đoạn dưới là gì?",
-      "codeSnippet": "print(list(range(5, 0, -2)))",
+      "question": "Đoạn Python in chuỗi nào?",
+      "codeSnippet": "print(\"-7\".zfill(4))",
       "options": [
         {
           "key": "A",
-          "text": "[5, 3, 1]"
+          "text": "00-7"
         },
         {
           "key": "B",
-          "text": "[5, 3, 1, 0]"
+          "text": "-0007"
         },
         {
           "key": "C",
-          "text": "[1, 3, 5]"
+          "text": "-007"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "range bắt đầu ở 5, giảm 2 và dừng trước cursor 0.",
+      "explanation": "Độ rộng 4 gồm dấu trừ, hai số 0 được chèn và chữ số 7.",
       "optionExplanations": {
-        "A": "range bắt đầu ở 5, giảm 2 và dừng trước cursor 0.",
-        "B": "Dãy không đi qua 0 và stop là exclusive.",
-        "C": "Bước âm duyệt từ lớn về nhỏ."
+        "A": "zfill xử lý dấu trừ ở đầu bằng cách giữ dấu trước các số 0.",
+        "B": "Đây là chuỗi dài 5. Độ rộng 4 tính cả dấu trừ.",
+        "C": "Độ rộng 4 gồm dấu trừ, hai số 0 được chèn và chữ số 7."
       },
-      "takeaways": "range bắt đầu ở 5, giảm 2 và dừng trước cursor 0.",
+      "takeaways": "Độ rộng 4 gồm dấu trừ, hai số 0 được chèn và chữ số 7.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Range negative step endpoint described"
+        "Padding a signed decimal string with str.zfill"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -659,19 +659,19 @@
         "locator": "batch-11/bp/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "python-output",
         "language": "python"
       },
-      "contentHash": "69749213ae994ce6",
-      "semanticFingerprint": "97e5f5510ceee8aa",
+      "contentHash": "29fa73640b0609e6",
+      "semanticFingerprint": "62f71a8b86dc9884",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:23.322Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Chạy đoạn Python trong sandbox Docker và so stdout với đáp án."
+        "notes": "Thay lần hai truy vết range bằng zero padding có dấu."
       }
     },
     {
@@ -1481,40 +1481,40 @@
       "id": "ai20k-codex-11-bd-03",
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
-      "subtopic": "NumPy vector dimension count property",
+      "subtopic": "NumPy adjacent first differences without wraparound",
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "code-output",
-      "question": "Đoạn dưới in giá trị nào cho ndim?",
-      "codeSnippet": "import numpy as np\nprint(np.array([8, 9, 10]).ndim)",
+      "question": "Đoạn Python sau in list nào?",
+      "codeSnippet": "import numpy as np\n\nx = np.array([4, 1, 1, 5])\nprint(np.diff(x).tolist())",
       "options": [
         {
           "key": "A",
-          "text": "1"
+          "text": "[3, 0, -4]"
         },
         {
           "key": "B",
-          "text": "3"
+          "text": "[-3, 0, 4]"
         },
         {
           "key": "C",
-          "text": "0"
+          "text": "[4, -3, 0, 4]"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Mảng một chiều có một trục dù có ba phần tử.",
+      "explanation": "np.diff lấy phần tử sau trừ phần tử trước, được 1−4, 1−1 và 5−1. Mảng đầu ra ít hơn một phần tử.",
       "optionExplanations": {
-        "A": "Mảng một chiều có một trục dù có ba phần tử.",
-        "B": "Đây là độ dài trục duy nhất, không phải số trục.",
-        "C": "Mảng scalar mới có ndim bằng 0."
+        "A": "Các số này lấy phần tử trước trừ phần tử sau, ngược thứ tự của np.diff.",
+        "B": "np.diff lấy phần tử sau trừ phần tử trước, được 1−4, 1−1 và 5−1. Mảng đầu ra ít hơn một phần tử.",
+        "C": "np.diff mặc định không chèn phần tử ban đầu trước khi tính sai phân."
       },
-      "takeaways": "Mảng một chiều có một trục dù có ba phần tử.",
+      "takeaways": "np.diff lấy phần tử sau trừ phần tử trước, được 1−4, 1−1 và 5−1. Mảng đầu ra ít hơn một phần tử.",
       "hints": [],
       "tags": [
         "bank-group:data",
-        "NumPy vector dimension count property"
+        "NumPy adjacent first differences without wraparound"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -1524,15 +1524,15 @@
         "locator": "batch-11/bd/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "4b338f6786fadc9d",
-      "semanticFingerprint": "cc5155a5205ad352",
+      "contentHash": "71ea9547a4fdd799",
+      "semanticFingerprint": "835d7179bcb388e4",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:34:24.322Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Thay câu ndim trùng bằng tính sai phân liền kề, có trường hợp bằng nhau."
       }
     },
     {

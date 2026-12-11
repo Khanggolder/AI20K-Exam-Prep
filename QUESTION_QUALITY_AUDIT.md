@@ -11,20 +11,20 @@ Các lỗi dưới đây tính trên bản gốc của từng câu và có thể
 | Thống kê | Số lượng |
 | --- | ---: |
 | Số câu trong ngân hàng Approved | 1500 |
-| Đã tự giải và đối chiếu đầy đủ | 514 |
-| Câu đúng, không ghi nhận vấn đề trong phạm vi đã đối chiếu đầy đủ | 428 |
-| Sai hoặc thiếu điều kiện khiến đáp án đã ghi không đúng đầy đủ | 2 |
-| Lời giải chính hoặc phương án nhiễu có lỗi hoặc thiếu bước quan trọng | 11 |
-| Thiếu dữ kiện, import, fixture hoặc giả thiết | 34 |
-| Câu mơ hồ | 15 |
-| Thuộc cặp trùng bản chất | 18 |
+| Đã tự giải và đối chiếu đầy đủ | 728 |
+| Câu đúng, không ghi nhận vấn đề trong phạm vi đã đối chiếu đầy đủ | 609 |
+| Sai hoặc thiếu điều kiện khiến đáp án đã ghi không đúng đầy đủ | 3 |
+| Lời giải chính hoặc phương án nhiễu có lỗi hoặc thiếu bước quan trọng | 14 |
+| Thiếu dữ kiện, import, fixture hoặc giả thiết | 41 |
+| Câu mơ hồ | 23 |
+| Thuộc cặp trùng bản chất | 26 |
 | Lỗi trình bày phương án | 3 |
-| Câu đã đổi độ khó | 25 |
-| Số câu đã sửa hoặc thay thế | 92 |
-| Số câu kiểm chứng bằng thực thi thành công sau sửa | 107 |
-| Chưa đủ căn cứ kết luận audit đầy đủ | 986 |
+| Câu đã đổi độ khó | 35 |
+| Số câu đã sửa hoặc thay thế | 122 |
+| Số câu kiểm chứng bằng thực thi thành công sau sửa | 117 |
+| Chưa đủ căn cứ kết luận audit đầy đủ | 772 |
 
-Nhóm toán module A đã rà soát 200/200. Cột “chưa đủ căn cứ” bao gồm các câu mới qua kiểm tra có chọn lọc hoặc công cụ, kể cả khi thực thi thành công. Các câu này giữ trạng thái Approved trước audit và không được tính là đã xác minh độc lập. Ngoài việc đối chiếu từng câu, kiểm tra phát hiện thêm vấn đề ở các ID ngoài ba batch đầu và tập toán. Tất cả ID phát hiện được và thay đổi tương ứng có trong bảng bên dưới.
+Nhóm toán module A đã rà soát 200/200. Cột “chưa đủ căn cứ” bao gồm các câu mới qua kiểm tra có chọn lọc hoặc công cụ, kể cả khi thực thi thành công. Các câu này giữ trạng thái Approved trước audit và không được tính là đã xác minh độc lập. Tất cả ID phát hiện được và thay đổi tương ứng có trong bảng bên dưới.
 
 ## Checkpoint theo batch
 
@@ -33,8 +33,8 @@ Nhóm toán module A đã rà soát 200/200. Cột “chưa đủ căn cứ” b
 | seed | 124 | 0 | Hoàn tất đối chiếu nội dung batch |
 | 01 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
 | 02 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
-| 03 | 20 | 106 | `ai20k-codex-03-bp-01` |
-| 04 | 18 | 108 | `ai20k-codex-04-bp-01` |
+| 03 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
+| 04 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
 | 05 | 18 | 108 | `ai20k-codex-05-bp-01` |
 | 06 | 17 | 109 | `ai20k-codex-06-bp-01` |
 | 07 | 20 | 106 | `ai20k-codex-07-bp-01` |
@@ -115,6 +115,29 @@ Biên bản đáp án tự giải, lập luận ngắn và phạm vi theo từng
 | `ai20k-codex-05-a-14`, `ai20k-codex-11-a-06` | Trùng bản chất | Cùng áp dụng cận min(rank A,rank B) từ hai rank đã cho. Giữ 05-a-14, thay 11-a-06 bằng rank của cập nhật hạng một. |
 | `ai20k-codex-01-a-08`, `ai20k-codex-11-a-08` | Trùng bản chất | Đổi đúng một offset, cùng chứng minh covariance bất biến. Giữ 01-a-08, thay 11-a-08 bằng cận Chebyshev. |
 | `ai20k-codex-01-a-15`, `ai20k-codex-11-a-09` | Trùng bản chất | Cùng chiếu lên span(1,1), khác số liệu và thêm bước trừ. Giữ 01-a-15, thay 11-a-09 bằng tính cận Gershgorin. |
+| `ai20k-codex-03-a-09` | Lời giải | Phải chia tổng cho 4 để lấy trung bình. Lời giải cũ ghi nhầm chia mean cho 4. Đã sửa và khai triển phương sai. |
+| `ai20k-codex-03-bp-20` | Thiếu dữ kiện | Quickselect chỉ đạt kỳ vọng tuyến tính với cách phân hoạch phù hợp khi dữ liệu có nhiều khóa trùng. Đã nêu các khóa khác nhau. |
+| `ai20k-codex-03-bp-21` | Thiếu dữ kiện | Đồ thị ngưng tụ cần thành phần liên thông mạnh cực đại. Nếu dùng nhóm con tùy ý, kết luận DAG không còn bảo đảm. |
+| `ai20k-codex-03-bd-09` | Thiếu dữ kiện | np.clip không biến NaN thành giá trị trong [0,1]. Đã giới hạn bài toán ở mảng số thực hữu hạn. |
+| `ai20k-codex-03-bd-10` | Đáp án | Lựa chọn chỉ đưa id_vars/value_vars nên mặc định trả variable/value, không phải subject/score như yêu cầu. Đã bổ sung hai tham số tên cột và kiểm tra kết quả. |
+| `ai20k-codex-03-cm-11` | Mơ hồ | “Unlabeled là true negative” lẫn giữa nhãn gốc và ô ma trận nhầm lẫn. Đã viết “tự gán nhãn thực tế âm”. |
+| `ai20k-codex-03-cv-05` | Lời giải | Phép giải phương sai tích qᵢkᵢ thiếu giả thiết trung bình 0. Đã nêu kỳ vọng, phương sai và tính độc lập. |
+| `ai20k-codex-03-cl-02` | Thiếu dữ kiện | Bước thứ 5 chưa chắc tồn tại khi n không bị chặn dưới. Đã nêu n≥5. |
+| `ai20k-codex-03-bp-03`, `ai20k-codex-11-bp-01` | Trùng bản chất | Cùng kiểm tra dấu phẩy trong tuple một phần tử. Giữ câu đối chiếu (5) và (5,), thay câu kia bằng giải mã hai byte hex. |
+| `ai20k-codex-03-bp-01`, `ai20k-codex-11-bp-03` | Trùng bản chất | Cùng truy vết range theo start, stop loại trừ và step, chỉ thay ba đối số. Giữ 03-bp-01, thay bài kia bằng str.zfill có dấu. |
+| `ai20k-codex-03-bd-01`, `ai20k-codex-11-bd-03` | Trùng bản chất | Cùng đếm số trục bằng ndarray.ndim, chỉ đổi shape. Giữ 03-bd-01, thay bài kia bằng sai phân liền kề np.diff. |
+| `ai20k-codex-04-bd-03` | Thiếu dữ kiện | Mask phải là ndarray hoặc một đối tượng có phương thức any; list Python không có. Đã nêu ndarray Boolean. |
+| `ai20k-codex-04-bd-12` | Thiếu dữ kiện | Phép chia toán hạng nguyên có thể cắt phần lẻ theo SQL dialect. Đã nêu PostgreSQL và kiểu NUMERIC ở cả hai toán hạng. |
+| `ai20k-codex-04-bd-16` | Mơ hồ | Dùng rank có thể không trả đúng ba sản phẩm nếu chính sách tie không khớp. Đã cố định đúng ba sản phẩm, ROW_NUMBER và tie-breaker product_id. |
+| `ai20k-codex-04-bd-19` | Mơ hồ | Hai constraint không bảo đảm dimension chứa mọi mã từ một danh mục bên ngoài. Đã giới hạn ràng buộc vào các hàng có trong bảng. |
+| `ai20k-codex-03-cm-05`, `ai20k-codex-04-cm-09` | Trùng bản chất | Cùng quy trình chọn siêu tham số trên held-out validation rồi báo cáo ở test. Giữ bài chọn λ, thay bài pruning bằng tính cost-complexity objective. |
+| `ai20k-codex-04-cm-12` | Mơ hồ | Một score tuỳ ý không tương đương xác suất dùng trong soft voting chuẩn. Đã xác định trung bình có trọng số của xác suất theo lớp. |
+| `ai20k-codex-04-cv-07` | Lời giải | Dừng tính gradient mới không phải điều kiện bắt buộc để trọng số không đổi nếu optimizer không nhận tham số. Đã tách chặn update và tối ưu phần tính gradient. |
+| `ai20k-codex-04-cv-10` | Mơ hồ | Hai hộp có giao diện tích 0 và hợp dương nên IoU bằng đúng 0. Đã bỏ từ xấp xỉ. |
+| `ai20k-codex-04-cl-03` | Mơ hồ | Perplexity không xác định so sánh trung bình cộng xác suất. Đã xác định trung bình hình học. |
+| `ai20k-codex-04-cl-13` | Mơ hồ | Ngày truy xuất không phải căn cứ về hiệu lực nghiệp vụ tại ngày ký. Đã tách ý nghĩa của ngày upload và mốc hiệu lực. |
+| `ai20k-codex-04-d-05` | Thiếu dữ kiện | Nhiệm vụ kéo dài cả ngày cần hai khe chạy đồng thời nếu ghép hai nhiệm vụ trên một máy. Đã nêu số khe. |
+| `ai20k-codex-04-d-06` | Mơ hồ | Từ “Say” thừa ở đầu câu. Đã bỏ. |
 
 ## Độ khó
 
@@ -138,7 +161,17 @@ Hiệu chỉnh theo kiến thức tiền đề, độ dài lập luận và kh�
 | `ai20k-codex-02-cl-08` | Expert → Medium |
 | `ai20k-codex-02-cl-11` | Expert → Medium |
 | `ai20k-codex-03-a-16` | Expert → Medium |
+| `ai20k-codex-03-bp-20` | Expert → Hard |
+| `ai20k-codex-03-bp-21` | Expert → Hard |
+| `ai20k-codex-03-cv-07` | Hard → Medium |
+| `ai20k-codex-03-cv-11` | Expert → Medium |
 | `ai20k-codex-04-a-14` | Expert → Hard |
+| `ai20k-codex-04-bp-08` | Expert → Medium |
+| `ai20k-codex-04-bd-16` | Expert → Hard |
+| `ai20k-codex-04-cm-07` | Expert → Hard |
+| `ai20k-codex-04-cv-11` | Expert → Hard |
+| `ai20k-codex-04-cl-16` | Expert → Medium |
+| `ai20k-codex-04-ci-07` | Expert → Hard |
 | `ai20k-codex-05-a-15` | Expert → Hard |
 | `ai20k-codex-07-a-16` | Hard → Easy |
 | `ai20k-codex-07-a-20` | Expert → Hard |
@@ -148,12 +181,12 @@ Hiệu chỉnh theo kiến thức tiền đề, độ dài lập luận và kh�
 | `ai20k-codex-11-a-06` | Medium → Hard |
 | `ai20k-codex-11-a-10` | Expert → Hard |
 
-**Easy** 306 · **Medium** 534 · **Hard** 526 · **Expert** 134
+**Easy** 306 · **Medium** 538 · **Hard** 531 · **Expert** 125
 
 ## Thực thi và kiểm tra repository
 
-- Xác minh độc lập bằng Docker tắt mạng, không mount workspace, user không đặc quyền, filesystem read-only. CPython 3.12.16, NumPy 2.4.6, Pandas 2.3.3, SQLite 3.54.1.
-- Với mã Python, đối chiếu stdout hoặc trạng thái và chạy thêm fixture trên 7 lời giải coding. Bản gốc báo 6 `NameError` trong các snippet được thử. Bản sửa khớp kết quả dự kiến của 107 ID, gồm truy vấn SQLite được dựng fixture trong bộ nhớ và các fixture tương đương cho câu mô tả API.
+- Xác minh độc lập bằng Docker tắt mạng, không mount workspace. Python chạy với filesystem read-only và user không đặc quyền. CPython 3.12.16, NumPy 2.4.6, Pandas 2.3.3, SQLite 3.54.1, PostgreSQL 17.11.
+- Với mã Python, đối chiếu stdout hoặc trạng thái và chạy thêm fixture trên 7 lời giải coding. Bản gốc báo 6 `NameError` trong các snippet được thử. Bản sửa khớp kết quả dự kiến của 117 ID, gồm truy vấn SQLite được dựng fixture trong bộ nhớ và các fixture tương đương cho câu mô tả API.
 - `bank:check -- --docker-image python:3.12-alpine`, `npm run lint`, `npm test`, `npm run build` và `npm run bank:audit` dùng ở checkpoint này. Validation kho Final Review xác nhận cấu trúc bao mã hóa.
 - Dedup theo fingerprint, mẫu mã và ngưỡng từ vựng của repository chạy trên toàn bộ 1.500 bản ghi. Kiểm tra trùng về bản chất dựa trên đối chiếu các cặp đã tìm thấy, với phần rà soát thủ công còn tiếp tục.
 
@@ -165,3 +198,5 @@ Hiệu chỉnh theo kiến thức tiền đề, độ dài lập luận và kh�
 - Leakage, target encoding và CV lồng nhau. [scikit-learn common pitfalls](https://scikit-learn.org/stable/common_pitfalls.html) · [Target encoder cross-fitting](https://scikit-learn.org/stable/auto_examples/preprocessing/plot_target_encoder_cross_val.html) · [Nested CV](https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html)
 - Convolution, loss ổn định, ViT và biến dạng rolling shutter. [PyTorch Conv2d](https://docs.pytorch.org/docs/stable/generated/torch.nn.Conv2d.html) · [BCEWithLogitsLoss](https://docs.pytorch.org/docs/stable/generated/torch.nn.BCEWithLogitsLoss.html) · [ViT](https://arxiv.org/abs/2010.11929) · [TorchVision positional interpolation](https://docs.pytorch.org/vision/stable/_modules/torchvision/models/vision_transformer.html#interpolate_embeddings) · [Basler shutter types](https://docs.baslerweb.com/electronic-shutter-types)
 - Transformer, top-p, RAG, LoRA, QLoRA, MCP và vận hành. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) · [Nucleus sampling](https://arxiv.org/abs/1904.09751) · [RAG](https://arxiv.org/abs/2005.11401) · [LoRA](https://arxiv.org/abs/2106.09685) · [QLoRA](https://arxiv.org/abs/2305.14314) · [MCP Resources](https://modelcontextprotocol.io/specification/2025-11-25/server/resources) · [Kubernetes probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Docker build context](https://docs.docker.com/build/concepts/context/) · [NIST AI RMF](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)
+- Phép sai phân và đổi dạng bảng, isolation theo snapshot, Group Normalization và tail-based sampling. [NumPy diff](https://numpy.org/doc/stable/reference/generated/numpy.diff.html) · [Pandas melt](https://pandas.pydata.org/docs/reference/api/pandas.melt.html) · [PostgreSQL isolation](https://www.postgresql.org/docs/current/transaction-iso.html) · [Group Normalization](https://arxiv.org/abs/1803.08494) · [OpenTelemetry sampling](https://opentelemetry.io/docs/concepts/sampling/)
+- Phép chia số trong SQL, cost-complexity pruning và cảnh báo error budget. [PostgreSQL numeric operators](https://www.postgresql.org/docs/current/functions-math.html) · [scikit-learn tree pruning](https://scikit-learn.org/stable/modules/tree.html#minimal-cost-complexity-pruning) · [Google SRE alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)

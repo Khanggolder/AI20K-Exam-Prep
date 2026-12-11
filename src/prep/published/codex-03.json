@@ -416,9 +416,9 @@
       "correctAnswers": [
         "4"
       ],
-      "explanation": "Tổng có phương sai 4×16, chia mean cho 4 tương đương chia phương sai cho 16.",
+      "explanation": "Bốn giá trị độc lập nên phương sai của tổng bằng 4×16=64. Trung bình là tổng chia 4, vì vậy phương sai bằng 64/4²=4.",
       "optionExplanations": {},
-      "takeaways": "Tổng có phương sai 4×16, chia mean cho 4 tương đương chia phương sai cho 16.",
+      "takeaways": "Bốn giá trị độc lập nên phương sai của tổng bằng 4×16=64. Trung bình là tổng chia 4, vì vậy phương sai bằng 64/4²=4.",
       "hints": [],
       "tags": [
         "bank-group:math",
@@ -432,7 +432,7 @@
         "locator": "batch-03/a/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -441,10 +441,10 @@
       "contentHash": "b445cf2d1dd48a27",
       "semanticFingerprint": "59065fb6b1ce6df9",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.136Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 4*16/(4^2)."
+        "notes": "Sửa cách gọi đại lượng được chia để lấy trung bình."
       }
     },
     {
@@ -2123,10 +2123,10 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Find k-th without full sort",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Trên mảng chưa sắp, chỉ cần phần tử hạng k, chấp nhận thời gian trung bình tuyến tính và có thể đổi thứ tự mảng. Thuật toán nào phù hợp nhất?",
+      "question": "Trên mảng chưa sắp gồm các khóa khác nhau, chỉ cần phần tử hạng k, chấp nhận thời gian trung bình tuyến tính và có thể đổi thứ tự mảng. Thuật toán nào phù hợp nhất?",
       "codeSnippet": "",
       "options": [
         {
@@ -2157,7 +2157,7 @@
         "bank-group:programming",
         "Find k-th without full sort"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2165,15 +2165,15 @@
         "locator": "batch-03/bp/20"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "12288f6486a37aab",
-      "semanticFingerprint": "15b48d7a70921f2f",
+      "contentHash": "f3fc9dac808f4ade",
+      "semanticFingerprint": "9f6b82351129f380",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.138Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Bổ sung giả thiết để phân hoạch ngẫu nhiên hai phía có kỳ vọng tuyến tính."
       }
     },
     {
@@ -2181,10 +2181,10 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Directed strongly connected components",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Muốn thu gọn mọi tập đỉnh có thể đi tới nhau hai chiều trong đồ thị có hướng thành supernode. Đồ thị ngưng tụ thu được có tính chất nào?",
+      "question": "Muốn thu gọn mỗi thành phần liên thông mạnh, tức tập đỉnh cực đại có thể đi tới nhau hai chiều, trong đồ thị có hướng thành supernode. Đồ thị ngưng tụ thu được có tính chất nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -2215,7 +2215,7 @@
         "bank-group:programming",
         "Directed strongly connected components"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2223,15 +2223,15 @@
         "locator": "batch-03/bp/21"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "15834ebe483e610c",
-      "semanticFingerprint": "0d4815d6e95db3b8",
+      "contentHash": "8b4f83271a0773a1",
+      "semanticFingerprint": "9db5ba231e284ab7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.139Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ các tập đỉnh phải là thành phần liên thông mạnh cực đại."
       }
     },
     {
@@ -2743,7 +2743,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Muốn giới hạn mọi phần tử x trong [0,1] và giữ các phần tử nằm sẵn trong khoảng không đổi. Biểu thức NumPy đơn giản nào đúng?",
+      "question": "Cho ndarray x chứa các số thực hữu hạn. Muốn đưa mọi phần tử về trong [0,1] và giữ nguyên các phần tử vốn đã nằm trong khoảng này, dùng biểu thức NumPy nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -2782,15 +2782,15 @@
         "locator": "batch-03/bd/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "88fd2059e605f7b4",
-      "semanticFingerprint": "80b1ae8735f83194",
+      "contentHash": "778a5f8639dc8b8e",
+      "semanticFingerprint": "a2329519fdce8c7a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.230Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Xác định miền số thực hữu hạn để loại giá trị NaN."
       }
     },
     {
@@ -2801,12 +2801,12 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "single-choice",
-      "question": "Bảng có cột id, score_math, score_python. Cần format long gồm id, subject, score, mỗi cặp id/subject một dòng. Dùng thao tác nào?",
+      "question": "DataFrame df có id duy nhất và hai cột score_math, score_python. Cần bảng long có cột id, subject, score, với subject giữ tên cột nguồn. Cách gọi nào cho đúng một dòng cho mỗi cặp id/subject?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "melt id_vars=[\"id\"], value_vars gồm hai cột score"
+          "text": "df.melt(id_vars=\"id\", value_vars=[\"score_math\", \"score_python\"], var_name=\"subject\", value_name=\"score\")"
         },
         {
           "key": "B",
@@ -2820,13 +2820,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "melt chuyển tên cột score thành nhãn subject và giá trị vào một cột.",
+      "explanation": "id_vars giữ khóa id, value_vars chỉ định hai cột cần trải thành hàng. var_name và value_name đặt tên hai cột mới theo đề.",
       "optionExplanations": {
-        "A": "melt chuyển tên cột score thành nhãn subject và giá trị vào một cột.",
+        "A": "id_vars giữ khóa id, value_vars chỉ định hai cột cần trải thành hàng. var_name và value_name đặt tên hai cột mới theo đề.",
         "B": "Đi theo hướng dạng rộng hoặc tổng hợp và không tạo đúng subject.",
         "C": "Giữ các cột tách biệt như đầu vào."
       },
-      "takeaways": "melt chuyển tên cột score thành nhãn subject và giá trị vào một cột.",
+      "takeaways": "id_vars giữ khóa id, value_vars chỉ định hai cột cần trải thành hàng. var_name và value_name đặt tên hai cột mới theo đề.",
       "hints": [],
       "tags": [
         "bank-group:data",
@@ -2840,15 +2840,15 @@
         "locator": "batch-03/bd/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "5104b0c0f5e209c6",
-      "semanticFingerprint": "8fa32c9e50c0a6a0",
+      "contentHash": "1d2a2ca1138e1287",
+      "semanticFingerprint": "115cc133594f7cd6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.230Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ khóa của đầu vào và các tên cột mà melt phải trả."
       }
     },
     {
@@ -3998,7 +3998,7 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Trong kho lỗi, label dương được xác nhận qua audit, đa số bản ghi còn lại chưa gán. Vì sao tính precision bằng cách coi mọi unlabeled là true negative có thể lệch?",
+      "question": "Trong kho lỗi, label dương được xác nhận qua audit, đa số bản ghi còn lại chưa gán. Vì sao tính precision bằng cách tự gán nhãn thực tế âm cho mọi bản ghi chưa được gán nhãn có thể lệch?",
       "codeSnippet": "",
       "options": [
         {
@@ -4037,15 +4037,15 @@
         "locator": "batch-03/cm/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "e8e7fe6fcce114c5",
-      "semanticFingerprint": "b0481a139123beba",
+      "contentHash": "47441c1b22768a8e",
+      "semanticFingerprint": "83fd8b068ecbb361",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.299Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt nhãn thật giả định với kết quả true negative của dự đoán."
       }
     },
     {
@@ -4512,7 +4512,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Giữ độ lớn logit có điều kiện ổn định hơn khi kích thước đầu tăng"
+          "text": "Kiểm soát phương sai logit trước softmax khi dₖ tăng, dưới giả thiết thành phần đã được chuẩn hóa."
         },
         {
           "key": "B",
@@ -4526,13 +4526,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Nếu các thành phần độc lập và có phương sai đơn vị, phương sai dot product tăng gần theo dₖ.",
+      "explanation": "Nếu các thành phần q và k độc lập, có trung bình 0 và phương sai 1, mỗi tích qᵢkᵢ có phương sai 1. Tổng dₖ tích có phương sai dₖ, và chia cho √dₖ đưa phương sai về 1.",
       "optionExplanations": {
-        "A": "Nếu các thành phần độc lập và có phương sai đơn vị, phương sai dot product tăng gần theo dₖ.",
+        "A": "Nếu các thành phần q và k độc lập, có trung bình 0 và phương sai 1, mỗi tích qᵢkᵢ có phương sai 1. Tổng dₖ tích có phương sai dₖ, và chia cho √dₖ đưa phương sai về 1.",
         "B": "Thang này không chuẩn hóa tổng; softmax mới chuẩn hóa xác suất.",
         "C": "Scale không đưa thông tin vị trí token vào vector."
       },
-      "takeaways": "Nếu các thành phần độc lập và có phương sai đơn vị, phương sai dot product tăng gần theo dₖ.",
+      "takeaways": "Nếu các thành phần q và k độc lập, có trung bình 0 và phương sai 1, mỗi tích qᵢkᵢ có phương sai 1. Tổng dₖ tích có phương sai dₖ, và chia cho √dₖ đưa phương sai về 1.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
@@ -4546,15 +4546,15 @@
         "locator": "batch-03/cv/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "2987c684e3e15461",
+      "contentHash": "8509a86f1e4eb14e",
       "semanticFingerprint": "8ac91f53e06f0437",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.300Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Bổ sung giả thiết về các thành phần để suy ra phương sai dot product."
       }
     },
     {
@@ -4620,7 +4620,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Resize segmentation mask",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Mask segmentation chứa ID lớp rời rạc. Khi resize mask cho vừa ảnh, interpolation nào tránh sinh ID trung gian?",
@@ -4654,7 +4654,7 @@
         "bank-group:dlcv",
         "Resize segmentation mask"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4662,15 +4662,15 @@
         "locator": "batch-03/cv/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "fc76d94298ac70a6",
       "semanticFingerprint": "63384db3fba9a7f3",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.300Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó cho lựa chọn một phương pháp nội suy chuẩn."
       }
     },
     {
@@ -4852,7 +4852,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Group normalization batch independence",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Video inference thường nhận batch size 1, và phiên bản đang thử dùng một phép chuẩn hóa phải ước lượng thống kê qua batch hiện tại. Phương án nào dùng thống kê bên trong mỗi mẫu và nhóm channel?",
@@ -4877,7 +4877,7 @@
       "explanation": "Mean và variance được tính theo từng mẫu trên nhóm kênh và các chiều không gian liên quan, không cần gộp qua batch.",
       "optionExplanations": {
         "A": "Mean và variance được tính theo từng mẫu trên nhóm kênh và các chiều không gian liên quan, không cần gộp qua batch.",
-        "B": "Thống kê của nó liên hệ tới cùng batch, cạnh tranh trực tiếp với ràng buộc nêu trên.",
+        "B": "BatchNorm ở chế độ train tính thống kê theo kênh từ batch hiện tại và các vị trí không gian. Nó không chuẩn hóa riêng các nhóm kênh trong từng mẫu như yêu cầu.",
         "C": "Một hệ số chia không center hoặc normalize variance của từng nhóm."
       },
       "takeaways": "Mean và variance được tính theo từng mẫu trên nhóm kênh và các chiều không gian liên quan, không cần gộp qua batch.",
@@ -4886,7 +4886,7 @@
         "bank-group:dlcv",
         "Group normalization batch independence"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4894,15 +4894,15 @@
         "locator": "batch-03/cv/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "b4fae4de31011d61",
       "semanticFingerprint": "881435b600a85a6c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.300Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó cho nhận diện cơ chế Group Normalization."
       }
     },
     {
@@ -4971,7 +4971,7 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "single-choice",
-      "question": "Mô hình autoregressive sinh n token. Token ở bước thứ 5 thường được điều kiện hóa trên gì?",
+      "question": "Mô hình autoregressive sinh n token với n≥5. Token ở bước thứ 5 thường được điều kiện hóa trên gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -5010,15 +5010,15 @@
         "locator": "batch-03/cl/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7d75064a4736a31c",
-      "semanticFingerprint": "6b2fdb8ce2180680",
+      "contentHash": "1c4959811e7a2b81",
+      "semanticFingerprint": "6aed3aea867ec24f",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T04:45:22.300Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thêm n≥5 để bước được hỏi tồn tại."
       }
     },
     {
