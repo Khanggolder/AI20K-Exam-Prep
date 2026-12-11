@@ -20,6 +20,10 @@
 > - AI-authored material may contain errors despite technical and editorial checks. Practice results do not represent official exam scores, SFIA competency, or admission prospects.
 > - This project builds on the MIT-licensed AI-TEST codebase and retains the original copyright notice. The inherited AI-TEST collections are identified separately from the new Codex-authored question bank.
 
+## Luyện thi trực tuyến
+
+[Mở AI20K Exam Prep](https://khanggolder.github.io/AI20K-Exam-Prep/) để luyện tập và thi thử với 1.500 câu đã duyệt. Bạn có thể dùng ngay trên điện thoại hoặc máy tính, không cần đăng nhập hay nhập API key. Tiến độ được lưu trong trình duyệt trên thiết bị đang dùng.
+
 ## Chạy trên máy
 
 Cần Node.js **22.14 trở lên** và npm. Trong PowerShell có thể dùng `npm.cmd` nếu chính sách thực thi chặn `npm.ps1`.
