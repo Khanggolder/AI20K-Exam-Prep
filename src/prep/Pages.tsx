@@ -8,7 +8,7 @@ import { Select } from './Practice';
 import type { Update } from './Practice';
 import { markSeen, setUnderstood } from './progress';
 import { QuestionView } from './QuestionView';
-import { difficulties, modules, statuses, tracks, types } from './schema';
+import { difficulties, modules, questionBankTarget, statuses, tracks, types } from './schema';
 import type { Question, Track } from './schema';
 
 export function Bank({ bank, update }: { bank: Question[]; update: Update }) {
@@ -115,7 +115,7 @@ export function Generator({ state }: { state: Progress }) {
         <Select label="Độ khó" value={difficulty} emptyLabel={null} onChange={setDifficulty} options={difficulties} />
         <Select label="Dạng câu" value={type} emptyLabel={null} onChange={setType} options={types} labels={questionTypeLabels} />
         <label className="prep-field">Ngôn ngữ<input name="language" required defaultValue="vi" /></label>
-        <label className="prep-field">Số câu<input name="count" type="number" min={1} max={3000} defaultValue={5} required /></label>
+        <label className="prep-field">Số câu<input name="count" type="number" min={1} max={questionBankTarget} defaultValue={5} required /></label>
         <label className="prep-field">Giới hạn token toàn đợt<input name="tokens" type="number" min={1024} defaultValue={20000} required /></label>
         {remote && <>
           <label className="prep-field">Ngân sách USD<input name="budget" type="number" min="0.000001" step="any" required /></label>

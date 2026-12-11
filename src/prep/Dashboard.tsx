@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { analytics, dateKey, percent } from './analytics';
 import type { Progress } from './model';
+import { questionBankTarget } from './schema';
 import type { Question } from './schema';
 
 export function Dashboard({ bank, state, detailed, onPractice, onExam }: { bank: Question[]; state: Progress; detailed: boolean; onPractice: (scope: string) => void; onExam: () => void }) {
@@ -17,7 +18,7 @@ export function Dashboard({ bank, state, detailed, onPractice, onExam }: { bank:
         </div>
       </div>
       <div className="prep-hero-progress">
-        <span>Ngân hàng đã duyệt</span><strong>{data.approved.toLocaleString('vi-VN')}</strong>
+        <span>Ngân hàng đã duyệt · mục tiêu {questionBankTarget.toLocaleString('vi-VN')} câu</span><strong>{data.approved.toLocaleString('vi-VN')}</strong>
         <span>{data.unseen.toLocaleString('vi-VN')} câu chưa gặp · {data.seen.toLocaleString('vi-VN')} câu đã gặp</span>
         <progress max={Math.max(data.approved, 1)} value={data.seen} aria-label="Tỷ lệ câu đã gặp trong ngân hàng" />
       </div>

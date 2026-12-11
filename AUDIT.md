@@ -13,7 +13,7 @@ Schema gốc dùng `id`, `module`, `type`, `prompt` và `points`. MCQ có `optio
 | Legacy, 10 đề | 600 | 429 | 72 | 0 | 0 | 2 | 97 |
 | Crown, 16 đề | 960 | 389 | 371 | 30 | 26 | 0 | 144 |
 | Legacy + Crown, đối chiếu chéo | 1.560 | 818 | 443 | 30 | 26 | 2 | 241 |
-| AI20K Prep, câu tự biên soạn Approved | 1.118 | 0 | 0 | 0 | 0 | 0 | **1.118** |
+| AI20K Prep, câu tự biên soạn Approved | 1.246 | 0 | 0 | 0 | 0 | 0 | **1.246** |
 
 Trong lượt đối chiếu chéo, **1.261** bản ghi bị loại khỏi tập đại diện bởi quy tắc exact/template, **56** chuyển đối chiếu, **2** sai schema. Số **241** chỉ là ứng viên kỹ thuật của bộ cũ. Chưa có căn cứ đưa các ứng viên này vào ngân hàng Approved, và chúng không được dùng để rút đề AI20K Prep. Near/intent chỉ là tín hiệu cần con người xem xét. Chạy audit mặc định không dùng embeddings nên chưa đo số trùng ngữ nghĩa theo vector.
 
@@ -33,19 +33,19 @@ Tài liệu gốc báo cáo **850** câu trong Final Review. Lần này chỉ ki
 
 | Nhóm | Approved | Mục tiêu |
 |---|---:|---:|
-| Toán, xác suất, thống kê, đại số tuyến tính | 170 | 400 |
-| Python, thuật toán, cấu trúc dữ liệu | 199 | 500 |
-| NumPy, Pandas, SQL, Data Processing | 175 | 400 |
-| Machine Learning | 137 | 400 |
-| Deep Learning, Computer Vision | 97 | 300 |
-| LLM, NLP, RAG, AI Agent | 132 | 400 |
-| MLOps, AI Infrastructure, System Design | 72 | 200 |
-| Logic, Responsible AI, Product AI | 136 | 400 |
-| **Tổng** | **1.118** | **3.000** |
+| Toán, xác suất, thống kê, đại số tuyến tính | 180 | 200 |
+| Python, thuật toán, cấu trúc dữ liệu | 216 | 250 |
+| NumPy, Pandas, SQL, Data Processing | 184 | 200 |
+| Machine Learning | 158 | 200 |
+| Deep Learning, Computer Vision | 115 | 150 |
+| LLM, NLP, RAG, AI Agent | 154 | 200 |
+| MLOps, AI Infrastructure, System Design | 81 | 100 |
+| Logic, Responsible AI, Product AI | 158 | 200 |
+| **Tổng** | **1.246** | **1.500** |
 
-Module A/B/C/D có **170/374/438/136** câu. Có thể rút **17** đề mặc định 60 câu hoàn toàn không giao nhau khi bắt đầu từ trạng thái chưa gặp. Tỷ trọng Easy/Medium/Hard/Expert là **205/397/397/119** (18,3% / 35,5% / 35,5% / 10,6%). Lộ trình Foundation / Level 2 → 3 / Level 3 → 4 có **192/332/594** câu.
+Module A/B/C/D có **180/400/508/158** câu. Có thể rút **18** đề mặc định 60 câu hoàn toàn không giao nhau khi bắt đầu từ trạng thái chưa gặp. Tỷ trọng Easy/Medium/Hard/Expert là **217/444/450/135** (17,4% / 35,6% / 36,1% / 10,8%). Lộ trình Foundation / Level 2 → 3 / Level 3 → 4 có **196/341/709** câu.
 
-Mốc tiếp theo là **1.500**. Còn **1.882** câu đã duyệt cần bổ sung để đạt 3.000.
+Mốc tiếp theo là **1.500**. Còn **254** câu đã duyệt cần bổ sung.
 
 Chạy lại bằng `npm run bank:audit` để tạo `.study-cache/bank-audit.json`. Tệp chi tiết có ID, ứng viên trùng tương ứng, ngưỡng, lý do và lỗi QA. Có thể dùng `--report <path>`, `--jaccard`, `--fuzzy`, `--cosine` và `--embeddings <json>`. Miền dữ liệu embeddings là object ánh xạ question ID sang vector hữu hạn từ cùng một model.
 
@@ -55,15 +55,16 @@ License MIT và lịch sử commit gốc được giữ. Quét bí mật nhận 
 
 ## Checkpoint biên soạn trực tiếp
 
-| Batch | Bản thảo | Approved mới | Chờ duyệt | Tổng Approved | A/B/C/D tích lũy | Số học | SQLite |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| [01](src/prep/published/codex-01.json) | 126 | 126 | 0 | 250 | 42/87/89/32 | 21 | 3 |
-| [02](src/prep/published/codex-02.json) | 126 | 126 | 0 | 376 | 62/129/137/48 | 10 | 1 |
-| [03](src/prep/published/codex-03.json) | 126 | 126 | 0 | 502 | 82/171/185/64 | 16 | 2 |
-| [04](src/prep/published/codex-04.json) | 126 | 126 | 0 | 628 | 100/213/236/79 | 11 | 1 |
-| [05](src/prep/published/codex-05.json) | 126 | 126 | 0 | 754 | 118/256/286/94 | 11 | 3 |
-| [06](src/prep/published/codex-06.json) | 126 | 126 | 0 | 880 | 135/297/338/110 | 11 | 3 |
-| [07](src/prep/published/codex-07.json) | 126 | 126 | 0 | 1006 | 155/340/385/126 | 12 | 2 |
-| [08](src/prep/published/codex-08.json) | 112 | 112 | 0 | 1118 | 170/374/438/136 | 7 | 0 |
+| Batch | Bản thảo | Approved mới | Chờ duyệt | Tổng Approved | A/B/C/D tích lũy | Số học | SQLite | Python/Docker |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [01](src/prep/published/codex-01.json) | 126 | 126 | 0 | 250 | 42/87/89/32 | 21 | 3 | 0 |
+| [02](src/prep/published/codex-02.json) | 126 | 126 | 0 | 376 | 62/129/137/48 | 10 | 1 | 0 |
+| [03](src/prep/published/codex-03.json) | 126 | 126 | 0 | 502 | 82/171/185/64 | 16 | 2 | 0 |
+| [04](src/prep/published/codex-04.json) | 126 | 126 | 0 | 628 | 100/213/236/79 | 11 | 1 | 0 |
+| [05](src/prep/published/codex-05.json) | 126 | 126 | 0 | 754 | 118/256/286/94 | 11 | 3 | 0 |
+| [06](src/prep/published/codex-06.json) | 126 | 126 | 0 | 880 | 135/297/338/110 | 11 | 3 | 0 |
+| [07](src/prep/published/codex-07.json) | 126 | 126 | 0 | 1006 | 155/340/385/126 | 12 | 2 | 0 |
+| [08](src/prep/published/codex-08.json) | 112 | 112 | 0 | 1118 | 170/374/438/136 | 7 | 0 | 0 |
+| [09](src/prep/published/codex-09.json) | 128 | 128 | 0 | 1246 | 180/400/508/158 | 9 | 3 | 3 |
 
-Các batch được Codex biên soạn trực tiếp. Mỗi batch được kiểm tra schema và QA, đối chiếu exact/template, near và intent với toàn bộ kho Approved trước đó và 1.560 bản ghi công khai Legacy/Crown, rồi xuất bằng `bank:review`. Câu truy kết quả code và debugging được đối chiếu biên tập theo từng bước. Cột số học và SQLite chỉ đếm fixture được kiểm tra tự động. Đợt này không dùng embedding, Docker hoặc khóa Final Review. Duyệt biên tập chưa phải xác minh độc lập của chuyên gia.
+Các batch được Codex biên soạn trực tiếp. Mỗi batch được kiểm tra schema và QA, đối chiếu exact/template, near và intent với toàn bộ kho Approved trước đó và 1.560 bản ghi công khai Legacy/Crown, rồi xuất bằng `bank:review`. Câu đọc code và debugging được đối chiếu biên tập theo từng bước. Các cột số học, SQLite và Python/Docker đếm câu có kiểm chứng tự động. Câu coding mới chạy lời giải tham chiếu với toàn bộ test mẫu và test ẩn trong Docker. Duyệt biên tập chưa phải xác minh độc lập của chuyên gia. Lần kiểm tra này không dùng embeddings hoặc khóa Final Review.

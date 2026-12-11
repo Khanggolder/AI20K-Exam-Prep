@@ -1,5 +1,6 @@
 import type { ModuleId } from '../types/exam';
 
+export const questionBankTarget = 1_500;
 export const modules = ['A', 'B', 'C', 'D'] as const;
 export const difficulties = ['Easy', 'Medium', 'Hard', 'Expert'] as const;
 export const tracks = ['Foundation', 'Level 2 → 3', 'Level 3 → 4'] as const;

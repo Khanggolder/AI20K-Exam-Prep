@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { mkdir, open, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { setTimeout } from 'node:timers/promises';
-import { difficulties, modules, tracks, types } from '../src/prep/schema.ts';
+import { difficulties, modules, questionBankTarget, tracks, types } from '../src/prep/schema.ts';
 import { deduplicate } from '../src/prep/dedup.ts';
 import { quality } from '../src/prep/quality.ts';
 import { providerNames } from './bank-providers.mjs';
@@ -37,7 +37,7 @@ export function parseConfig(config, allowPaid) {
   };
   const c = normalized;
   if (!providerNames.includes(c.provider) || !modules.includes(c.module) || !difficulties.includes(c.difficulty) || !tracks.includes(c.track) ||
-      !types.includes(c.type) || !uint(c.count, 1, 3000) || !uint(c.batch, 1, 12) || !uint(c.maxTokens, 1024, 100_000_000) ||
+      !types.includes(c.type) || !uint(c.count, 1, questionBankTarget) || !uint(c.batch, 1, 12) || !uint(c.maxTokens, 1024, 100_000_000) ||
       !uint(c.delayMs, 0, 30_000) || ![c.topic, c.language].every(value => typeof value === 'string' && value.trim() && value.length <= 160) ||
       ![c.model, c.embeddingModel].every(value => typeof value === 'string' && (value === '' || /^[\w./:-]{1,150}$/u.test(value))) ||
       (c.provider !== 'mock' && !c.model) || ![c.maxCost, c.inputPrice, c.outputPrice, c.embeddingInputPrice].every(money) ||
