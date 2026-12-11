@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Dashboard } from './Dashboard';
+import { DisclaimerFooter, PrepDisclaimer } from './Disclaimer';
 import { Bank, Generator, Notebook, StudyPlan } from './Pages';
 import { MockExam } from './MockExam';
 import { Practice } from './Practice';
@@ -82,6 +83,8 @@ export default function PrepApp({ onLegacy }: { onLegacy: () => void }) {
     </aside>
     <main className="prep-main">
       <header className="prep-header"><div><p>AI20K Exam Preparation</p><h1>{page}</h1></div><span className="prep-local">Dữ liệu trên thiết bị</span></header>
+      {page === 'Tổng quan' && <PrepDisclaimer />}
+      {page === 'Thi thử' && <PrepDisclaimer compact />}
       {error && <p className="prep-notice" role="alert">{error}{!state && <button type="button" onClick={() => void load()}>Thử lại</button>}</p>}
       {!state && !error && <p role="status">Đang tải tiến độ…</p>}
       {state && <>
@@ -94,7 +97,7 @@ export default function PrepApp({ onLegacy }: { onLegacy: () => void }) {
         {page === 'Kế hoạch' && <StudyPlan key={state.preferences.examDate + state.preferences.track} state={state} update={update} />}
         {page === 'Cài đặt' && <Settings approved={approved} state={state} update={update} refresh={setData} />}
       </>}
-      <footer className="prep-muted">Hệ thống ôn tập cộng đồng độc lập. Cấu trúc thi mô phỏng và lộ trình nội bộ.</footer>
+      <DisclaimerFooter />
     </main>
   </div>;
 }

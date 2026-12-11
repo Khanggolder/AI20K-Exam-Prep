@@ -1,6 +1,24 @@
 # AI20K Exam Preparation
 
-Hệ thống ôn tập cộng đồng độc lập cho chương trình AI thực chiến. Đề mô phỏng, tỷ trọng module và các mức Foundation, Level 2 → 3, Level 3 → 4 là thiết kế luyện tập nội bộ. Kết quả không phải điểm tuyển sinh VinUniversity hoặc đánh giá SFIA.
+> [!IMPORTANT]
+> ### TUYÊN BỐ MIỄN TRỪ TRÁCH NHIỆM
+>
+> - Đây là dự án cá nhân được xây dựng để tự học và ôn luyện kiến thức AI. Ngân hàng câu hỏi mới của AI20K Exam Prep do AI/Codex biên soạn phục vụ luyện tập.
+> - Các câu mới do Codex biên soạn trong repository này không lấy từ đề thi chính thức, đề thi nội bộ hoặc đề thi bị rò rỉ của VinUniversity và Vingroup. Tuyên bố về nguồn gốc này chỉ áp dụng cho ngân hàng mới.
+> - Dự án hoạt động độc lập, không trực thuộc, không đại diện và không được VinUniversity, Vingroup hoặc chương trình AI20K xác nhận hay bảo trợ.
+> - Cấu trúc đề, tỷ trọng kiến thức, độ khó và các Level là thiết kế mô phỏng để tự học. Chúng không phản ánh hoặc cam kết trùng khớp với kỳ thi thực tế.
+> - Nội dung do AI biên soạn có thể chứa sai sót dù đã qua kiểm tra kỹ thuật và biên tập. Kết quả luyện tập không đại diện cho điểm thi chính thức, năng lực SFIA hoặc khả năng trúng tuyển.
+> - Dự án kế thừa mã nguồn AI-TEST theo giấy phép MIT và giữ nguyên thông tin bản quyền của tác giả gốc. **Bộ đề AI-TEST gốc** được phân biệt với ngân hàng câu hỏi mới do Codex biên soạn.
+
+> [!IMPORTANT]
+> ### DISCLAIMER
+>
+> - This is a personal project built for self-study and AI practice. AI/Codex authored the new AI20K Exam Prep question bank for practice.
+> - The new questions authored by Codex in this repository are not drawn from official, internal, or leaked VinUniversity or Vingroup examinations. This statement applies only to the new question bank.
+> - This independent project is not affiliated with, representative of, endorsed by, or sponsored by VinUniversity, Vingroup, or the AI20K program.
+> - The exam format, topic weights, difficulties, and learning levels are practice simulations. They do not represent or guarantee a match with the actual examination.
+> - AI-authored material may contain errors despite technical and editorial checks. Practice results do not represent official exam scores, SFIA competency, or admission prospects.
+> - This project builds on the MIT-licensed AI-TEST codebase and retains the original copyright notice. The inherited AI-TEST collections are identified separately from the new Codex-authored question bank.
 
 ## Chạy trên máy
 
@@ -35,7 +53,7 @@ npm run preview
 
 ## Ngân hàng và sinh câu hỏi
 
-Bản này có **1.118 câu tự biên soạn đã duyệt biên tập** trên 11 dạng câu. Mục tiêu **3.000 câu độc lập đã duyệt** đang được xây dựng. Legacy và Crown có 1.560 bản ghi nguồn. Các bản ghi này vẫn truy cập được từ bộ đề gốc. Audit tìm thấy 1.261 bản ghi trùng exact hoặc template, 56 bản ghi cần đối chiếu và 2 bản ghi sai schema. Xem số liệu theo nhóm chủ đề và cách tái lập ở [AUDIT.md](AUDIT.md).
+Bản này có **1.118 câu tự biên soạn đã duyệt biên tập** trên 11 dạng câu. Mục tiêu ngân hàng là **1.500 câu độc lập đã duyệt**. Legacy và Crown có 1.560 bản ghi nguồn. Các bản ghi này vẫn truy cập được từ bộ đề gốc. Audit tìm thấy 1.261 bản ghi trùng exact hoặc template, 56 bản ghi cần đối chiếu và 2 bản ghi sai schema. Xem số liệu theo nhóm chủ đề và cách tái lập ở [AUDIT.md](AUDIT.md).
 
 Dùng trang **AI Generator** tải cấu hình rồi chạy `npm run bank:generate -- --config ai20k-generation.json`. Chế độ `mock` dùng fixture để kiểm thử, còn OpenAI, Gemini và Ollama có adapter chạy trong CLI. Sao chép `.env.example` thành `.env` để cấu hình provider. Cloud yêu cầu chủ động bật `--allow-paid`, model, ngân sách và đơn giá token. Câu sinh ra phải qua QA và duyệt trước khi được xuất bản. [Cấu hình provider, tiếp tục batch và duyệt câu](docs/AI20K_BANK.md).
 
