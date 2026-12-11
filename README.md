@@ -35,7 +35,7 @@ npm run preview
 
 ## Ngân hàng và sinh câu hỏi
 
-Bản này có **502 câu tự biên soạn đã duyệt biên tập** trên 11 dạng câu. Mục tiêu **3.000 câu độc lập đã duyệt** đang được xây dựng. Legacy và Crown có 1.560 bản ghi nguồn. Các bản ghi này vẫn truy cập được từ bộ đề gốc. Audit tìm thấy 1.261 bản ghi trùng exact hoặc template, 56 bản ghi cần đối chiếu và 2 bản ghi sai schema. Xem số liệu theo nhóm chủ đề và cách tái lập ở [AUDIT.md](AUDIT.md).
+Bản này có **628 câu tự biên soạn đã duyệt biên tập** trên 11 dạng câu. Mục tiêu **3.000 câu độc lập đã duyệt** đang được xây dựng. Legacy và Crown có 1.560 bản ghi nguồn. Các bản ghi này vẫn truy cập được từ bộ đề gốc. Audit tìm thấy 1.261 bản ghi trùng exact hoặc template, 56 bản ghi cần đối chiếu và 2 bản ghi sai schema. Xem số liệu theo nhóm chủ đề và cách tái lập ở [AUDIT.md](AUDIT.md).
 
 Dùng trang **AI Generator** tải cấu hình rồi chạy `npm run bank:generate -- --config ai20k-generation.json`. Chế độ `mock` dùng fixture để kiểm thử, còn OpenAI, Gemini và Ollama có adapter chạy trong CLI. Sao chép `.env.example` thành `.env` để cấu hình provider. Cloud yêu cầu chủ động bật `--allow-paid`, model, ngân sách và đơn giá token. Câu sinh ra phải qua QA và duyệt trước khi được xuất bản. [Cấu hình provider, tiếp tục batch và duyệt câu](docs/AI20K_BANK.md).
 

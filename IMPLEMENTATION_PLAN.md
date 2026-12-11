@@ -9,7 +9,7 @@ Mô phỏng ôn tập cộng đồng, độc lập với VinUniversity. Bản n�
 | 3. Exam và Practice | Đề 60 câu ưu tiên câu mới, xử lý thiếu quota, chấm tự động và rubric, lọc luyện tập | Hoàn thành |
 | 4. Lưu tiến độ | IndexedDB, deadline, lịch sử, backup/import/restore và cache offline cho bản production | Hoàn thành |
 | 5. Generator và QA | CLI Gemini/OpenAI/Ollama/mock, batch/checkpoint, giá và token, kiểm tra SQL/số học, cổng duyệt | Đã triển khai và xác minh với mock, fixture. Còn kiểm thử cloud/Docker trực tiếp |
-| 6. Ngân hàng | 502 câu tự biên soạn đã duyệt biên tập và thống kê theo nhóm | Còn 2.498 câu cần biên soạn, kiểm chứng và duyệt |
+| 6. Ngân hàng | 628 câu tự biên soạn đã duyệt biên tập và thống kê theo nhóm | Còn 2.372 câu cần biên soạn, kiểm chứng và duyệt |
 | 7. Học thích ứng | Dashboard, sổ câu sai, Spaced Repetition, theo dõi câu mới, kế hoạch cá nhân | Hoàn thành |
 | 8. Kiểm thử và UI | Build, lint, test, chạy Chrome ở đường dẫn dạng Pages, refresh, dark mode và offline | Hoàn thành |
 
