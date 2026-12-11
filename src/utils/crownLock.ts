@@ -11,13 +11,15 @@ export interface CrownLockData {
 const decodeBase64 = (value: string) =>
   Uint8Array.from(atob(value), (character) => character.charCodeAt(0));
 
+export const crownAvailable = crownLock !== null;
+
 export async function verifyCrownPassword(
   password: string,
-  lock: CrownLockData = crownLock
+  lock: CrownLockData | null = crownLock
 ): Promise<boolean> {
   try {
     const candidate = password.trim();
-    if (!candidate || lock.version !== 1 || !Number.isInteger(lock.iterations) || lock.iterations < 600_000) {
+    if (!candidate || !lock || lock.version !== 1 || !Number.isInteger(lock.iterations) || lock.iterations < 600_000) {
       return false;
     }
 

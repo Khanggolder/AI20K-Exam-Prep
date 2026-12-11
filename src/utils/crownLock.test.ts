@@ -1,10 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { crownLock } from '../generated/crown-lock';
+import { crownLock as generated } from '../generated/crown-lock';
 import { verifyCrownPassword, type CrownLockData } from './crownLock';
 
 const password = (globalThis as typeof globalThis & {
   process?: { env?: Record<string, string | undefined> };
 }).process?.env?.CROWN_PASSWORD ?? '';
+function requireFixture(lock: CrownLockData | null): CrownLockData {
+  if (!lock) throw new Error('Run npm test to generate the local Crown test fixture.');
+  return lock;
+}
+const crownLock = requireFixture(generated);
 const decodeBase64 = (value: string) =>
   Uint8Array.from(atob(value), (character) => character.charCodeAt(0));
 const encodeBase64 = (value: Uint8Array) =>
