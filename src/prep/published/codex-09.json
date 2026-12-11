@@ -562,7 +562,7 @@
       "optionExplanations": {
         "A": "Chuỗi rỗng là substring tại một vị trí biên của mọi string.",
         "B": "Membership substring không yêu cầu pattern có ký tự.",
-        "C": "Phép in với hai string hỗ trợ pattern rỗng."
+        "C": "Toán tử in hỗ trợ kiểm tra chuỗi con rỗng mà không phát sinh ValueError."
       },
       "takeaways": "Chuỗi rỗng là substring tại một vị trí biên của mọi string.",
       "hints": [],
@@ -578,15 +578,15 @@
         "locator": "batch-09/bp/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "3ece8ae946b1903b",
       "semanticFingerprint": "759fe4ab5b6cceaf",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:22.807Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Diễn đạt lại lý do chuỗi rỗng hợp lệ cho toán tử in."
       }
     },
     {
@@ -910,13 +910,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "ABC kiểm trait trừu tượng khi tạo instance.",
+      "explanation": "Khi lớp dùng ABCMeta và vẫn còn phương thức abstract, Python báo TypeError lúc tạo instance.",
       "optionExplanations": {
-        "A": "ABC kiểm trait trừu tượng khi tạo instance.",
+        "A": "Khi lớp dùng ABCMeta và vẫn còn phương thức abstract, Python báo TypeError lúc tạo instance.",
         "B": "Không phải default behavior của class còn abstract.",
         "C": "Annotation không sinh logic."
       },
-      "takeaways": "ABC kiểm trait trừu tượng khi tạo instance.",
+      "takeaways": "Khi lớp dùng ABCMeta và vẫn còn phương thức abstract, Python báo TypeError lúc tạo instance.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -930,15 +930,15 @@
         "locator": "batch-09/bp/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "a40e37d5c9b458af",
       "semanticFingerprint": "957dbd374f60f620",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.466Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu đúng cơ chế ABCMeta và TypeError khi còn phương thức abstract."
       }
     },
     {
@@ -1178,7 +1178,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "DP longest increasing subsequence state",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Giải LIS O(n²) với dãy a. dp[i] thông dụng để duy trì quan hệ kết thúc tại i là gì?",
@@ -1212,7 +1212,7 @@
         "bank-group:programming",
         "DP longest increasing subsequence state"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1220,15 +1220,15 @@
         "locator": "batch-09/bp/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "d39e5ffc9c71a684",
       "semanticFingerprint": "9a08495177bfa1fc",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.466Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hỏi trực tiếp trạng thái DP chuẩn của LIS, phù hợp mức Hard."
       }
     },
     {
@@ -1239,12 +1239,12 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Parser duyệt infix, gặp toán tử có precedence thấp hơn top của stack và cả hai left-associative. Thường làm gì với toán tử top trước khi push toán tử mới?",
+      "question": "Thuật toán shunting-yard đang duyệt một toán tử kết hợp trái. Top của stack là toán tử có độ ưu tiên cao hơn. Trước khi push toán tử mới, quy tắc xử lý stack là gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Pop và áp dụng toán tử top trước khi push mới theo thuật toán stack"
+          "text": "Pop top sang đầu ra rồi xét tiếp, dừng ở dấu mở ngoặc, stack rỗng hoặc toán tử có ưu tiên thấp hơn toán tử mới."
         },
         {
           "key": "B",
@@ -1258,13 +1258,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Phép có độ ưu tiên cao gắn với toán hạng trước.",
+      "explanation": "Với toán tử mới kết hợp trái, các toán tử trên đỉnh có độ ưu tiên cao hơn hoặc bằng nó được xuất trước. Dấu mở ngoặc chặn việc pop. Ta phải xét lại đỉnh sau mỗi lần pop.",
       "optionExplanations": {
-        "A": "Phép có độ ưu tiên cao gắn với toán hạng trước.",
+        "A": "Với toán tử mới kết hợp trái, các toán tử trên đỉnh có độ ưu tiên cao hơn hoặc bằng nó được xuất trước. Dấu mở ngoặc chặn việc pop. Ta phải xét lại đỉnh sau mỗi lần pop.",
         "B": "Đảo precedence.",
         "C": "Mất một phần biểu thức."
       },
-      "takeaways": "Phép có độ ưu tiên cao gắn với toán hạng trước.",
+      "takeaways": "Với toán tử mới kết hợp trái, các toán tử trên đỉnh có độ ưu tiên cao hơn hoặc bằng nó được xuất trước. Dấu mở ngoặc chặn việc pop. Ta phải xét lại đỉnh sau mỗi lần pop.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -1278,15 +1278,15 @@
         "locator": "batch-09/bp/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "2f40fef72efd1437",
-      "semanticFingerprint": "1dfc1a1b95147ca7",
+      "contentHash": "968b8fa56f6e5681",
+      "semanticFingerprint": "509b5a310f22a085",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.466Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu trạng thái stack và quy tắc pop lặp lại của shunting-yard."
       }
     },
     {
@@ -1471,7 +1471,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Ma trận mỗi hàng là một máy chủ, mỗi cột một phép đo. Muốn p95 riêng mỗi máy chủ. Dùng trục nào để reduce?",
+      "question": "Mảng NumPy có mỗi hàng là một máy chủ, mỗi cột là một phép đo. Dùng np.percentile(x, 95, axis=...) để lấy p95 riêng cho từng máy chủ. Chọn axis nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -1510,15 +1510,15 @@
         "locator": "batch-09/bd/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "5b3c4ea4e56d3401",
-      "semanticFingerprint": "c36b2a31eb8db936",
+      "contentHash": "5ed3edbd653e3de8",
+      "semanticFingerprint": "2509628d5bccf330",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.467Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ hàm NumPy và cách mã hóa percentile 95."
       }
     },
     {
@@ -1641,23 +1641,23 @@
       "id": "ai20k-codex-09-bd-05",
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
-      "subtopic": "SQL sums squared values",
+      "subtopic": "SQL INTERSECT duplicates and NULL",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "Fixture samples có value 2,NULL,2,8. SELECT SUM(value*value) FROM samples trả bao nhiêu?",
-      "codeSnippet": "",
+      "question": "Bảng SQLite samples(id,value,category) có bốn hàng (1,2,'a'), (2,NULL,'a'), (3,2,'b'), (4,8,'b'). Truy vấn bên dưới trả số nào?",
+      "codeSnippet": "SELECT COUNT(*) FROM (SELECT value FROM samples WHERE category = 'a' INTERSECT SELECT value FROM samples WHERE id >= 2) AS common_values",
       "options": [],
       "correctAnswers": [
-        "72"
+        "2"
       ],
-      "explanation": "Cộng bình phương 4+4+64; hàng NULL không đóng góp vào SUM.",
+      "explanation": "Vế trái có 2 và NULL. Vế phải có NULL, 2 và 8. INTERSECT trả mỗi giá trị chung một lần và coi NULL ở hai vế là cùng giá trị khi làm phép tập hợp. COUNT(*) đếm cả hai hàng kết quả.",
       "optionExplanations": {},
-      "takeaways": "Cộng bình phương 4+4+64; hàng NULL không đóng góp vào SUM.",
+      "takeaways": "Vế trái có 2 và NULL. Vế phải có NULL, 2 và 8. INTERSECT trả mỗi giá trị chung một lần và coi NULL ở hai vế là cùng giá trị khi làm phép tập hợp. COUNT(*) đếm cả hai hàng kết quả.",
       "hints": [],
       "tags": [
         "bank-group:data",
-        "SQL sums squared values"
+        "SQL INTERSECT duplicates and NULL"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -1667,24 +1667,24 @@
         "locator": "batch-09/bd/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "sql-fixture",
-        "query": "SELECT SUM(value * value) FROM samples",
+        "query": "SELECT COUNT(*) FROM (SELECT value FROM samples WHERE category = 'a' INTERSECT SELECT value FROM samples WHERE id >= 2) AS common_values",
         "rows": [
           [
-            72
+            2
           ]
         ]
       },
-      "contentHash": "6694b06bf081450a",
-      "semanticFingerprint": "fce16b3579d9c746",
+      "contentHash": "0710b9ba644e408e",
+      "semanticFingerprint": "579f67f4b04408b6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.467Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu kết quả truy vấn trên fixture SQLite của bank:review."
+        "notes": "Cùng fixture và cùng quy tắc SUM bỏ NULL; thêm bình phương chưa đổi bản chất. Thay câu batch 09 bằng giao tập hợp có NULL."
       }
     },
     {
@@ -2023,40 +2023,39 @@
       "id": "ai20k-codex-09-cm-03",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Metric additive losses aggregation",
+      "subtopic": "PCA whitening gain by variance",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Hai batch có kích thước khác nhau, report muốn loss trung bình trên mọi mẫu. Tính từ mean loss từng batch bằng cách nào?",
-      "codeSnippet": "",
+      "question": "Hai tọa độ PCA có phương sai 9 và 0,25 trước whitening. Dùng whitening chia từng tọa độ cho độ lệch chuẩn của nó, giữ cả hai thành phần. Hệ số nhân nào tác động lên tọa độ thứ hai?",
       "options": [
         {
           "key": "A",
-          "text": "Lấy mean có trọng số theo số mẫu từng batch"
+          "text": "2"
         },
         {
           "key": "B",
-          "text": "Mean đều cho mọi batch bất kể kích thước"
+          "text": "0,5"
         },
         {
           "key": "C",
-          "text": "Chỉ dùng batch gần đây nhất"
+          "text": "4"
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Cộng tổng loss từ mean×count rồi chia tổng count.",
+      "explanation": "Độ lệch chuẩn của tọa độ thứ hai là căn bậc hai của 0,25, tức 0,5. Chia cho 0,5 tương đương nhân với 2.",
       "optionExplanations": {
-        "A": "Cộng tổng loss từ mean×count rồi chia tổng count.",
-        "B": "Các mẫu của batch nhỏ sẽ được coi trọng hơn.",
-        "C": "Không bao phủ dữ liệu cần báo."
+        "A": "Độ lệch chuẩn của tọa độ thứ hai là căn bậc hai của 0,25, tức 0,5. Chia cho 0,5 tương đương nhân với 2.",
+        "B": "Nhân với 0,5 sẽ giảm phương sai, trong khi thành phần này có phương sai nhỏ hơn 1 và cần được khuếch đại.",
+        "C": "Hệ số 4 đến từ nghịch đảo phương sai. Nhân với 4 cho phương sai mới bằng 16 × 0,25 = 4."
       },
-      "takeaways": "Cộng tổng loss từ mean×count rồi chia tổng count.",
+      "takeaways": "Độ lệch chuẩn của tọa độ thứ hai là căn bậc hai của 0,25, tức 0,5. Chia cho 0,5 tương đương nhân với 2.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Metric additive losses aggregation"
+        "PCA whitening gain by variance"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -2066,16 +2065,17 @@
         "locator": "batch-09/cm/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f0cc21f7b9f4aafa",
-      "semanticFingerprint": "64127784ce276c27",
+      "contentHash": "2212fd1bc679bc8b",
+      "semanticFingerprint": "f282f6977a7ce7b7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.674Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
-      }
+        "notes": "Thay phép gộp trung bình có trọng số bằng kiểm tra tác động của PCA whitening lên trục có phương sai nhỏ."
+      },
+      "codeSnippet": ""
     },
     {
       "id": "ai20k-codex-09-cm-04",
@@ -2255,40 +2255,39 @@
       "id": "ai20k-codex-09-cm-07",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Cross-validation repeated seeds selection severe",
+      "subtopic": "Averaged regression residual covariance",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Nhóm chạy nhiều seed cho nhiều phiên bản rồi báo điểm seed tốt nhất cho mỗi bản. Để so độ ổn định, thay cách báo nào?",
-      "codeSnippet": "",
+      "question": "Hai bộ hồi quy có sai số trung bình 0, phương sai mỗi sai số là 4 và hiệp phương sai là 3. Lấy trung bình hai dự báo với trọng số 1/2. Phương sai sai số của ensemble bằng bao nhiêu?",
       "options": [
         {
           "key": "A",
-          "text": "Định nghĩa seed/protocol từ trước và báo trung bình, độ phân tán, cùng số lượt chạy"
+          "text": "2"
         },
         {
           "key": "B",
-          "text": "Chỉ báo seed vừa chạy sau cùng"
+          "text": "3,5"
         },
         {
           "key": "C",
-          "text": "Bỏ các lần chạy có score thấp vì “không may”"
+          "text": "7"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Điểm tốt nhất có thể phóng đại hiệu năng và che variance.",
+      "explanation": "Sai số trung bình có phương sai (4 + 4 + 2 × 3)/4 = 3,5.",
       "optionExplanations": {
-        "A": "Điểm tốt nhất có thể phóng đại hiệu năng và che variance.",
-        "B": "Vẫn một realization không chứng minh ổn định.",
-        "C": "Loại theo outcome tạo bias."
+        "A": "Giá trị 2 thu được nếu hiệp phương sai bằng 0.",
+        "B": "Sai số trung bình có phương sai (4 + 4 + 2 × 3)/4 = 3,5.",
+        "C": "Phải bình phương trọng số 1/2 và nhân 1/4 khi áp dụng vào tổng phương sai."
       },
-      "takeaways": "Điểm tốt nhất có thể phóng đại hiệu năng và che variance.",
+      "takeaways": "Sai số trung bình có phương sai (4 + 4 + 2 × 3)/4 = 3,5.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Cross-validation repeated seeds selection severe"
+        "Averaged regression residual covariance"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -2298,16 +2297,17 @@
         "locator": "batch-09/cm/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "85a4ae96cb075f4a",
-      "semanticFingerprint": "9967cbfc13d44563",
+      "contentHash": "a4b1a02c7a7bff73",
+      "semanticFingerprint": "93708877f253ba32",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.674Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
-      }
+        "notes": "Thay cách báo nhiều seed bằng phép tính ảnh hưởng của tương quan sai số lên ensemble."
+      },
+      "codeSnippet": ""
     },
     {
       "id": "ai20k-codex-09-cm-08",
@@ -2375,7 +2375,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Trong hard-margin SVM tuyến tính ở dữ liệu phân tách, điểm nào trực tiếp nằm trên các biên margin theo định nghĩa support vector hoạt động?",
+      "question": "Với hard-margin SVM tuyến tính khả thi, nhãn y_i ∈ {−1,+1} và nghiệm chuẩn hóa y_i(w·x_i+b) ≥ 1, điều kiện nào xác định điểm nằm trên một trong hai biên margin?",
       "codeSnippet": "",
       "options": [
         {
@@ -2394,13 +2394,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Các điểm chạm biên quyết định độ rộng margin trong mô hình chuẩn.",
+      "explanation": "Hai biên là w·x+b = ±1. Nhân giá trị trên biên đúng lớp với y_i cho 1. Điều kiện này mô tả vị trí hình học, kể cả khi hệ số đối ngẫu bằng 0 trong một nghiệm suy biến.",
       "optionExplanations": {
-        "A": "Các điểm chạm biên quyết định độ rộng margin trong mô hình chuẩn.",
+        "A": "Hai biên là w·x+b = ±1. Nhân giá trị trên biên đúng lớp với y_i cho 1. Điều kiện này mô tả vị trí hình học, kể cả khi hệ số đối ngẫu bằng 0 trong một nghiệm suy biến.",
         "B": "Điểm rất xa không nhất thiết ràng buộc nghiệm.",
         "C": "Hard-margin khả thi đã phân loại đúng toàn bộ train."
       },
-      "takeaways": "Các điểm chạm biên quyết định độ rộng margin trong mô hình chuẩn.",
+      "takeaways": "Hai biên là w·x+b = ±1. Nhân giá trị trên biên đúng lớp với y_i cho 1. Điều kiện này mô tả vị trí hình học, kể cả khi hệ số đối ngẫu bằng 0 trong một nghiệm suy biến.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -2414,15 +2414,15 @@
         "locator": "batch-09/cm/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "347d9f5cdba66136",
-      "semanticFingerprint": "e1c58e26c1381c30",
+      "contentHash": "c8ada37dc3abe3e7",
+      "semanticFingerprint": "af939daaed570ad8",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.674Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt các điểm chạm biên với các mẫu có hệ số đối ngẫu dương trong trường hợp suy biến."
       }
     },
     {
@@ -2549,7 +2549,7 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Trong lý tưởng ROC-AUC ước lượng xác suất rank một cá thể dương ngẫu nhiên cao hơn cá thể âm ngẫu nhiên. Chỉ đổi tỷ lệ hai lớp nhưng giữ phân bố score có điều kiện lớp. Điều gì đúng?",
+      "question": "ROC-AUC quần thể là xác suất score của một mẫu dương ngẫu nhiên lớn hơn score của một mẫu âm ngẫu nhiên, cộng một nửa xác suất hòa. Nếu chỉ đổi tỷ lệ hai lớp, cả hai vẫn có mặt và phân bố score có điều kiện theo lớp giữ nguyên, điều gì đúng?",
       "codeSnippet": "",
       "options": [
         {
@@ -2568,13 +2568,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Ranking giữa cặp dương/âm không phụ thuộc trọng số prevalence nếu hai phân phối điều kiện giữ nguyên.",
+      "explanation": "Hai score được lấy từ hai phân bố có điều kiện theo lớp. Vì cả hai phân bố giữ nguyên, xác suất thắng và xác suất hòa đều giữ nguyên. Số mẫu hữu hiệu mỗi lớp có thể thay đổi, làm sai số ước lượng khác đi.",
       "optionExplanations": {
-        "A": "Ranking giữa cặp dương/âm không phụ thuộc trọng số prevalence nếu hai phân phối điều kiện giữ nguyên.",
+        "A": "Hai score được lấy từ hai phân bố có điều kiện theo lớp. Vì cả hai phân bố giữ nguyên, xác suất thắng và xác suất hòa đều giữ nguyên. Số mẫu hữu hiệu mỗi lớp có thể thay đổi, làm sai số ước lượng khác đi.",
         "B": "AUC không lấy hình thức tỷ lệ accuracy gộp.",
         "C": "Đó là baseline precision với chọn ngẫu nhiên, không phải AUC."
       },
-      "takeaways": "Ranking giữa cặp dương/âm không phụ thuộc trọng số prevalence nếu hai phân phối điều kiện giữ nguyên.",
+      "takeaways": "Hai score được lấy từ hai phân bố có điều kiện theo lớp. Vì cả hai phân bố giữ nguyên, xác suất thắng và xác suất hòa đều giữ nguyên. Số mẫu hữu hiệu mỗi lớp có thể thay đổi, làm sai số ước lượng khác đi.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -2588,55 +2588,54 @@
         "locator": "batch-09/cm/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "8045f8097ca55654",
-      "semanticFingerprint": "4baa46237e56e1ce",
+      "contentHash": "bf7f3a586940589a",
+      "semanticFingerprint": "c2770bab760e36b4",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.675Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Ghi rõ cách tính hòa và điều kiện có đủ hai lớp khi diễn giải ROC-AUC."
       }
     },
     {
       "id": "ai20k-codex-09-cm-13",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Machine learning deployment input unknown transform",
+      "subtopic": "Fold standardization into linear regression",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Mô hình linear được train với input đã standardize; client tự gửi raw features có đơn vị khác. Contract tốt hơn thay vì yêu cầu mỗi client tự chuẩn hóa?",
-      "codeSnippet": "",
+      "question": "Một mô hình dự báo ŷ = 3 + 4z với z = (x−10)/2. Khi xuất mô hình chỉ nhận x thô, công thức dự báo tương đương là gì?",
       "options": [
         {
           "key": "A",
-          "text": "Centralize preprocessing versioned hoặc xác minh feature contract bằng tests trước khi chấm"
+          "text": "ŷ = 3 + 2x"
         },
         {
           "key": "B",
-          "text": "Cho mỗi client tự fit scaler bằng vài request đầu"
+          "text": "ŷ = −7 + 4x"
         },
         {
           "key": "C",
-          "text": "Chỉ kiểm số cột raw rồi dự báo"
+          "text": "ŷ = −17 + 2x"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "Giảm training-serving mismatch và drift từ các implementation copy.",
+      "explanation": "Khai triển 3 + 4(x−10)/2 = 3 + 2x−20 = −17 + 2x.",
       "optionExplanations": {
-        "A": "Giảm training-serving mismatch và drift từ các implementation copy.",
-        "B": "Thang theo từng client không khớp scaler train.",
-        "C": "Shape đúng không chắc scale đúng."
+        "A": "Hệ số của x đã đúng nhưng còn thiếu hạng số −20 do trừ 10 trước khi chia.",
+        "B": "Biểu thức này bỏ phép chia và chưa nhân hệ số 4 đầy đủ vào hạng dịch tâm.",
+        "C": "Khai triển 3 + 4(x−10)/2 = 3 + 2x−20 = −17 + 2x."
       },
-      "takeaways": "Giảm training-serving mismatch và drift từ các implementation copy.",
+      "takeaways": "Khai triển 3 + 4(x−10)/2 = 3 + 2x−20 = −17 + 2x.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Machine learning deployment input unknown transform"
+        "Fold standardization into linear regression"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -2646,16 +2645,17 @@
         "locator": "batch-09/cm/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "2b47b49f991af5da",
-      "semanticFingerprint": "ecca7c76d4d4becf",
+      "contentHash": "8b96847a40b1f035",
+      "semanticFingerprint": "569f9fea54c2dcdb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.675Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
-      }
+        "notes": "Thay training-serving parity chung bằng bài suy hệ số linear từ feature đã chuẩn hóa."
+      },
+      "codeSnippet": ""
     },
     {
       "id": "ai20k-codex-09-cm-14",
@@ -2942,7 +2942,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Một baseline phân loại dùng prior P(y), không nhìn x. Nếu tập production lớp phổ biến đổi, logic nào có thể chọn dự đoán hằng phù hợp cho accuracy?",
+      "question": "Một baseline phân loại dùng prior P(y), không nhìn x. Nếu tỷ lệ các lớp trong production thay đổi, logic nào có thể chọn dự đoán hằng phù hợp cho accuracy?",
       "codeSnippet": "",
       "options": [
         {
@@ -2964,7 +2964,7 @@
       "explanation": "Để tối đa tỷ lệ đúng với dự báo hằng, chọn lớp phổ biến nhất ở miền muốn dùng.",
       "optionExplanations": {
         "A": "Để tối đa tỷ lệ đúng với dự báo hằng, chọn lớp phổ biến nhất ở miền muốn dùng.",
-        "B": "Tối đa hóa sai trong đa số trường hợp có khác prevalence.",
+        "B": "Dự báo lớp hiếm nhất cho tỷ lệ đúng thấp nhất trong các dự báo hằng khi các lớp có tần suất khác nhau.",
         "C": "Đã có thay đổi miền cho trước."
       },
       "takeaways": "Để tối đa tỷ lệ đúng với dự báo hằng, chọn lớp phổ biến nhất ở miền muốn dùng.",
@@ -2981,55 +2981,54 @@
         "locator": "batch-09/cm/19"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "02aecbf4db6df5a3",
-      "semanticFingerprint": "d811f5460ece5262",
+      "contentHash": "5be657098de48993",
+      "semanticFingerprint": "c2542a2a6ee6dd50",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.676Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt việc phân bố lớp thay đổi với việc lớp chiếm đa số thay đổi."
       }
     },
     {
       "id": "ai20k-codex-09-cm-20",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Classifier class target mismatch ordering targets",
+      "subtopic": "Hierarchical classifier conditional probabilities",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Model trả scores theo [low, medium, high], consumer map theo [high, medium, low]. Rủi ro và cách sửa?",
-      "codeSnippet": "",
+      "question": "Phân loại yêu cầu thành Nội bộ hoặc Khách hàng. Trong nhánh Khách hàng, lớp con là Thanh toán hoặc Hỗ trợ. Với cùng đầu vào x, tầng đầu cho P(Khách hàng|x)=0,6 và tầng sau cho P(Thanh toán|Khách hàng,x)=0,25. Xác suất lớp lá Thanh toán mà toàn bộ hệ thống gán cho x là bao nhiêu?",
       "options": [
         {
           "key": "A",
-          "text": "Tên nhãn có thể bị đảo dù argmax index đúng, cần serialize mapping versioned và kiểm schema/fixture"
+          "text": "0,25"
         },
         {
           "key": "B",
-          "text": "Sort scores tăng rồi giữ mapping ngẫu nhiên"
+          "text": "0,15"
         },
         {
           "key": "C",
-          "text": "Chỉ hiệu chỉnh threshold medium"
+          "text": "0,85"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Mapping class là phần contract đi cùng weight.",
+      "explanation": "Lớp lá cần cả hai sự kiện. Theo quy tắc nhân, xác suất là 0,6 × 0,25 = 0,15.",
       "optionExplanations": {
-        "A": "Mapping class là phần contract đi cùng weight.",
-        "B": "Tráo quan hệ giữa score và nhãn càng nhiều.",
-        "C": "Không sửa mapping high/low bị đảo."
+        "A": "Đây là xác suất đã điều kiện trên nhánh Khách hàng.",
+        "B": "Lớp lá cần cả hai sự kiện. Theo quy tắc nhân, xác suất là 0,6 × 0,25 = 0,15.",
+        "C": "Đây là xác suất của phần bù 1−0,15. Cộng 0,6 với 0,25 tình cờ ra cùng số trong fixture này, nhưng không cho xác suất lớp lá."
       },
-      "takeaways": "Mapping class là phần contract đi cùng weight.",
+      "takeaways": "Lớp lá cần cả hai sự kiện. Theo quy tắc nhân, xác suất là 0,6 × 0,25 = 0,15.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Classifier class target mismatch ordering targets"
+        "Hierarchical classifier conditional probabilities"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -3039,16 +3038,17 @@
         "locator": "batch-09/cm/20"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "934660142518852c",
-      "semanticFingerprint": "2dbc2b42d51d6932",
+      "contentHash": "301e49950d1cf457",
+      "semanticFingerprint": "c400461250df4b87",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.676Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
-      }
+        "notes": "Thay lỗi map lớp khi deploy bằng cách nối xác suất có điều kiện ở hai tầng phân loại."
+      },
+      "codeSnippet": ""
     },
     {
       "id": "ai20k-codex-09-cm-21",
@@ -3451,15 +3451,15 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "d_model=96, dùng 8 attention head có chiều bằng nhau và phép chiếu output tổng chiều 96. Mỗi head có bao nhiêu chiều trước concat?",
+      "question": "Transformer ghép đầu ra của 8 attention head có chiều bằng nhau thành vector 96 chiều trước output projection. Mỗi head có bao nhiêu chiều?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
         "12"
       ],
-      "explanation": "Phân chia 96 cho 8 head theo cấu hình đã nêu.",
+      "explanation": "Phép concat cộng kích thước trục đặc trưng. Tám head có cùng chiều d_h cho 8 × d_h = 96, nên d_h = 12.",
       "optionExplanations": {},
-      "takeaways": "Phân chia 96 cho 8 head theo cấu hình đã nêu.",
+      "takeaways": "Phép concat cộng kích thước trục đặc trưng. Tám head có cùng chiều d_h cho 8 × d_h = 96, nên d_h = 12.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
@@ -3473,19 +3473,19 @@
         "locator": "batch-09/cv/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
         "expression": "96/8"
       },
-      "contentHash": "f146f22c19e1bb7f",
-      "semanticFingerprint": "7dc9664b33d55169",
+      "contentHash": "0d1bdcf37cc0a76d",
+      "semanticFingerprint": "bbed66f28a995a31",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.677Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 96/8."
+        "notes": "Chiều sau output projection không tự xác định tổng chiều của concat. Chỉ rõ chiều trước chiếu."
       }
     },
     {
@@ -3728,7 +3728,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Optical flow từ frame t đến t+1 cho vector (u,v)=(3,0) tại pixel (x,y). Theo quy ước flow forward theo trục x sang phải, pixel được ban đầu dự đoán đến đâu?",
+      "question": "Optical flow từ frame t đến t+1 cho vector (u,v)=(3,0) tại pixel (x,y). Theo quy ước flow forward theo trục x sang phải, pixel được dự đoán đến đâu?",
       "codeSnippet": "",
       "options": [
         {
@@ -3767,15 +3767,15 @@
         "locator": "batch-09/cv/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "657da86e5dd1599d",
-      "semanticFingerprint": "80c42b5702b52d89",
+      "contentHash": "a0ddd03620aabe3c",
+      "semanticFingerprint": "0197891542afcc72",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.677Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Sửa lỗi từ thừa trong mô tả vị trí pixel theo flow forward."
       }
     },
     {
@@ -3979,13 +3979,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Mỗi label là xác suất dương độc lập ở output, tổng không cần bằng 1.",
+      "explanation": "Một sigmoid trên mỗi logit biểu diễn xác suất biên của nhãn tương ứng. Các nhãn có thể đồng thời đúng và các xác suất biên không phải cộng thành 1. Kiến trúc này không buộc các nhãn thực tế độc lập thống kê.",
       "optionExplanations": {
-        "A": "Mỗi label là xác suất dương độc lập ở output, tổng không cần bằng 1.",
+        "A": "Một sigmoid trên mỗi logit biểu diễn xác suất biên của nhãn tương ứng. Các nhãn có thể đồng thời đúng và các xác suất biên không phải cộng thành 1. Kiến trúc này không buộc các nhãn thực tế độc lập thống kê.",
         "B": "Softmax chia tổng xác suất 1 nên các lớp cạnh tranh.",
         "C": "Không biểu diễn nhiều nhãn khác nhau."
       },
-      "takeaways": "Mỗi label là xác suất dương độc lập ở output, tổng không cần bằng 1.",
+      "takeaways": "Một sigmoid trên mỗi logit biểu diễn xác suất biên của nhãn tương ứng. Các nhãn có thể đồng thời đúng và các xác suất biên không phải cộng thành 1. Kiến trúc này không buộc các nhãn thực tế độc lập thống kê.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
@@ -3999,15 +3999,15 @@
         "locator": "batch-09/cv/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "144ba420c82beb94",
       "semanticFingerprint": "d33586c6a9d0a799",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.678Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Các sigmoid riêng cho xác suất biên từng nhãn, không giả định độc lập thống kê giữa các nhãn."
       }
     },
     {
@@ -4714,12 +4714,12 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Client tìm stop sequence g?m k? t? xu?ng d?ng r?i ch? END bằng cách chỉ kiểm từng chunk text riêng. Sequence bị chia giữa hai chunk nên không dừng. Sửa gì?",
+      "question": "Client phát dần văn bản từ stream và phải dừng ngay trước marker gồm một ký tự xuống dòng theo sau bởi END. Marker có thể bị chia giữa hai chunk và không được lọt vào phần hiển thị. Client cần xử lý thế nào?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Kiểm rolling suffix/buffer qua ranh giới chunk cho tới khi match đầy đủ"
+          "text": "Giữ lại hậu tố chưa phát dài nhất còn có thể là tiền tố marker, kiểm tra cùng chunk kế tiếp và dừng trước vị trí khớp đầy đủ."
         },
         {
           "key": "B",
@@ -4733,13 +4733,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Delimiter logic có thể nằm xuyên qua hai đoạn truyền.",
+      "explanation": "Ví dụ, khi chunk đầu kết thúc bằng ký tự xuống dòng cùng EN, client tạm giữ ba ký tự đó. Nếu chunk sau bắt đầu bằng D, toàn bộ marker khớp và bị loại cùng mọi nội dung tiếp theo. Khi có ký tự bác bỏ khả năng khớp, phần chắc chắn thuộc nội dung có thể phát.",
       "optionExplanations": {
-        "A": "Delimiter logic có thể nằm xuyên qua hai đoạn truyền.",
+        "A": "Ví dụ, khi chunk đầu kết thúc bằng ký tự xuống dòng cùng EN, client tạm giữ ba ký tự đó. Nếu chunk sau bắt đầu bằng D, toàn bộ marker khớp và bị loại cùng mọi nội dung tiếp theo. Khi có ký tự bác bỏ khả năng khớp, phần chắc chắn thuộc nội dung có thể phát.",
         "B": "Không ràng buộc ghép pattern đúng.",
         "C": "Network và decoder vẫn có thể chia khác vị trí."
       },
-      "takeaways": "Delimiter logic có thể nằm xuyên qua hai đoạn truyền.",
+      "takeaways": "Ví dụ, khi chunk đầu kết thúc bằng ký tự xuống dòng cùng EN, client tạm giữ ba ký tự đó. Nếu chunk sau bắt đầu bằng D, toàn bộ marker khớp và bị loại cùng mọi nội dung tiếp theo. Khi có ký tự bác bỏ khả năng khớp, phần chắc chắn thuộc nội dung có thể phát.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -4753,15 +4753,15 @@
         "locator": "batch-09/cl/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "cc1ff8f8080d9747",
-      "semanticFingerprint": "cab5789a719c4a0a",
+      "contentHash": "c5c21652c314b1ea",
+      "semanticFingerprint": "18696fd26b1f96c2",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.680Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Sửa lỗi mã hóa và nêu đủ hành vi buffer khi marker dừng vắt qua chunk."
       }
     },
     {
@@ -5556,12 +5556,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Một inference worker dùng cache model lớn chia cho các request. Khi tiến trình fork sau khi đã dùng thread runtime GPU, gặp lỗi trạng thái con. Nguyên tắc cấu hình process nào giảm rủi ro hơn?",
+      "question": "Worker inference dùng PyTorch với CUDA trên Linux. Tiến trình cha đã khởi tạo CUDA rồi gọi fork để tạo worker, và tiến trình con lỗi khi dùng GPU. Đổi cơ chế khởi chạy và vòng đời tài nguyên thế nào?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Khởi tạo tài nguyên nhạy cảm trong đúng worker sau khi tạo process bằng cơ chế runtime hỗ trợ"
+          "text": "Dùng spawn hoặc forkserver và khởi tạo CUDA trong từng worker khi cần."
         },
         {
           "key": "B",
@@ -5575,13 +5575,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Không giả định trạng thái accelerator/thread stack an toàn để kế thừa qua fork.",
+      "explanation": "Trạng thái CUDA đã khởi tạo ở tiến trình cha không an toàn để tái sử dụng qua fork. PyTorch yêu cầu spawn hoặc forkserver cho subprocess dùng CUDA, và worker cần sở hữu khởi tạo tài nguyên của mình.",
       "optionExplanations": {
-        "A": "Không giả định trạng thái accelerator/thread stack an toàn để kế thừa qua fork.",
+        "A": "Trạng thái CUDA đã khởi tạo ở tiến trình cha không an toàn để tái sử dụng qua fork. PyTorch yêu cầu spawn hoặc forkserver cho subprocess dùng CUDA, và worker cần sở hữu khởi tạo tài nguyên của mình.",
         "B": "Tiếp tục sao chép trạng thái không an toàn trong ca mô tả.",
         "C": "Không thay vòng đời tài nguyên."
       },
-      "takeaways": "Không giả định trạng thái accelerator/thread stack an toàn để kế thừa qua fork.",
+      "takeaways": "Trạng thái CUDA đã khởi tạo ở tiến trình cha không an toàn để tái sử dụng qua fork. PyTorch yêu cầu spawn hoặc forkserver cho subprocess dùng CUDA, và worker cần sở hữu khởi tạo tài nguyên của mình.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
@@ -5595,15 +5595,15 @@
         "locator": "batch-09/ci/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "6b8ac4cf36827d16",
-      "semanticFingerprint": "de8b5f616560ef09",
+      "contentHash": "51c563a4d464d1ef",
+      "semanticFingerprint": "eeb07cd6c209a19d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.681Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu môi trường CUDA/PyTorch và lựa chọn process start được hỗ trợ."
       }
     },
     {
@@ -6514,7 +6514,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Một nhóm chỉ có ba mẫu và accuracy 100%. Nhóm khác có 300 mẫu và accuracy 92%. Kết luận fairness nào phù hợp?",
+      "question": "Một nhóm chỉ có ba mẫu và accuracy 100%. Nhóm khác có 300 mẫu và accuracy 92%. Khi đánh giá chênh lệch accuracy giữa hai nhóm, kết luận nào phù hợp với lượng dữ liệu này?",
       "codeSnippet": "",
       "options": [
         {
@@ -6553,15 +6553,15 @@
         "locator": "batch-09/d/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7fac23ad654dbb79",
-      "semanticFingerprint": "d10d64d55b59d7c5",
+      "contentHash": "977f0c451ee04883",
+      "semanticFingerprint": "bcebb055d9e9249b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:23.682Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hỏi độ đủ của bằng chứng để kết luận chất lượng giữa hai nhóm, chưa dùng accuracy để suy ra fairness tổng thể."
       }
     },
     {
@@ -7224,7 +7224,7 @@
         "problemStatement": "Mã hóa theo chuỗi run của ký tự Python liên tiếp.",
         "inputSpec": "Chuỗi text Python, nhận Unicode, có thể rỗng.",
         "outputSpec": "Danh sách các list con [ký tự, số lần lặp liên tiếp].",
-        "constraints": "0 ≤ len(text) ≤ 100.000, duyệt theo ký tự Python. Không cần nén run có count 1.",
+        "constraints": "0 ≤ len(text) ≤ 100.000, duyệt theo ký tự Python. Mọi nhóm, kể cả nhóm chỉ có một ký tự, đều phải có một cặp [ký tự, số lần].",
         "samples": [
           {
             "input": "[\"aaabbba\"]",
@@ -7272,15 +7272,15 @@
         "locator": "batch-09/coding/ai20k-codex-09-coding-runs"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "e9b1bb7acf0a0fbd",
       "semanticFingerprint": "b14e3b322ff30deb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:20:24.249Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lời giải và độ phức tạp; bank:review yêu cầu chạy toàn bộ ca mẫu và ca ẩn bằng Docker."
+        "notes": "Làm rõ nhóm dài 1 vẫn phải xuất cặp [ký tự, 1] như ví dụ."
       }
     }
   ]

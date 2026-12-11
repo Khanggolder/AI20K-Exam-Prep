@@ -889,40 +889,40 @@
       "id": "ai20k-codex-06-bp-01",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Python nonempty string conversion",
+      "subtopic": "Python modular exponentiation with pow",
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "code-output",
-      "question": "Đoạn Python in gì?",
-      "codeSnippet": "print(bool(\"False\"))",
+      "question": "Đoạn Python in số nào?",
+      "codeSnippet": "print(pow(2, 3, 5))",
       "options": [
         {
           "key": "A",
-          "text": "True"
+          "text": "8"
         },
         {
           "key": "B",
-          "text": "False"
+          "text": "3"
         },
         {
           "key": "C",
-          "text": "ValueError"
+          "text": "0"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Chuỗi \"False\" không rỗng nên bool trả True.",
+      "explanation": "pow(2, 3, 5) tính phần dư của 2³ chia 5, tức 8 mod 5.",
       "optionExplanations": {
-        "A": "Chuỗi \"False\" không rỗng nên bool trả True.",
-        "B": "Nội dung của chuỗi không tự được diễn giải là literal boolean.",
-        "C": "bool chấp nhận string theo truthiness."
+        "A": "Đây là lũy thừa trước khi lấy phần dư.",
+        "B": "pow(2, 3, 5) tính phần dư của 2³ chia 5, tức 8 mod 5.",
+        "C": "Lũy thừa 8 không chia hết cho 5."
       },
-      "takeaways": "Chuỗi \"False\" không rỗng nên bool trả True.",
+      "takeaways": "pow(2, 3, 5) tính phần dư của 2³ chia 5, tức 8 mod 5.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Python nonempty string conversion"
+        "Python modular exponentiation with pow"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -932,15 +932,19 @@
         "locator": "batch-06/bp/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "b6b1a855061e52b0",
-      "semanticFingerprint": "eb4e0f5dfb2833f1",
+      "contentHash": "4217a70d489e234a",
+      "semanticFingerprint": "753bdab057e59fa3",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.850Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Cùng bẫy kiểm tra truthiness của container không rỗng. Thay bằng cách tính lũy thừa modulo bằng pow ba đối số."
+      },
+      "check": {
+        "kind": "python-output",
+        "language": "python"
       }
     },
     {
@@ -1411,40 +1415,40 @@
       "id": "ai20k-codex-06-bp-10",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Bound method storage",
+      "subtopic": "Python functools.partial with fixed positional argument",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
-      "questionType": "single-choice",
-      "question": "Bạn đã lấy callback = obj.run từ instance. Khi gọi callback() với phương thức run(self) thông thường, có cần truyền obj lần nữa không?",
-      "codeSnippet": "",
+      "questionType": "code-output",
+      "question": "Trong đoạn Python sau, hàm power_of_two đang giữ sẵn một đối số cho pow. Dòng cuối in gì?",
+      "codeSnippet": "from functools import partial\n\npower_of_two = partial(pow, 2)\nprint(power_of_two(3))",
       "options": [
         {
           "key": "A",
-          "text": "Không, callback là bound method đã ràng buộc instance"
+          "text": "9"
         },
         {
           "key": "B",
-          "text": "Có, vì mọi hàm Python không lưu context instance"
+          "text": "TypeError"
         },
         {
           "key": "C",
-          "text": "Chỉ có thể gọi nếu obj là class static"
+          "text": "8"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "Self được cung cấp bởi binding hiện có.",
+      "explanation": "partial đặt 2 trước các đối số vị trí khi gọi, nên power_of_two(3) gọi pow(2, 3).",
       "optionExplanations": {
-        "A": "Self được cung cấp bởi binding hiện có.",
-        "B": "Bound method có liên kết với instance.",
-        "C": "Binding instance áp dụng chính cho instance thông thường."
+        "A": "Giá trị 2 được ghim ở đối số vị trí đầu, không phải ở số mũ.",
+        "B": "Kết hợp 2 đã ghim với đối số 3 tạo lời gọi pow hợp lệ.",
+        "C": "partial đặt 2 trước các đối số vị trí khi gọi, nên power_of_two(3) gọi pow(2, 3)."
       },
-      "takeaways": "Self được cung cấp bởi binding hiện có.",
+      "takeaways": "partial đặt 2 trước các đối số vị trí khi gọi, nên power_of_two(3) gọi pow(2, 3).",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Bound method storage"
+        "Python functools.partial with fixed positional argument"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -1454,15 +1458,19 @@
         "locator": "batch-06/bp/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "251be6bcdebef3a5",
-      "semanticFingerprint": "05aa6c919fd0c433",
+      "contentHash": "c48e478d919b244a",
+      "semanticFingerprint": "010d959b94246fff",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng kiểm tra bound method tự truyền instance. Thay bằng gọi callback còn một đối số với functools.partial."
+      },
+      "check": {
+        "kind": "python-output",
+        "language": "python"
       }
     },
     {
@@ -1818,7 +1826,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Binary searched rotated arrays",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Mảng số duy nhất ban đầu tăng dần rồi rotate. Tại mỗi mid, cấu trúc nào cho phép tìm target O(log n)?",
@@ -1852,7 +1860,7 @@
         "bank-group:programming",
         "Binary searched rotated arrays"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1860,15 +1868,15 @@
         "locator": "batch-06/bp/17"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "490505f98c1c1a46",
       "semanticFingerprint": "e9d7eb617bad8408",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -1991,40 +1999,40 @@
       "id": "ai20k-codex-06-bp-20",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Failing unit test cause isolation",
+      "subtopic": "Gregorian leap day parser fixtures for century years",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "scenario",
-      "question": "Test parse dữ liệu đôi khi không qua vì giờ thật khác ngày tháng đầu fixture. Cần hằng nào trong test để xác minh parser có tính quyết định?",
+      "question": "Parser date ISO áp dụng lịch Gregory. Bộ test đã có ngày 29/02 của năm 2024 hợp lệ và của năm 2023 không hợp lệ. Cặp ca nào trực tiếp kiểm tra quy tắc riêng cho năm thế kỷ?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Tiêm reference date cố định nếu parser phụ thuộc mốc ngày"
+          "text": "2000-02-29 hợp lệ, 1900-02-29 không hợp lệ"
         },
         {
           "key": "B",
-          "text": "Chạy test vào giờ cố định của máy cá nhân và không cấu hình CI"
+          "text": "2000-02-29 và 1900-02-29 đều hợp lệ"
         },
         {
           "key": "C",
-          "text": "Bỏ kỳ vọng về giá trị parsed khi chạy CI"
+          "text": "1996-02-29 hợp lệ, 1997-02-29 không hợp lệ"
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Cùng input và reference date cho cùng kết quả, không lệch theo ngày chạy test.",
+      "explanation": "Trong lịch Gregory, năm chia hết cho 100 chỉ nhuận nếu cũng chia hết cho 400. Hai ngày này kiểm tra cả hai nhánh của ngoại lệ.",
       "optionExplanations": {
-        "A": "Cùng input và reference date cho cùng kết quả, không lệch theo ngày chạy test.",
-        "B": "Môi trường khác vẫn có thời gian khác.",
-        "C": "Loại bỏ assertion chính."
+        "A": "Trong lịch Gregory, năm chia hết cho 100 chỉ nhuận nếu cũng chia hết cho 400. Hai ngày này kiểm tra cả hai nhánh của ngoại lệ.",
+        "B": "1900 không chia hết cho 400 nên không nhuận.",
+        "C": "Cả hai đều không phải năm thế kỷ. Cặp này chỉ lặp ca năm thông thường."
       },
-      "takeaways": "Cùng input và reference date cho cùng kết quả, không lệch theo ngày chạy test.",
+      "takeaways": "Trong lịch Gregory, năm chia hết cho 100 chỉ nhuận nếu cũng chia hết cho 400. Hai ngày này kiểm tra cả hai nhánh của ngoại lệ.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Failing unit test cause isolation"
+        "Gregorian leap day parser fixtures for century years"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -2034,15 +2042,15 @@
         "locator": "batch-06/bp/20"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "3d6dca172e969d23",
-      "semanticFingerprint": "af55cc0a50da3d6a",
+      "contentHash": "dea6ed0ac651ae40",
+      "semanticFingerprint": "be3b93284948467b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng cách tiêm đồng hồ giả vào kiểm thử. Thay bằng chọn fixture cho ngoại lệ năm thế kỷ trong lịch Gregory."
       }
     },
     {
@@ -2108,7 +2116,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Algorithm adversarial pivot",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Quicksort chọn phần tử đầu làm pivot, input đã tăng dần và partition chuẩn. Điều gì xảy ra với độ sâu đệ quy?",
@@ -2142,7 +2150,7 @@
         "bank-group:programming",
         "Algorithm adversarial pivot"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2150,15 +2158,15 @@
         "locator": "batch-06/bp/22"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "107267624b113684",
       "semanticFingerprint": "330634a29106bd13",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:50.851Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -2832,23 +2840,23 @@
       "id": "ai20k-codex-06-bd-13",
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
-      "subtopic": "SQL NULL count",
+      "subtopic": "SQL HAVING after group aggregation",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "numerical",
-      "question": "Bảng samples có đúng bốn dòng, với value lần lượt là 2, NULL, 2 và 8. Truy vấn SELECT COUNT(*) - COUNT(value) FROM samples trả về số nào?",
-      "codeSnippet": "",
+      "question": "Bảng SQLite samples(id,value,category) có bốn hàng (1,2,'a'), (2,NULL,'a'), (3,2,'b'), (4,8,'b'). Truy vấn bên dưới trả số nào?",
+      "codeSnippet": "SELECT COUNT(*) FROM (SELECT category FROM samples GROUP BY category HAVING COUNT(*) >= 2 AND AVG(value) > 3) AS eligible",
       "options": [],
       "correctAnswers": [
         "1"
       ],
-      "explanation": "COUNT(*) tính bốn hàng, COUNT(value) tính ba giá trị khác NULL; chênh lệch là số hàng NULL.",
+      "explanation": "Hai nhóm đều có hai hàng. AVG của nhóm a là 2 vì AVG bỏ NULL. AVG của nhóm b là (2+8)/2=5. Chỉ nhóm b qua hai điều kiện HAVING, nên truy vấn ngoài đếm được 1.",
       "optionExplanations": {},
-      "takeaways": "COUNT(*) tính bốn hàng, COUNT(value) tính ba giá trị khác NULL; chênh lệch là số hàng NULL.",
+      "takeaways": "Hai nhóm đều có hai hàng. AVG của nhóm a là 2 vì AVG bỏ NULL. AVG của nhóm b là (2+8)/2=5. Chỉ nhóm b qua hai điều kiện HAVING, nên truy vấn ngoài đếm được 1.",
       "hints": [],
       "tags": [
         "bank-group:data",
-        "SQL NULL count"
+        "SQL HAVING after group aggregation"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -2858,24 +2866,24 @@
         "locator": "batch-06/bd/13"
       },
       "createdAt": "2026-12-11",
-      "version": 2,
+      "version": 3,
       "validationStatus": "Approved",
       "check": {
         "kind": "sql-fixture",
-        "query": "SELECT COUNT(*) - COUNT(value) FROM samples",
+        "query": "SELECT COUNT(*) FROM (SELECT category FROM samples GROUP BY category HAVING COUNT(*) >= 2 AND AVG(value) > 3) AS eligible",
         "rows": [
           [
             1
           ]
         ]
       },
-      "contentHash": "95cb941020c3189b",
-      "semanticFingerprint": "b72d6bb498213270",
+      "contentHash": "21498506445a7c9b",
+      "semanticFingerprint": "276d0f523c64afc0",
       "review": {
         "reviewer": "Codex - phản biện độc lập",
         "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đưa đầy đủ fixture vào đề và yêu cầu đúng dạng đáp án."
+        "notes": "Cùng fixture và quy tắc COUNT(cột) bỏ NULL. Giữ câu seed, thay câu batch 06 bằng lọc nhóm với hai điều kiện HAVING."
       }
     },
     {
@@ -2941,15 +2949,15 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "SQL per-group first non-null ranking",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Chọn sự kiện thời gian sớm nhất có status hợp lệ cho mỗi user. Dùng ROW_NUMBER rồi loại status ở phía ngoài làm mất user có sự kiện đầu hỏng. Cách sửa?",
+      "question": "Mỗi sự kiện có timestamp khác NULL và ID duy nhất. Cần đúng một sự kiện hợp lệ sớm nhất cho mỗi user có sự kiện hợp lệ, ưu tiên ID nhỏ nếu cùng timestamp. Dùng ROW_NUMBER rồi loại status ở ngoài làm mất user có sự kiện đầu không hợp lệ. Cách sửa?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Lọc status hợp lệ trong tập được window xếp hạng, rồi chọn row_number=1"
+          "text": "Lọc status hợp lệ trước khi dùng ROW_NUMBER trong từng user, sắp theo timestamp rồi ID tăng dần, sau đó lấy row_number=1."
         },
         {
           "key": "B",
@@ -2963,19 +2971,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Xếp hạng đúng miền ứng viên được phép.",
+      "explanation": "WHERE trong truy vấn trong loại sự kiện không hợp lệ trước khi đánh số. ID phá tie nên hàng đầu hợp lệ được xác định duy nhất.",
       "optionExplanations": {
-        "A": "Xếp hạng đúng miền ứng viên được phép.",
+        "A": "WHERE trong truy vấn trong loại sự kiện không hợp lệ trước khi đánh số. ID phá tie nên hàng đầu hợp lệ được xác định duy nhất.",
         "B": "Lúc đó sự kiện hợp lệ thứ hai vẫn bị loại.",
         "C": "Không bảo đảm chọn đúng một hàng đầu mỗi user."
       },
-      "takeaways": "Xếp hạng đúng miền ứng viên được phép.",
+      "takeaways": "WHERE trong truy vấn trong loại sự kiện không hợp lệ trước khi đánh số. ID phá tie nên hàng đầu hợp lệ được xác định duy nhất.",
       "hints": [],
       "tags": [
         "bank-group:data",
         "SQL per-group first non-null ranking"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2983,15 +2991,15 @@
         "locator": "batch-06/bd/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "a266cfa9e444516c",
-      "semanticFingerprint": "2625b2a1033180a3",
+      "contentHash": "13c1c2a4bb00ae57",
+      "semanticFingerprint": "7168da5cd0f308d5",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.052Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu timestamp khác NULL và tie-breaker để truy vấn chọn một hàng ổn định."
       }
     },
     {
@@ -3115,7 +3123,7 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "Data timestamp unit compatibility",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Source A đặt event_time ở epoch giây, nguồn B đặt cùng tên trường ở epoch mili giây. Hai cột đều integer và union không báo lỗi. Kiểm soát nào tránh đổi ngày sai?",
@@ -3149,7 +3157,7 @@
         "bank-group:data",
         "Data timestamp unit compatibility"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3157,15 +3165,15 @@
         "locator": "batch-06/bd/18"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "5b273d204e4aebf1",
       "semanticFingerprint": "c622f8e31ea45814",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.052Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó cho ca phát hiện sai đơn vị và kiểm thử một mốc."
       }
     },
     {
@@ -3797,32 +3805,32 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Cùng một random ranker được đo trên hai corpus, một corpus có lớp dương 5% và corpus kia 40%. Precision kỳ vọng của random selection thay đổi như thế nào?",
+      "question": "Một ranker hoán vị đều ngẫu nhiên tất cả tài liệu rồi chọn đúng k tài liệu đầu, với 1≤k≤số tài liệu. Hai corpus lần lượt có tỷ lệ tài liệu liên quan 5% và 40%. Kỳ vọng Precision@k của chúng bằng bao nhiêu?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Xấp xỉ prevalence của từng corpus"
+          "text": "Lần lượt đúng bằng 5% và 40%."
         },
         {
           "key": "B",
-          "text": "Luôn 0,5 vì ranking ngẫu nhiên"
+          "text": "Đều bằng 0,5 vì ranking ngẫu nhiên."
         },
         {
           "key": "C",
-          "text": "Luôn bằng recall ở mọi cutoff"
+          "text": "Luôn bằng kỳ vọng Recall@k."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Nếu selection độc lập với label, tỷ lệ dương trong phần được chọn phản ánh tỷ lệ dương chung.",
+      "explanation": "Mỗi vị trí được chọn có xác suất liên quan bằng prevalence. Kỳ vọng số tài liệu liên quan trong top-k là k nhân prevalence. Chia cho k được đúng prevalence.",
       "optionExplanations": {
-        "A": "Nếu selection độc lập với label, tỷ lệ dương trong phần được chọn phản ánh tỷ lệ dương chung.",
+        "A": "Mỗi vị trí được chọn có xác suất liên quan bằng prevalence. Kỳ vọng số tài liệu liên quan trong top-k là k nhân prevalence. Chia cho k được đúng prevalence.",
         "B": "0,5 là baseline AUC thường gặp trong điều kiện ngẫu nhiên, không phải precision.",
         "C": "Recall phụ thuộc tỷ lệ số mẫu đã chọn, không buộc bằng prevalence."
       },
-      "takeaways": "Nếu selection độc lập với label, tỷ lệ dương trong phần được chọn phản ánh tỷ lệ dương chung.",
+      "takeaways": "Mỗi vị trí được chọn có xác suất liên quan bằng prevalence. Kỳ vọng số tài liệu liên quan trong top-k là k nhân prevalence. Chia cho k được đúng prevalence.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -3836,15 +3844,15 @@
         "locator": "batch-06/cm/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "40c37f54de53dddd",
-      "semanticFingerprint": "e298d31071746c0f",
+      "contentHash": "c21045e44c1ebaf8",
+      "semanticFingerprint": "ec990c651ef94e20",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.054Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Ấn định top-k không rỗng và hoán vị đều để kỳ vọng precision đúng bằng prevalence."
       }
     },
     {
@@ -4051,7 +4059,7 @@
       "explanation": "Nếu propensity bằng 0 thì log thiếu support cho counterfactual đó.",
       "optionExplanations": {
         "A": "Nếu propensity bằng 0 thì log thiếu support cho counterfactual đó.",
-        "B": "Điều này thiếu support với hành động khác đã chọn.",
+        "B": "Policy thu log deterministic có thể không thu được mẫu nào cho một hành động khác mà policy mới chọn trong cùng ngữ cảnh. Đây là thiếu support, không phải điều kiện bắt buộc.",
         "C": "Mean của policy cũ không ước lượng trực tiếp policy mới."
       },
       "takeaways": "Nếu propensity bằng 0 thì log thiếu support cho counterfactual đó.",
@@ -4068,15 +4076,15 @@
         "locator": "batch-06/cm/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "fb7e6feadaa1e3e0",
       "semanticFingerprint": "3894c74281481735",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.054Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Mô tả đúng thiếu hỗ trợ cho hành động mà policy mới có thể chọn."
       }
     },
     {
@@ -4092,7 +4100,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Quan tâm cực đại của loss theo các nhóm hoặc điều chỉnh trọng số theo nhóm khó"
+          "text": "Tối thiểu hóa giá trị lớn nhất trong các loss trung bình theo từng nhóm đã xác định."
         },
         {
           "key": "B",
@@ -4106,13 +4114,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Loss trung bình có thể hy sinh nhóm nhỏ để cải thiện nhóm đông.",
+      "explanation": "Tính một loss trung bình cho mỗi nhóm và lấy max làm mục tiêu. Việc một nhóm có ít mẫu không tự làm loss của nhóm đó nhẹ đi trong hàm mục tiêu.",
       "optionExplanations": {
-        "A": "Loss trung bình có thể hy sinh nhóm nhỏ để cải thiện nhóm đông.",
+        "A": "Tính một loss trung bình cho mỗi nhóm và lấy max làm mục tiêu. Việc một nhóm có ít mẫu không tự làm loss của nhóm đó nhẹ đi trong hàm mục tiêu.",
         "B": "Tiếp tục tối ưu nhóm thống trị.",
         "C": "Không còn đo được mục tiêu worst-group đã chọn."
       },
-      "takeaways": "Loss trung bình có thể hy sinh nhóm nhỏ để cải thiện nhóm đông.",
+      "takeaways": "Tính một loss trung bình cho mỗi nhóm và lấy max làm mục tiêu. Việc một nhóm có ít mẫu không tự làm loss của nhóm đó nhẹ đi trong hàm mục tiêu.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -4126,15 +4134,15 @@
         "locator": "batch-06/cm/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "eac2d4e3bf7aa9e3",
+      "contentHash": "0b942a7adcf74b39",
       "semanticFingerprint": "d6fc9b168e7a9a7a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.054Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt tối ưu worst-group với heuristic đổi trọng số cố định."
       }
     },
     {
@@ -4780,7 +4788,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Detection AP interpolation",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Trong tính AP theo miền recall, vì sao phải báo cách nội suy và quy ước lấy mốc IoU khi so hai hệ thống?",
@@ -4814,7 +4822,7 @@
         "bank-group:dlcv",
         "Detection AP interpolation"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4822,15 +4830,15 @@
         "locator": "batch-06/cv/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "776e87f8ea0fb318",
       "semanticFingerprint": "bb4e3e4cd2fda573",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.056Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -4838,10 +4846,10 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "RNN sequence padding last valid state",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Tập batch có padding ở cuối, classifier lấy hidden state ở timestep cuối của tensor cho mọi chuỗi. Vì sao chuỗi ngắn bị sai và sửa gì?",
+      "question": "RNN một chiều nhận batch các chuỗi không rỗng, có padding ở cuối, classifier lấy hidden state ở timestep cuối của tensor cho mọi chuỗi. Vì sao chuỗi ngắn bị sai và sửa gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -4860,19 +4868,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Vị trí cuối tensor có thể là pad đã làm biến đổi hidden state.",
+      "explanation": "Với RNN một chiều, bước cuối thật của chuỗi i có chỉ số length[i]−1. Lấy state tại chỉ số này hoặc chạy packed sequence để các bước pad không cập nhật hidden state cuối.",
       "optionExplanations": {
-        "A": "Vị trí cuối tensor có thể là pad đã làm biến đổi hidden state.",
+        "A": "Với RNN một chiều, bước cuối thật của chuỗi i có chỉ số length[i]−1. Lấy state tại chỉ số này hoặc chạy packed sequence để các bước pad không cập nhật hidden state cuối.",
         "B": "Bỏ thông tin các bước thật sau đó.",
         "C": "Mọi state cuối càng dễ biểu diễn bước pad thay vì dữ liệu."
       },
-      "takeaways": "Vị trí cuối tensor có thể là pad đã làm biến đổi hidden state.",
+      "takeaways": "Với RNN một chiều, bước cuối thật của chuỗi i có chỉ số length[i]−1. Lấy state tại chỉ số này hoặc chạy packed sequence để các bước pad không cập nhật hidden state cuối.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
         "RNN sequence padding last valid state"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4880,15 +4888,15 @@
         "locator": "batch-06/cv/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "03a396250f6649ef",
-      "semanticFingerprint": "094ce1fbfc1ebdf7",
+      "contentHash": "d986ef3b34bf58a4",
+      "semanticFingerprint": "c04b6e6a271dc362",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.056Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định RNN một chiều, padding cuối và chuỗi không rỗng để chọn hidden state theo độ dài."
       }
     },
     {
@@ -5020,7 +5028,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Xác suất của token quan sát theo prefix, hoặc tổng log của các xác suất đó"
+          "text": "Tổng log P(token quan sát ở mỗi vị trí | prefix trước vị trí đó), tương đương log-likelihood autoregressive của chuỗi."
         },
         {
           "key": "B",
@@ -5034,13 +5042,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Mỗi target là token kế tiếp từ chuỗi gốc.",
+      "explanation": "Xác suất chuỗi là tích các xác suất có điều kiện theo thứ tự. Lấy log cho tổng log xác suất của các token đúng; tối đa hóa tổng này tương đương tối thiểu hóa negative log-likelihood.",
       "optionExplanations": {
-        "A": "Mỗi target là token kế tiếp từ chuỗi gốc.",
+        "A": "Xác suất chuỗi là tích các xác suất có điều kiện theo thứ tự. Lấy log cho tổng log xác suất của các token đúng; tối đa hóa tổng này tương đương tối thiểu hóa negative log-likelihood.",
         "B": "Không phải objective huấn luyện LM.",
         "C": "Bỏ nhiệm vụ dự báo token theo ngữ cảnh."
       },
-      "takeaways": "Mỗi target là token kế tiếp từ chuỗi gốc.",
+      "takeaways": "Xác suất chuỗi là tích các xác suất có điều kiện theo thứ tự. Lấy log cho tổng log xác suất của các token đúng; tối đa hóa tổng này tương đương tối thiểu hóa negative log-likelihood.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -5054,15 +5062,15 @@
         "locator": "batch-06/cl/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f3d3a30ea6d78d52",
+      "contentHash": "6209f2a3c7b13ecc",
       "semanticFingerprint": "32f2453d3f6db2ca",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.056Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu maximum likelihood của cả chuỗi và phép phân rã theo token."
       }
     },
     {
@@ -5591,40 +5599,40 @@
       "id": "ai20k-codex-06-cl-13",
       "module": "C",
       "topic": "LLM, RAG & Agent",
-      "subtopic": "Fine-tuning gradient accumulation token masking",
+      "subtopic": "DDP average reduction with global token denominator",
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Train causal LM trên batch có số target token rất khác nhau, nhưng loss mean microbatch được cộng với weight bằng nhau. Mục tiêu là mỗi token thật có weight ngang nhau. Cách sửa?",
+      "question": "Hai rank xử lý lần lượt 1 và 4 token hợp lệ. Mỗi rank tính gradient của tổng loss token cục bộ. DDP đã được cấu hình lấy trung bình gradient qua đúng hai rank. Nhân tổng loss cục bộ ở mỗi rank với cùng hệ số nào để gradient sau reduce bằng gradient của loss trung bình trên 5 token?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Cộng tổng loss trên token không mask, rồi chia cho tổng số token hợp lệ qua các microbatch"
+          "text": "1/5"
         },
         {
           "key": "B",
-          "text": "Chia tất cả loss cho context window tối đa"
+          "text": "2/5"
         },
         {
           "key": "C",
-          "text": "Chỉ tăng rank adapter"
+          "text": "1/2"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Weight theo token thay vì số microbatch, tránh batch ngắn có ảnh hưởng mỗi token cao.",
+      "explanation": "Gradient là ((2/5)g₀+(2/5)g₁)/2=(g₀+g₁)/5. Hệ số 2 bù phép chia của DDP.",
       "optionExplanations": {
-        "A": "Weight theo token thay vì số microbatch, tránh batch ngắn có ảnh hưởng mỗi token cao.",
-        "B": "Đếm cả pad và không phản ánh số target thật.",
-        "C": "Rank không đổi quy ước weight của loss."
+        "A": "Sau khi lấy trung bình trên hai rank, hệ số tổng hợp còn 1/10.",
+        "B": "Gradient là ((2/5)g₀+(2/5)g₁)/2=(g₀+g₁)/5. Hệ số 2 bù phép chia của DDP.",
+        "C": "Sau khi lấy trung bình trên rank, hệ số của mỗi tổng là 1/4."
       },
-      "takeaways": "Weight theo token thay vì số microbatch, tránh batch ngắn có ảnh hưởng mỗi token cao.",
+      "takeaways": "Gradient là ((2/5)g₀+(2/5)g₁)/2=(g₀+g₁)/5. Hệ số 2 bù phép chia của DDP.",
       "hints": [],
       "tags": [
         "bank-group:llm",
-        "Fine-tuning gradient accumulation token masking"
+        "DDP average reduction with global token denominator"
       ],
       "estimatedTime": 140,
       "score": 1,
@@ -5634,15 +5642,15 @@
         "locator": "batch-06/cl/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "21f79230d1bd3910",
-      "semanticFingerprint": "36f3a72006b9b007",
+      "contentHash": "05e9263943810c8d",
+      "semanticFingerprint": "2e04a1bd2cfad372",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.057Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng phép trung bình có trọng số theo số mẫu của microbatch. Thay bằng hiệu chỉnh hệ số khi DDP lấy trung bình gradient qua các rank."
       }
     },
     {
@@ -5708,7 +5716,7 @@
       "module": "C",
       "topic": "LLM, RAG & Agent",
       "subtopic": "Vector retrieval ANN index tradeoff",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "ANN latency thấp nhưng recall rớt nhất ở truy vấn có ít hàng xóm gần. Thử cấu hình query-time nào giúp đánh giá trade-off trước khi đổi encoder?",
@@ -5742,7 +5750,7 @@
         "bank-group:llm",
         "Vector retrieval ANN index tradeoff"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5750,15 +5758,15 @@
         "locator": "batch-06/cl/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "ef5e9a75b785a6ae",
       "semanticFingerprint": "223c4738307f9222",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.057Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -6088,7 +6096,7 @@
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
       "subtopic": "Pipeline recovery checkpoint initial materialization",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Model training job dài bị restart sau khi một shard dữ liệu upstream đã reload khác phiên bản. Chỉ resume optimizer checkpoint có đủ tái lập không?",
@@ -6122,7 +6130,7 @@
         "bank-group:mlops",
         "Pipeline recovery checkpoint initial materialization"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -6130,55 +6138,55 @@
         "locator": "batch-06/ci/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "ac2d84589d63ba36",
       "semanticFingerprint": "5bbfa44088943514",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.058Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
       "id": "ai20k-codex-06-ci-08",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Queue premium versus starvation",
+      "subtopic": "CUDA GPU execution timing for asynchronous kernel launches",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Queue inference ưu tiên tuyệt đối tenant premium, khiến tenant thường không được phục vụ trong giờ cao điểm. Cơ chế nào đặt ưu tiên mà vẫn bảo đảm tối thiểu cho nhóm thường?",
+      "question": "Đo một chuỗi phép tính GPU trên cùng một CUDA stream. Đồng hồ CPU đặt ngay trước và sau lời gọi launch báo 0,1 ms, nhưng GPU vẫn làm việc lâu sau khi lời gọi trả về. Cách nào đo thời gian giữa hai điểm trên chính stream?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Weighted fair queue hoặc reservation một phần capacity cho mỗi loại"
+          "text": "Dùng hai CUDA event trên cùng stream ở hai phía công việc, đợi event cuối hoàn tất rồi lấy elapsed time."
         },
         {
           "key": "B",
-          "text": "Ưu tiên tuyệt đối không giới hạn như cũ"
+          "text": "Đặt đồng hồ CPU ngay hai phía launch rồi chỉ lấy mẫu nhỏ nhất."
         },
         {
           "key": "C",
-          "text": "Giảm max token của nhóm thường về 0"
+          "text": "Chỉ ghi timestamp CPU khi tensor kết quả được tạo, dù chưa chờ công việc GPU hoàn tất."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Phân bổ có ràng buộc tránh starvation mà vẫn cho premium phần lớn hơn.",
+      "explanation": "Event được ghi theo thứ tự thực thi trên stream. Khi event cuối hoàn tất, có thể dùng timestamp thiết bị của cả hai event.",
       "optionExplanations": {
-        "A": "Phân bổ có ràng buộc tránh starvation mà vẫn cho premium phần lớn hơn.",
-        "B": "Không bảo đảm nhóm thường có lượt xử lý.",
-        "C": "Loại dịch vụ thay vì dành công suất tối thiểu."
+        "A": "Event được ghi theo thứ tự thực thi trên stream. Khi event cuối hoàn tất, có thể dùng timestamp thiết bị của cả hai event.",
+        "B": "CPU có thể đo thời gian xếp lệnh, không phải khoảng thời gian thực thi trên GPU.",
+        "C": "Tạo tensor phía host không bảo đảm lệnh GPU đã hoàn tất."
       },
-      "takeaways": "Phân bổ có ràng buộc tránh starvation mà vẫn cho premium phần lớn hơn.",
+      "takeaways": "Event được ghi theo thứ tự thực thi trên stream. Khi event cuối hoàn tất, có thể dùng timestamp thiết bị của cả hai event.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Queue premium versus starvation"
+        "CUDA GPU execution timing for asynchronous kernel launches"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -6188,15 +6196,15 @@
         "locator": "batch-06/ci/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "1b4047bf0bc9c3f7",
-      "semanticFingerprint": "237032a62edd1734",
+      "contentHash": "4837ec015b3d9479",
+      "semanticFingerprint": "fc6688ac4659c188",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:06:51.058Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng bài cô lập tenant bằng lập lịch công bằng. Thay bằng xác minh phép đo thời gian cho GPU thực thi bất đồng bộ."
       }
     },
     {

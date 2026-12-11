@@ -1763,7 +1763,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "logical",
-      "question": "Để tìm node thứ k từ cuối linked list một lượt, cách đặt khoảng cách giữa fast và slow là gì?",
+      "question": "Để tìm node thứ k từ cuối linked list một lượt (k=1 là node cuối và list có ít nhất k node), cách đặt khoảng cách giữa fast và slow là gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -1802,15 +1802,15 @@
         "locator": "batch-07/bp/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7fac7ce2c74dc075",
-      "semanticFingerprint": "06b37541c527d525",
+      "contentHash": "06c4e3f7f76a641f",
+      "semanticFingerprint": "5c7ca060bda62836",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.278Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ số k tính từ 1 và không lớn hơn chiều dài list."
       }
     },
     {
@@ -1876,7 +1876,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Weighted interval scheduling exception",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Nếu các job có reward khác nhau, greedy kết thúc sớm nhất còn tối ưu tổng reward trong mọi ca không?",
@@ -1910,7 +1910,7 @@
         "bank-group:programming",
         "Weighted interval scheduling exception"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1918,15 +1918,15 @@
         "locator": "batch-07/bp/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "6bda92ce7850f8bd",
       "semanticFingerprint": "92db960059a05bbb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.278Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và yêu cầu kiến thức."
       }
     },
     {
@@ -2053,32 +2053,32 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Hàm gọi đúng hai lần đệ quy trên hai nửa, tổng công việc ngoài hai lời gọi tại mỗi node là O(n) theo kích thước input node. Với base case O(1), tổng cost là gì?",
+      "question": "Hàm nhận n phần tử, gọi đệ quy đúng hai lần trên hai nửa bằng nhau và làm thêm Θ(n) công việc ngoài lời gọi con. Trường hợp n=1 tốn Θ(1); giả sử n là lũy thừa của 2. Bậc tăng chặt của tổng thời gian là gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "O(n log n)"
+          "text": "Θ(n log n)"
         },
         {
           "key": "B",
-          "text": "O(n) vì chỉ có hai lời gọi tại tầng trên cùng"
+          "text": "Θ(n) vì chỉ có hai lời gọi tại tầng trên cùng"
         },
         {
           "key": "C",
-          "text": "O(n²) do luôn có hai lời gọi"
+          "text": "Θ(n²) do luôn có hai lời gọi"
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Mỗi tầng có tổng kích thước O(n) và có O(log n) tầng.",
+      "explanation": "Mỗi tầng không phải lá có tổng công việc Θ(n), và có log₂ n tầng như vậy. Tầng lá có n ca cơ sở, tổng Θ(n). Vậy tổng là Θ(n log n).",
       "optionExplanations": {
-        "A": "Mỗi tầng có tổng kích thước O(n) và có O(log n) tầng.",
+        "A": "Mỗi tầng không phải lá có tổng công việc Θ(n), và có log₂ n tầng như vậy. Tầng lá có n ca cơ sở, tổng Θ(n). Vậy tổng là Θ(n log n).",
         "B": "Có nhiều tầng khai triển cần cộng chi phí.",
-        "C": "Chia input giảm kích thước từng lời gọi."
+        "C": "Hai lời gọi chia kích thước làm đôi. Mỗi tầng có tổng kích thước n, không phải n²."
       },
-      "takeaways": "Mỗi tầng có tổng kích thước O(n) và có O(log n) tầng.",
+      "takeaways": "Mỗi tầng không phải lá có tổng công việc Θ(n), và có log₂ n tầng như vậy. Tầng lá có n ca cơ sở, tổng Θ(n). Vậy tổng là Θ(n log n).",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -2092,15 +2092,15 @@
         "locator": "batch-07/bp/18"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "e2a1d58f55e84104",
-      "semanticFingerprint": "59b3df3beebb72d5",
+      "contentHash": "ae1aa8303b40efaf",
+      "semanticFingerprint": "cc0096c10d082842",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.279Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cả O(n log n) và O(n²) là cận trên. Nêu chi phí ngoài đệ quy Θ(n) và hỏi bậc tăng chặt."
       }
     },
     {
@@ -2224,7 +2224,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Suffix array binary search",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Muốn tìm substring nhiều lần trên văn bản tĩnh bằng suffix array. Binary search dùng thuộc tính gì?",
@@ -2258,7 +2258,7 @@
         "bank-group:programming",
         "Suffix array binary search"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2266,15 +2266,15 @@
         "locator": "batch-07/bp/21"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "dcb4d95a3e5b4e85",
       "semanticFingerprint": "803c6a71f9420cfb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.279Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và yêu cầu kiến thức."
       }
     },
     {
@@ -2401,12 +2401,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "API trả JSON array tạo từ set Python và test yêu cầu output thứ tự alphabet. Sửa gì ở boundary?",
+      "question": "API trả JSON array tạo từ set các chuỗi chỉ chứa chữ thường ASCII a–z. Contract yêu cầu sắp theo thứ tự từ điển. Sửa gì ở boundary?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Sort các phần tử set trước khi serialize nếu thứ tự alphabet là contract"
+          "text": "Dùng sorted(set_values) trước khi serialize."
         },
         {
           "key": "B",
@@ -2440,15 +2440,15 @@
         "locator": "batch-07/bp/24"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "24a796930cbb7b8f",
-      "semanticFingerprint": "d6f48cd68d26ca8c",
+      "contentHash": "47cd916cd53a95a7",
+      "semanticFingerprint": "c989e7d0ac24b0e0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.279Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định miền ký tự để sorted trùng thứ tự được yêu cầu, không ngầm dùng collation theo ngôn ngữ."
       }
     },
     {
@@ -2929,13 +2929,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Căn index theo nhãn rồi bù thiếu có điều kiện.",
+      "explanation": "add căn hai Series theo index. fill_value=0 thay giá trị thiếu nếu phía kia có số. Nếu cùng thiếu ở cả hai phía, kết quả tại nhãn đó vẫn thiếu.",
       "optionExplanations": {
-        "A": "Căn index theo nhãn rồi bù thiếu có điều kiện.",
+        "A": "add căn hai Series theo index. fill_value=0 thay giá trị thiếu nếu phía kia có số. Nếu cùng thiếu ở cả hai phía, kết quả tại nhãn đó vẫn thiếu.",
         "B": "Có thể cộng nhầm các nhãn không tương ứng.",
         "C": "Không thực hiện phép cộng theo nhãn."
       },
-      "takeaways": "Căn index theo nhãn rồi bù thiếu có điều kiện.",
+      "takeaways": "add căn hai Series theo index. fill_value=0 thay giá trị thiếu nếu phía kia có số. Nếu cùng thiếu ở cả hai phía, kết quả tại nhãn đó vẫn thiếu.",
       "hints": [],
       "tags": [
         "bank-group:data",
@@ -2949,15 +2949,15 @@
         "locator": "batch-07/bd/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "41e0f34d02ad7752",
       "semanticFingerprint": "169f78020dae97e3",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.280Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu rõ giá trị còn thiếu ở cả hai phía vẫn thiếu khi Series.add dùng fill_value."
       }
     },
     {
@@ -3126,7 +3126,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Cần lấy danh sách customer đã mua ít nhất một đơn, mỗi customer một dòng. Vì sao EXISTS thuận lợi hơn join thô lấy customer columns?",
+      "question": "Bảng customers có một hàng cho mỗi customer_id. Cần lấy danh sách customer đã mua ít nhất một đơn, mỗi customer một dòng. Vì sao EXISTS thuận lợi hơn join thô lấy customer columns?",
       "codeSnippet": "",
       "options": [
         {
@@ -3165,15 +3165,15 @@
         "locator": "batch-07/bd/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "812624541cdedaeb",
-      "semanticFingerprint": "96142223c92a1164",
+      "contentHash": "99c3ce1caade0d93",
+      "semanticFingerprint": "3cb9ac7ee9ec6e3c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.445Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "EXISTS không tự loại trùng ở phía bảng khách, nên cần mã khách duy nhất."
       }
     },
     {
@@ -3242,7 +3242,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Bảng chỉ cho một score trên mỗi cặp user-session, nhưng cả user và session đều có thể xuất hiện ở nhiều cặp hợp lệ. Khóa unique nào thể hiện đúng grain?",
+      "question": "Các cột user_id và session_id đều NOT NULL. Bảng chỉ cho một score trên mỗi cặp user-session, nhưng cả user và session đều có thể xuất hiện ở nhiều cặp hợp lệ. Khóa unique nào thể hiện đúng grain?",
       "codeSnippet": "",
       "options": [
         {
@@ -3281,15 +3281,15 @@
         "locator": "batch-07/bd/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "ec668b85495c083e",
-      "semanticFingerprint": "06dcdda3e3a77c94",
+      "contentHash": "c1b000ae6c85ae31",
+      "semanticFingerprint": "9476ad7828b42d07",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.446Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "UNIQUE có thể cho nhiều cặp với NULL. Nêu khóa thành phần đều NOT NULL."
       }
     },
     {
@@ -3355,7 +3355,7 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "Data streaming late invalid watermark partitions",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Một batch late cập nhật partition lịch sử trong lúc reader chạy. Reader thấy một phần file mới và phần cũ vì directory bị ghi dần. Cơ chế nào phục vụ một snapshot nhất quán?",
@@ -3389,7 +3389,7 @@
         "bank-group:data",
         "Data streaming late invalid watermark partitions"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3397,15 +3397,15 @@
         "locator": "batch-07/bd/17"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "b555e6559448bbf9",
       "semanticFingerprint": "b1f9cfca1d8d1ec7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.446Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và yêu cầu kiến thức."
       }
     },
     {
@@ -3961,7 +3961,7 @@
       "optionExplanations": {
         "A": "Cơ chế xử lý missing là một phần hành vi đã train.",
         "B": "Phá dữ liệu thật thay vì chỉnh mismatch.",
-        "C": "_dtype giống không đảm bảo route tại node."
+        "C": "dtype giống không đảm bảo route tại node."
       },
       "takeaways": "Cơ chế xử lý missing là một phần hành vi đã train.",
       "hints": [],
@@ -3977,15 +3977,15 @@
         "locator": "batch-07/cm/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "6bd568e54afd3a22",
       "semanticFingerprint": "ead410750aec8391",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.447Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Bỏ ký tự thừa khỏi lời giải lựa chọn C."
       }
     },
     {
@@ -4225,7 +4225,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Predictive abstention with explicit costs",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Một classifier có thể chấp nhận, từ chối hoặc chuyển reviewer. Mỗi hành động có chi phí khác theo nhãn thật; probability đã được hiệu chỉnh. Quyết định một ca dựa trên gì?",
@@ -4259,7 +4259,7 @@
         "bank-group:ml",
         "Predictive abstention with explicit costs"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4267,15 +4267,15 @@
         "locator": "batch-07/cm/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "ac112910c1284323",
       "semanticFingerprint": "bef93b81190c24ef",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.447Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và yêu cầu kiến thức."
       }
     },
     {
@@ -4402,7 +4402,7 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "single-choice",
-      "question": "Đầu ra của tanh cho input hữu hạn thực nằm trong miền nào?",
+      "question": "Xét hàm tanh trong toán học, bỏ qua làm tròn số thực dấu phẩy động. Với input hữu hạn thực, đầu ra nằm trong miền nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -4441,15 +4441,15 @@
         "locator": "batch-07/cv/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "26159c2cef429527",
-      "semanticFingerprint": "63523e3345457dfa",
+      "contentHash": "f3bf389b5aeaf2dd",
+      "semanticFingerprint": "0ed5a3a1ccf011b0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.448Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Giới hạn phát biểu vào hàm thực, tránh bão hòa do làm tròn trên máy."
       }
     },
     {
@@ -4908,7 +4908,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Sequence transposed convolution checkerboard",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Bộ sinh ảnh upsample bằng transposed conv có artefact caro. Vì sao thử resize rồi convolution là baseline hợp lý?",
@@ -4942,7 +4942,7 @@
         "bank-group:dlcv",
         "Sequence transposed convolution checkerboard"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4950,15 +4950,15 @@
         "locator": "batch-07/cv/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "1dcf07ef6b6f2f1f",
       "semanticFingerprint": "3fa7dd2a2b40bc2b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.449Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và yêu cầu kiến thức."
       }
     },
     {
@@ -5139,40 +5139,40 @@
       "id": "ai20k-codex-07-cl-04",
       "module": "C",
       "topic": "LLM, RAG & Agent",
-      "subtopic": "Text answer synonym rubric",
+      "subtopic": "Fill-in-the-middle conditioning on both sides",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Question kiểm tra khái niệm. Hai đáp án text có synonym đã duyệt và cùng meaning; internal learner report phải sớm cho phản hồi. Registry chấm nào phù hợp?",
+      "question": "Trình soạn thảo cần điền một đoạn mã ở giữa tệp. Prefix và suffix đã có và phải giữ nguyên. Mô hình hỗ trợ fill-in-the-middle. Khi sinh phần thiếu, dữ kiện nào cần được đưa vào ngữ cảnh?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Dùng tập alias chấp nhận hoặc rubric có tiêu chí ngữ nghĩa tường minh"
+          "text": "Chỉ prefix, vì token nằm sau chỗ trống không được dùng trong bất kỳ phương thức sinh tự hồi quy nào."
         },
         {
           "key": "B",
-          "text": "Chỉ chấp nhận một byte string đúng tuyệt đối dù hướng dẫn cho paraphrase"
+          "text": "Cả prefix lẫn suffix, đánh dấu ranh giới phần cần điền theo định dạng FIM của mô hình."
         },
         {
           "key": "C",
-          "text": "Chấp nhận mọi chuỗi có một từ khóa phổ biến"
+          "text": "Chỉ suffix, rồi ghi đè prefix để khớp phần mới."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Công nhận biến thể đúng mà vẫn chặn câu sai cùng hình thức.",
+      "explanation": "Phần cần điền phải phù hợp với hai vế. Định dạng FIM cho phép điều kiện hóa quá trình sinh lên cả prefix lẫn suffix đã có.",
       "optionExplanations": {
-        "A": "Công nhận biến thể đúng mà vẫn chặn câu sai cùng hình thức.",
-        "B": "Phạt đáp án đúng ngoài dạng trình bày duy nhất.",
-        "C": "Có thể nhận đáp án sai mang cùng từ khóa."
+        "A": "FIM có thể đặt prefix và suffix trong ngữ cảnh trước lúc sinh phần giữa. Điều này tương thích với sinh tự hồi quy ở vị trí đã sắp lại.",
+        "B": "Phần cần điền phải phù hợp với hai vế. Định dạng FIM cho phép điều kiện hóa quá trình sinh lên cả prefix lẫn suffix đã có.",
+        "C": "Cả prefix lẫn suffix là ràng buộc có sẵn và không được ghi đè."
       },
-      "takeaways": "Công nhận biến thể đúng mà vẫn chặn câu sai cùng hình thức.",
+      "takeaways": "Phần cần điền phải phù hợp với hai vế. Định dạng FIM cho phép điều kiện hóa quá trình sinh lên cả prefix lẫn suffix đã có.",
       "hints": [],
       "tags": [
         "bank-group:llm",
-        "Text answer synonym rubric"
+        "Fill-in-the-middle conditioning on both sides"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -5182,15 +5182,15 @@
         "locator": "batch-07/cl/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "0ed81e2b3ce5ac3f",
-      "semanticFingerprint": "9658b1b3cdfdf486",
+      "contentHash": "f1e2f25ede5b656f",
+      "semanticFingerprint": "440e696c79a69e02",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.449Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng cách chấp nhận diễn đạt tương đương với exact match. Thay bằng nhiệm vụ fill-in-the-middle quan sát được cả hai vế."
       }
     },
     {
@@ -5734,40 +5734,40 @@
       "id": "ai20k-codex-07-ci-01",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Model API success response schema",
+      "subtopic": "HTTP conditional GET with an ETag",
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "single-choice",
-      "question": "Client inference gửi request đúng, service tính dự báo thành công. Một HTTP 200 tự nó bảo đảm điều gì?",
+      "question": "Client đã cache manifest kèm ETag, rồi gửi GET với If-None-Match cho cùng tài nguyên. Server trả HTTP 304. Client nên dùng body nào?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Request được báo thành công ở tầng HTTP theo contract của endpoint"
+          "text": "Body manifest đã cache cho representation được xác nhận, vì 304 không gửi toàn bộ manifest mới."
         },
         {
           "key": "B",
-          "text": "Điểm model chắc chắn đúng so với ground truth"
+          "text": "Body 304 như một manifest JSON rỗng."
         },
         {
           "key": "C",
-          "text": "Response body chắc chắn chứa đúng các trường trong mọi implementation"
+          "text": "Body của một manifest bất kỳ có cùng kích thước."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Còn phải parse body để lấy kết quả và kiểm tra nghiệp vụ.",
+      "explanation": "304 báo điều kiện tải lại không thỏa vì validator vẫn khớp. Client dùng representation đã lưu, đồng thời cập nhật metadata cache theo phản hồi nếu có.",
       "optionExplanations": {
-        "A": "Còn phải parse body để lấy kết quả và kiểm tra nghiệp vụ.",
-        "B": "HTTP status không đo quality ML.",
-        "C": "Cần schema validation nếu muốn kiểm thuộc tính đó."
+        "A": "304 báo điều kiện tải lại không thỏa vì validator vẫn khớp. Client dùng representation đã lưu, đồng thời cập nhật metadata cache theo phản hồi nếu có.",
+        "B": "304 không mang body tài nguyên. Coi nó là JSON sẽ làm mất nội dung đã cache.",
+        "C": "Kích thước giống nhau không xác nhận URI hoặc phiên bản nội dung."
       },
-      "takeaways": "Còn phải parse body để lấy kết quả và kiểm tra nghiệp vụ.",
+      "takeaways": "304 báo điều kiện tải lại không thỏa vì validator vẫn khớp. Client dùng representation đã lưu, đồng thời cập nhật metadata cache theo phản hồi nếu có.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Model API success response schema"
+        "HTTP conditional GET with an ETag"
       ],
       "estimatedTime": 50,
       "score": 1,
@@ -5777,15 +5777,15 @@
         "locator": "batch-07/ci/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "92cd58a7cbf9a122",
-      "semanticFingerprint": "cd6dbd6320ff3e81",
+      "contentHash": "38c25a0a73b05733",
+      "semanticFingerprint": "4fe8f98892315a35",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.450Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng kiến thức HTTP 200 không xác nhận kết quả nghiệp vụ. Thay bằng conditional GET và mục đích của 304."
       }
     },
     {
@@ -5850,40 +5850,40 @@
       "id": "ai20k-codex-07-ci-03",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Registry artifact dependency lock",
+      "subtopic": "Container manifest variants for amd64 and arm64",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Cùng checkpoint weight chạy khác kết quả giữa image phiên bản do thư viện preprocessing đổi. Metadata release nào giúp tái lập?",
+      "question": "Đội phục vụ dùng cùng tag inference trên Linux amd64 và arm64. Binary trong container cần chạy native trên từng kiến trúc, và cluster không bật emulation. Thiết kế phát hành nào đáp ứng yêu cầu?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Ghi weight digest, version code xử lý, image/dependency digest và input calibration fixture"
+          "text": "Đổi tên tag amd64 thành arm64 rồi dùng lại nguyên binary."
         },
         {
           "key": "B",
-          "text": "Chỉ lưu training accuracy cuối"
+          "text": "Đóng gói biến thể native cho từng nền tảng và đẩy cùng một manifest list hoặc image index để runtime chọn đúng biến thể."
         },
         {
           "key": "C",
-          "text": "Chỉ giữ phiên bản GPU driver mới nhất"
+          "text": "Đổi riêng cờ platform lúc chạy, còn image chỉ chứa binary amd64."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Kết quả phụ thuộc toàn pipeline đã version, không chỉ weight.",
+      "explanation": "Mỗi manifest trỏ tới image phù hợp OS/architecture. Runtime chọn đúng image cho platform khi kéo cùng tag.",
       "optionExplanations": {
-        "A": "Kết quả phụ thuộc toàn pipeline đã version, không chỉ weight.",
-        "B": "Không mô tả môi trường tái tạo.",
-        "C": "Không xác định preprocessing và dependency khác."
+        "A": "Tên tag không đổi mã máy hoặc các dependency đã biên dịch.",
+        "B": "Mỗi manifest trỏ tới image phù hợp OS/architecture. Runtime chọn đúng image cho platform khi kéo cùng tag.",
+        "C": "Cờ chọn nền tảng không dịch binary sang ARM64. Không có biến thể đúng hoặc emulation thì vẫn không chạy native."
       },
-      "takeaways": "Kết quả phụ thuộc toàn pipeline đã version, không chỉ weight.",
+      "takeaways": "Mỗi manifest trỏ tới image phù hợp OS/architecture. Runtime chọn đúng image cho platform khi kéo cùng tag.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Registry artifact dependency lock"
+        "Container manifest variants for amd64 and arm64"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -5893,15 +5893,15 @@
         "locator": "batch-07/ci/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "73a1d17899899f62",
-      "semanticFingerprint": "0fefe6d2bb0623e1",
+      "contentHash": "c64d66cf0989f3ac",
+      "semanticFingerprint": "8618d20edb3eaec6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.450Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng khóa digest cho weight và pipeline tiền xử lý. Thay bằng chọn manifest Docker theo kiến trúc."
       }
     },
     {
@@ -6025,7 +6025,7 @@
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
       "subtopic": "Serving memory per concurrent request",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Worker có 1.000 MiB budget cho dữ liệu request, mỗi request in-flight cần 80 MiB cố định. Bỏ mọi overhead, giới hạn concurrency nguyên lớn nhất là bao nhiêu?",
@@ -6042,7 +6042,7 @@
         "bank-group:mlops",
         "Serving memory per concurrent request"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -6050,15 +6050,15 @@
         "locator": "batch-07/ci/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "270251b2198e0240",
       "semanticFingerprint": "b2166ee7aaeaa014",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.450Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và yêu cầu kiến thức."
       }
     },
     {
@@ -6170,12 +6170,12 @@
       "difficulty": "Easy",
       "targetTrack": "Foundation",
       "questionType": "single-choice",
-      "question": "Báo cáo ghi 3 lỗi trên 200 giao dịch. Tử số trong tỷ lệ lỗi là đại lượng nào?",
+      "question": "Trong 200 giao dịch, đúng 3 giao dịch có ít nhất một lỗi. Tử số của tỷ lệ giao dịch bị lỗi là đại lượng nào?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Số lỗi, tức 3"
+          "text": "Số giao dịch bị lỗi, tức 3"
         },
         {
           "key": "B",
@@ -6209,15 +6209,15 @@
         "locator": "batch-07/d/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f1334cf70d23d0c7",
-      "semanticFingerprint": "29bec1551270587b",
+      "contentHash": "ea442abe388615b6",
+      "semanticFingerprint": "9dd65e8796ab7f5b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.450Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt số giao dịch bị lỗi với số lần lỗi có thể lặp trên một giao dịch."
       }
     },
     {
@@ -6849,42 +6849,42 @@
       "id": "ai20k-codex-07-d-13",
       "module": "D",
       "topic": "Logic, Responsible AI & Product",
-      "subtopic": "Responsible data cross-unit granularity",
-      "difficulty": "Expert",
+      "subtopic": "Disclosure by subtraction in aggregate tables",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Có bảng ẩn danh theo từng dòng hành vi, nhưng khi nối thêm nhiều bảng theo thiết bị, một giai đoạn hiếm tạo hồ sơ nhận dạng cá nhân. Kiểm tra nào phù hợp trước chia sẻ dataset nối?",
+      "question": "Một báo cáo có đúng ba nhóm loại trừ nhau và bao phủ toàn bộ tập. Báo cáo đã công bố tổng 100 ca và số ca hai nhóm đầu là 64 và 34. Nhóm ba bị ẩn vì chính sách cấm công bố ô dưới 5. Biện pháp nào xử lý lỗi bảo mật của thiết kế công bố này?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Đánh giá rủi ro liên kết trên sản phẩm dữ liệu sau join và hạn chế grain, thuộc tính, quyền truy cập theo mục đích"
+          "text": "Chỉ bỏ tên nhóm ba, giữ tổng và hai số còn lại."
         },
         {
           "key": "B",
-          "text": "Giả định kết quả vẫn ẩn danh nếu mỗi bảng đã xóa tên"
+          "text": "Đổi số ca của nhóm ba thành ký hiệu gạch ngang, giữ các giá trị khác."
         },
         {
           "key": "C",
-          "text": "Chỉ hash tên file xuất"
+          "text": "Cân nhắc ẩn bổ sung một ô hoặc tổng, rồi kiểm tra mọi bảng công bố liên quan để giá trị 2 không thể suy ra."
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "Các bảng riêng trông ít rủi ro nhưng tổ hợp có thể tái định danh.",
+      "explanation": "Ẩn bổ sung hoặc gộp nhóm làm mất đủ thông tin cần để tính chính xác ô nhỏ. Cần kiểm tra thêm các tổng có thể nối giữa nhiều bảng.",
       "optionExplanations": {
-        "A": "Các bảng riêng trông ít rủi ro nhưng tổ hợp có thể tái định danh.",
-        "B": "Join có thể thêm tín hiệu nhận dạng mới.",
-        "C": "Nguồn dữ liệu bên trong vẫn liên kết được."
+        "A": "Vẫn suy ra nhóm còn lại bằng 100−64−34=2, dù không thấy tên trong bảng.",
+        "B": "Đổi cách hiển thị ô không loại phương trình mà người đọc có thể dùng.",
+        "C": "Ẩn bổ sung hoặc gộp nhóm làm mất đủ thông tin cần để tính chính xác ô nhỏ. Cần kiểm tra thêm các tổng có thể nối giữa nhiều bảng."
       },
-      "takeaways": "Các bảng riêng trông ít rủi ro nhưng tổ hợp có thể tái định danh.",
+      "takeaways": "Ẩn bổ sung hoặc gộp nhóm làm mất đủ thông tin cần để tính chính xác ô nhỏ. Cần kiểm tra thêm các tổng có thể nối giữa nhiều bảng.",
       "hints": [],
       "tags": [
         "bank-group:logic",
-        "Responsible data cross-unit granularity"
+        "Disclosure by subtraction in aggregate tables"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -6892,15 +6892,15 @@
         "locator": "batch-07/d/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "4a55631400102c51",
-      "semanticFingerprint": "ece026427fdb63fa",
+      "contentHash": "c612c4d3a43055ed",
+      "semanticFingerprint": "30e9e24c4aea12f8",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:14:05.451Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng rủi ro tái định danh khi nối bảng có quasi-identifier. Thay bằng suy ra ô bị ẩn bằng tổng và ô còn lại."
       }
     },
     {

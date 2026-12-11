@@ -1,30 +1,30 @@
 # Independent Question Quality Audit
 
-**Checkpoint ngày 11/12/2026. Audit nội dung toàn ngân hàng đang tiếp tục.**
+**Hoàn tất đối chiếu nội dung 1.500 câu ngày 11/12/2026.**
 
-Phạm vi là 1.500 câu Approved thuộc ngân hàng AI20K trên commit gốc đợt audit `8076527c9c1ad59c23b913f1ce622753f4245e2c`. Kho AI-TEST/Crown kế thừa và kho Final Review mã hóa nằm ngoài phạm vi này. Codex thực hiện đợt phản biện. Độ khó là đánh giá biên tập, chưa có dữ liệu làm bài để hiệu chuẩn.
+Phạm vi là 1.500 câu Approved thuộc ngân hàng AI20K trên commit gốc đợt audit `8076527c9c1ad59c23b913f1ce622753f4245e2c`. Kho AI-TEST/Crown kế thừa và kho Final Review mã hóa nằm ngoài phạm vi này. Codex thực hiện đợt phản biện. Độ khó là đánh giá biên tập, chưa có dữ liệu làm bài để hiệu chuẩn. Phần kiểm chứng thực thi chỉ bao phủ các hành vi có fixture khả thi. Các tình huống thiết kế và kiến thức được đánh giá theo giả thiết trong đề, tài liệu và lập luận của Codex. Chưa có xác minh của chuyên gia con người.
 
-Đợt rà soát đọc đề, lựa chọn và mã với đáp án được ẩn, ghi cách giải, sau đó mở đáp án và đọc giải thích từng lựa chọn. Với câu toán, lập luận hoặc phép tính xuất phát từ dữ kiện trong đề. Với câu có mã, dùng stdout, trạng thái hoặc phép thử riêng trong container cô lập khi có thể. Dùng tài liệu tham khảo theo chủ đề và so sánh các cặp câu về thao tác và lập luận cần thiết. Kết quả công cụ dedup được dùng để gợi ý cặp cần đọc. Cùng chủ đề có thể giữ nếu kỹ năng hoặc suy luận được đánh giá khác nhau.
+Đợt rà soát đọc đề, lựa chọn và mã với đáp án được ẩn, ghi cách giải, sau đó mở đáp án và đọc giải thích từng lựa chọn. Các cột đáp án trong checkpoint ghi kết quả đối chiếu nội dung trước khi sửa; danh sách vấn đề nêu thay đổi trên bản cuối. Với câu toán, lập luận hoặc phép tính xuất phát từ dữ kiện trong đề. Với câu có mã, dùng stdout, trạng thái hoặc phép thử riêng trong container cô lập khi có thể. Dùng tài liệu tham khảo theo chủ đề và so sánh các cặp câu về thao tác và lập luận cần thiết. Kết quả công cụ dedup được dùng để gợi ý cặp cần đọc. Cùng chủ đề có thể giữ nếu kỹ năng hoặc suy luận được đánh giá khác nhau.
 
 Các lỗi dưới đây tính trên bản gốc của từng câu và có thể chồng nhóm. Hai ID trong một cặp trùng đều được tính vào số câu thuộc cặp. Mỗi cặp có một bản thay thế tại đúng ID cũ.
 
 | Thống kê | Số lượng |
 | --- | ---: |
 | Số câu trong ngân hàng Approved | 1500 |
-| Đã tự giải và đối chiếu đầy đủ | 836 |
-| Câu đúng, không ghi nhận vấn đề trong phạm vi đã đối chiếu đầy đủ | 700 |
-| Sai hoặc thiếu điều kiện khiến đáp án đã ghi không đúng đầy đủ | 5 |
-| Lời giải chính hoặc phương án nhiễu có lỗi hoặc thiếu bước quan trọng | 16 |
-| Thiếu dữ kiện, import, fixture hoặc giả thiết | 43 |
-| Câu mơ hồ | 24 |
-| Thuộc 14 cặp trùng bản chất | 27 |
-| Lỗi trình bày phương án | 3 |
-| Câu đã đổi độ khó | 43 |
-| Số câu đã sửa hoặc thay thế | 138 |
-| Số câu kiểm chứng bằng thực thi thành công sau sửa | 127 |
-| Chưa đủ căn cứ kết luận audit đầy đủ | 664 |
+| Đã tự giải và đối chiếu đầy đủ | 1500 |
+| Câu đúng, không ghi nhận vấn đề trong phạm vi đã đối chiếu đầy đủ | 1174 |
+| Sai hoặc thiếu điều kiện khiến đáp án đã ghi không đúng đầy đủ | 6 |
+| Lời giải chính hoặc phương án nhiễu có lỗi hoặc thiếu bước quan trọng | 37 |
+| Thiếu dữ kiện, import, fixture hoặc giả thiết | 70 |
+| Câu mơ hồ | 42 |
+| Thuộc 67 cặp trùng bản chất | 132 |
+| Lỗi trình bày phương án | 6 |
+| Câu đã đổi độ khó | 73 |
+| Số câu đã sửa hoặc thay thế | 267 |
+| Số câu kiểm chứng bằng thực thi thành công sau sửa | 295 |
+| Chưa đủ căn cứ kết luận audit đầy đủ | 0 |
 
-Nhóm toán module A đã rà soát 200/200. Cột “chưa đủ căn cứ” bao gồm các câu mới qua kiểm tra có chọn lọc hoặc công cụ, kể cả khi thực thi thành công. Các câu này giữ trạng thái Approved trước audit và không được tính là đã xác minh độc lập. Tất cả ID phát hiện được và thay đổi tương ứng có trong bảng bên dưới.
+Nhóm Toán đã đối chiếu đầy đủ 200/200. Phạm vi đối chiếu nội dung bao phủ đủ 1.500 ID Approved trong checkpoint này. Độ khó được hiệu chỉnh theo kiến thức tiền đề và số bước suy luận; chưa hiệu chuẩn bằng dữ liệu làm bài.
 
 ## Checkpoint theo batch
 
@@ -36,12 +36,12 @@ Nhóm toán module A đã rà soát 200/200. Cột “chưa đủ căn cứ” b
 | 03 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
 | 04 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
 | 05 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
-| 06 | 17 | 109 | `ai20k-codex-06-bp-01` |
-| 07 | 20 | 106 | `ai20k-codex-07-bp-01` |
-| 08 | 15 | 97 | `ai20k-codex-08-bp-01` |
-| 09 | 10 | 118 | `ai20k-codex-09-bp-01` |
-| 10 | 10 | 118 | `ai20k-codex-10-bp-01` |
-| 11 | 10 | 116 | `ai20k-codex-11-bp-01` |
+| 06 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
+| 07 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
+| 08 | 112 | 0 | Hoàn tất đối chiếu nội dung batch |
+| 09 | 128 | 0 | Hoàn tất đối chiếu nội dung batch |
+| 10 | 128 | 0 | Hoàn tất đối chiếu nội dung batch |
+| 11 | 126 | 0 | Hoàn tất đối chiếu nội dung batch |
 
 Biên bản đáp án tự giải, lập luận ngắn và phạm vi theo từng ID. [Checkpoint TSV](docs/question-quality-audit-checkpoint.tsv)
 
@@ -99,7 +99,7 @@ Biên bản đáp án tự giải, lập luận ngắn và phạm vi theo từng
 | `ai20k-codex-05-bp-07` | Trình bày phương án, Lời giải | Đáp án chứa ::Slice. Đã bỏ chuỗi thừa, phân biệt chỉ số gốc với giá trị bị xóa và xác minh stdout. |
 | `ai20k-codex-06-a-10` | Lời giải | Lời giải chính chỉ mô tả trimming. Đã giải thích cả cách winsorize và số quan sát. |
 | `ai20k-codex-06-a-11` | Mơ hồ | “Tích độ lệch trung bình” mơ hồ. Đã nêu trung bình của các tích độ lệch tâm. |
-| `ai20k-codex-06-bd-11`, `ai20k-codex-06-bd-13` | Thiếu dữ kiện | Có bảng samples trong harness nội bộ nhưng thiếu các giá trị trong đề. Đã nêu bốn dòng 2, NULL, 2, 8. |
+| `ai20k-codex-06-bd-11`, `ai20k-codex-06-bd-13` | Thiếu dữ kiện | Có bảng samples trong harness nội bộ nhưng thiếu các giá trị trong đề. Đã nêu bốn dòng 2, NULL, 2, 8. Câu 06-bd-13 sau đó chuyển sang HAVING với fixture đầy đủ. |
 | `ai20k-codex-07-a-08` | Trình bày phương án | SD và range là đại lượng trên tập quan sát, không phải trên một request. Đã diễn đạt lại. |
 | `ai20k-codex-08-bp-10` | Thiếu dữ kiện | Thiếu import collections.deque, báo NameError. Đã bổ sung import và kiểm tra stdout. |
 | `ai20k-codex-08-bp-18` | Thiếu dữ kiện | Thiếu i bắt đầu từ 0 và tăng một đơn vị. Đã bổ sung, đồng thời bỏ cụm từ làm bộ phát hiện phương án theo vị trí chặn trộn câu. |
@@ -146,6 +146,113 @@ Biên bản đáp án tự giải, lập luận ngắn và phạm vi theo từng
 | `ai20k-codex-05-cl-14` | Lời giải | Kết quả tool của revision cũ có thể trả muộn sau khi đổi input. Đã nêu so sánh revision và xử lý hủy trong rubric. |
 | `ai20k-codex-05-ci-02` | Đáp án | Mốc ghi bảng mới không chứng minh dữ liệu nguồn mới. Max toàn bảng có thể che partition trễ. Đã yêu cầu watermark theo partition. |
 | `ai20k-codex-05-ci-07` | Lời giải | Accounting sau thực thi có thể vượt ngân sách khi nhiều job đang chạy. Đã bổ sung giữ chỗ nguyên tử, cận theo job và thời hạn chạy. |
+| `ai20k-codex-02-bp-06`, `ai20k-codex-06-bp-01` | Trùng bản chất | Cùng bẫy kiểm tra truthiness của container không rỗng. Thay bằng cách tính lũy thừa modulo bằng pow ba đối số. |
+| `ai20k-codex-01-bp-09`, `ai20k-codex-06-bp-10` | Trùng bản chất | Cùng kiểm tra bound method tự truyền instance. Thay bằng gọi callback còn một đối số với functools.partial. |
+| `ai20k-b-mock-time`, `ai20k-codex-06-bp-20` | Trùng bản chất | Cùng cách tiêm đồng hồ giả vào kiểm thử. Thay bằng chọn fixture cho ngoại lệ năm thế kỷ trong lịch Gregory. |
+| `ai20k-codex-06-bd-15` | Thiếu dữ kiện | Nêu timestamp khác NULL và tie-breaker để truy vấn chọn một hàng ổn định. |
+| `ai20k-codex-06-cm-11` | Thiếu dữ kiện, Lời giải | Ấn định top-k không rỗng và hoán vị đều để kỳ vọng precision đúng bằng prevalence. |
+| `ai20k-codex-06-cm-15` | Lời giải | Mô tả đúng thiếu hỗ trợ cho hành động mà policy mới có thể chọn. |
+| `ai20k-codex-06-cm-16` | Mơ hồ | Phân biệt tối ưu worst-group với heuristic đổi trọng số cố định. |
+| `ai20k-codex-06-cv-13` | Thiếu dữ kiện | Cố định RNN một chiều, padding cuối và chuỗi không rỗng để chọn hidden state theo độ dài. |
+| `ai20k-codex-06-cl-03` | Mơ hồ | Nêu maximum likelihood của cả chuỗi và phép phân rã theo token. |
+| `ai20k-codex-01-a-19`, `ai20k-codex-06-cl-13` | Trùng bản chất | Cùng phép trung bình có trọng số theo số mẫu của microbatch. Thay bằng hiệu chỉnh hệ số khi DDP lấy trung bình gradient qua các rank. |
+| `ai20k-codex-02-ci-04`, `ai20k-codex-06-ci-08` | Trùng bản chất | Cùng bài cô lập tenant bằng lập lịch công bằng. Thay bằng xác minh phép đo thời gian cho GPU thực thi bất đồng bộ. |
+| `ai20k-codex-07-bp-13` | Thiếu dữ kiện | Chỉ số k tính từ 1 và không lớn hơn chiều dài list. |
+| `ai20k-codex-07-bp-18` | Đáp án, Thiếu dữ kiện | Cả O(n log n) và O(n²) là cận trên. Nêu chi phí ngoài đệ quy Θ(n) và hỏi bậc tăng chặt. |
+| `ai20k-codex-07-bp-24` | Mơ hồ | Cố định miền ký tự để sorted trùng thứ tự được yêu cầu, không ngầm dùng collation theo ngôn ngữ. |
+| `ai20k-codex-07-bd-09` | Lời giải | Nêu rõ giá trị còn thiếu ở cả hai phía vẫn thiếu khi Series.add dùng fill_value. |
+| `ai20k-codex-07-bd-13` | Thiếu dữ kiện | EXISTS không tự loại trùng ở phía bảng khách, nên cần mã khách duy nhất. |
+| `ai20k-codex-07-bd-15` | Thiếu dữ kiện | UNIQUE có thể cho nhiều cặp với NULL. Nêu khóa thành phần đều NOT NULL. |
+| `ai20k-codex-07-cm-08` | Trình bày phương án | Bỏ ký tự thừa khỏi lời giải lựa chọn C. |
+| `ai20k-codex-07-cv-01` | Thiếu dữ kiện | Giới hạn phát biểu vào hàm thực, tránh bão hòa do làm tròn trên máy. |
+| `ai20k-codex-04-cl-07`, `ai20k-codex-07-cl-04` | Trùng bản chất | Cùng cách chấp nhận diễn đạt tương đương với exact match. Thay bằng nhiệm vụ fill-in-the-middle quan sát được cả hai vế. |
+| `ai20k-codex-01-cl-12`, `ai20k-codex-07-ci-01` | Trùng bản chất | Cùng kiến thức HTTP 200 không xác nhận kết quả nghiệp vụ. Thay bằng conditional GET và mục đích của 304. |
+| `ai20k-codex-01-ci-02`, `ai20k-codex-07-ci-03` | Trùng bản chất | Cùng khóa digest cho weight và pipeline tiền xử lý. Thay bằng chọn manifest Docker theo kiến trúc. |
+| `ai20k-codex-07-d-01` | Mơ hồ | Phân biệt số giao dịch bị lỗi với số lần lỗi có thể lặp trên một giao dịch. |
+| `ai20k-d-privacy-k`, `ai20k-codex-07-d-13` | Trùng bản chất | Cùng rủi ro tái định danh khi nối bảng có quasi-identifier. Thay bằng suy ra ô bị ẩn bằng tổng và ô còn lại. |
+| `ai20k-codex-08-bp-08` | Thiếu dữ kiện | Chỉ rõ giờ nguồn phải ánh xạ duy nhất sang instant, hoặc cần policy phân giải DST. |
+| `ai20k-codex-08-bp-12` | Trình bày phương án | Sửa typo và nêu lý do BFS không thay việc biểu diễn cạnh trọng số 0. |
+| `ai20k-codex-05-bp-17`, `ai20k-codex-08-bp-14` | Trùng bản chất | Cùng kỹ thuật bỏ mục heap lỗi thời ở lúc pop. Thay bằng kiểm soát bộ nhớ heap khi lazy deletion để lại nhiều tombstone. |
+| `ai20k-codex-08-bd-10` | Thiếu dữ kiện | Cố định cận theo UTC và cùng năm để điều kiện khoảng thời gian xác định. |
+| `ai20k-codex-08-cm-04` | Mơ hồ | Phân biệt score càng cao càng tốt và loss càng thấp càng tốt. |
+| `ai20k-codex-08-cm-05` | Lời giải | Lý do nhiễu phải phù hợp cả isotonic dạng bậc và nội suy tuyến tính. |
+| `ai20k-codex-08-cv-06` | Thiếu dữ kiện | Chỉ rõ stride và dilation đều 1 cùng phép căn output, để receptive field đúng ba thời điểm yêu cầu. |
+| `ai20k-codex-01-cv-06`, `ai20k-codex-08-cv-10` | Trùng bản chất | Cùng chẩn đoán BatchNorm dùng thống kê batch trong inference/fine-tune. Thay bằng phân biệt trục của phép chuẩn hóa thủ công. |
+| `ai20k-codex-01-ci-08`, `ai20k-codex-08-cl-06` | Trùng bản chất | Cùng cách triển khai đồng bộ encoder/index khi embedding thay đổi. Thay bằng cơ chế speculative decoding kiểm tra bản nháp. |
+| `ai20k-c-rag-eval`, `ai20k-codex-08-cl-08` | Trùng bản chất | Cùng rubric hỗ trợ claim và căn cứ citation. Thay bằng ca tính riêng tỷ lệ mâu thuẫn và tỷ lệ thiếu căn cứ. |
+| `ai20k-codex-05-cl-14`, `ai20k-codex-08-cl-12` | Trùng bản chất | Cùng cách chặn kết quả tool thuộc revision cũ. Thay bằng điều kiện hoàn tất với nguồn bắt buộc và nguồn bổ sung. |
+| `ai20k-codex-08-cl-13` | Lời giải | Nêu rõ kiểm tra ở mọi bước redirect trước khi fetch để không chạm đích ngoài phạm vi. |
+| `ai20k-codex-08-ci-06` | Trình bày phương án | Sửa lỗi chính tả trong lựa chọn B. |
+| `ai20k-c-latency-batch`, `ai20k-codex-08-ci-08` | Trùng bản chất | Cùng chỉ định max batch và max queue delay. Thay bằng tính thời điểm flush theo deadline trừ thời gian phục vụ. |
+| `ai20k-codex-02-d-14`, `ai20k-codex-08-d-08` | Trùng bản chất | Cùng cách đo khối lượng hậu kiểm theo giờ chuyên viên và số ca. Thay bằng ước lượng lỗi bị bỏ sót qua mẫu ngẫu nhiên nhóm không cảnh báo. |
+| `ai20k-codex-09-bp-01` | Lời giải | Diễn đạt lại lý do chuỗi rỗng hợp lệ cho toán tử in. |
+| `ai20k-codex-09-bp-07` | Lời giải | Nêu đúng cơ chế ABCMeta và TypeError khi còn phương thức abstract. |
+| `ai20k-codex-09-bp-13` | Thiếu dữ kiện, Lời giải | Nêu trạng thái stack và quy tắc pop lặp lại của shunting-yard. |
+| `ai20k-codex-09-bd-02` | Mơ hồ | Chỉ rõ hàm NumPy và cách mã hóa percentile 95. |
+| `ai20k-codex-01-a-19`, `ai20k-codex-09-cm-03` | Trùng bản chất | Thay phép gộp trung bình có trọng số bằng kiểm tra tác động của PCA whitening lên trục có phương sai nhỏ. |
+| `ai20k-codex-06-cm-07`, `ai20k-codex-09-cm-07` | Trùng bản chất | Thay cách báo nhiều seed bằng phép tính ảnh hưởng của tương quan sai số lên ensemble. |
+| `ai20k-codex-09-cm-09` | Mơ hồ, Lời giải | Phân biệt các điểm chạm biên với các mẫu có hệ số đối ngẫu dương trong trường hợp suy biến. |
+| `ai20k-codex-09-cm-12` | Thiếu dữ kiện, Lời giải | Ghi rõ cách tính hòa và điều kiện có đủ hai lớp khi diễn giải ROC-AUC. |
+| `ai20k-c-feature-parity`, `ai20k-codex-08-cv-04`, `ai20k-codex-09-cm-13` | Trùng bản chất | Thay training-serving parity chung bằng bài suy hệ số linear từ feature đã chuẩn hóa. |
+| `ai20k-codex-09-cm-19` | Mơ hồ | Phân biệt việc phân bố lớp thay đổi với việc lớp chiếm đa số thay đổi. |
+| `ai20k-codex-06-cm-03`, `ai20k-codex-09-cm-20` | Trùng bản chất | Thay lỗi map lớp khi deploy bằng cách nối xác suất có điều kiện ở hai tầng phân loại. |
+| `ai20k-codex-09-cv-07` | Thiếu dữ kiện, Lời giải | Chiều sau output projection không tự xác định tổng chiều của concat. Chỉ rõ chiều trước chiếu. |
+| `ai20k-codex-09-cv-12` | Mơ hồ | Sửa lỗi từ thừa trong mô tả vị trí pixel theo flow forward. |
+| `ai20k-codex-09-cv-16` | Lời giải | Các sigmoid riêng cho xác suất biên từng nhãn, không giả định độc lập thống kê giữa các nhãn. |
+| `ai20k-codex-09-cl-11` | Mơ hồ, Lời giải | Sửa lỗi mã hóa và nêu đủ hành vi buffer khi marker dừng vắt qua chunk. |
+| `ai20k-codex-09-ci-04` | Thiếu dữ kiện, Lời giải | Nêu môi trường CUDA/PyTorch và lựa chọn process start được hỗ trợ. |
+| `ai20k-codex-09-d-12` | Mơ hồ | Hỏi độ đủ của bằng chứng để kết luận chất lượng giữa hai nhóm, chưa dùng accuracy để suy ra fairness tổng thể. |
+| `ai20k-codex-09-coding-runs` | Mơ hồ | Làm rõ nhóm dài 1 vẫn phải xuất cặp [ký tự, 1] như ví dụ. |
+| `ai20k-codex-10-bp-02` | Thiếu dữ kiện | Nêu rõ cạnh mới giữa hai đỉnh khác nhau trong đồ thị đơn, tránh mơ hồ với event trùng lặp. |
+| `ai20k-codex-10-bp-06` | Lời giải | Sửa diễn đạt sai về list và phân biệt kiểu bool với int khi in. |
+| `ai20k-b-stable-sort`, `ai20k-codex-10-bp-12` | Trùng bản chất | Câu định nghĩa stable sort trùng câu seed. Thay bằng dự đoán thứ tự khi ghép hai lượt sort ổn định. |
+| `ai20k-codex-10-bp-13` | Thiếu dữ kiện | Nêu thời điểm snapshot và phần tử bất biến để bản sao nông đủ. |
+| `ai20k-codex-10-bd-02` | Lời giải | Sửa cụm từ lỗi hiển thị và nêu cách copy cho mảng số. |
+| `ai20k-codex-10-bd-04` | Thiếu dữ kiện | Phân biệt astype(str) trên pandas 2.x với thay đổi hành vi ở pandas 3.0. |
+| `ai20k-codex-10-cm-01` | Mơ hồ, Lời giải | Dùng signed functional margin và nêu đúng bài toán tối ưu có ràng buộc. |
+| `ai20k-codex-10-cm-03` | Thiếu dữ kiện | Bổ sung L1, giới hạn trọng số và cấu hình để công thức trọng số lá áp dụng. |
+| `ai20k-codex-09-cm-07`, `ai20k-codex-10-cm-04` | Trùng bản chất | Thay nhận xét phương sai ensemble tương quan bằng diễn giải phản ví dụ của đường cong học. |
+| `ai20k-codex-08-cm-04`, `ai20k-codex-10-cm-08` | Trùng bản chất, Thiếu dữ kiện | Thay kết luận từ điểm validation tăng theo kích thước mẫu bằng chẩn đoán khoảng dao động khi các fold chồng lấp. |
+| `ai20k-codex-01-a-19`, `ai20k-codex-10-cm-19` | Trùng bản chất | Thay phép trung bình có trọng số bằng tính kích thước hiệu dụng của mẫu có trọng số. |
+| `ai20k-codex-09-cv-10`, `ai20k-codex-10-cv-09` | Trùng bản chất | Thay kiến trúc FPN cho vật thể nhỏ bằng chẩn đoán phụ thuộc nền ở bộ phân loại ảnh. |
+| `ai20k-codex-03-cm-10`, `ai20k-codex-10-cv-10` | Trùng bản chất | Thay lại câu đánh giá nhãn thứ bậc bằng kiểm tính nhất quán của mô hình ngưỡng tích lũy. |
+| `ai20k-codex-09-cv-03`, `ai20k-codex-10-cv-18` | Trùng bản chất | Thay phép tính chiều hiệu dụng cùng công thức bằng bài về bước nhảy trường tiếp nhận qua stride. |
+| `ai20k-codex-09-cl-10`, `ai20k-codex-10-cl-13` | Trùng bản chất | Thay length bias của tổng log-prob bằng tính đúng của FSA masking theo trạng thái và token đa ký tự. |
+| `ai20k-codex-01-ci-06`, `ai20k-codex-10-ci-02` | Trùng bản chất | Thay error budget tổng tháng bằng tỷ lệ đốt ngân sách của một cửa sổ quan sát. |
+| `ai20k-codex-09-ci-06`, `ai20k-codex-10-ci-04` | Trùng bản chất | Thay ưu tiên tác vụ theo deadline bằng phép tách head-of-line của hàng đợi theo tenant. |
+| `ai20k-codex-10-ci-05` | Mơ hồ | Nêu trần hai replica chỉ cho bộ nhớ tĩnh, không khẳng định hai replica phục vụ được. |
+| `ai20k-codex-02-ci-08`, `ai20k-codex-10-ci-06` | Trùng bản chất | Thay bỏ việc quá hạn bằng định lượng khuếch đại số attempt từ retry lồng nhau. |
+| `ai20k-codex-09-d-12`, `ai20k-codex-10-d-07` | Trùng bản chất | Thay kết luận từ ba mẫu bằng bài kiểm tác động của mẫu thiếu nhãn kết quả. |
+| `ai20k-codex-07-d-06`, `ai20k-codex-10-d-13` | Trùng bản chất | Thay thu mẫu đại diện sau phản hồi tự chọn bằng suy luận với randomized response có quy tắc xác định. |
+| `ai20k-codex-10-coding-pair-count` | Mơ hồ | Làm rõ cặp giá trị có thể bằng nhau miễn dùng hai vị trí; công khai ràng buộc độ phức tạp đã dùng để chấm. |
+| `ai20k-b-prefix`, `ai20k-codex-11-bp-14` | Trùng bản chất | Thay câu tính một hiệu prefix sums bằng phép tìm số đoạn đích có phần tử âm. |
+| `ai20k-codex-11-bd-04` | Thiếu dữ kiện | Nêu fixture đầy đủ và id là khóa để truy vấn thực thi và có đúng một kết quả. |
+| `ai20k-b-sql-antijoin`, `ai20k-codex-11-bd-08` | Trùng bản chất | Thay bài NOT EXISTS với NULL bằng chẩn đoán chọn nhầm cột nullable để nhận diện hàng được bổ sung NULL bởi LEFT JOIN. |
+| `ai20k-codex-03-cm-03`, `ai20k-codex-11-cm-05` | Trùng bản chất | Thay nhận diện false negative bằng phân biệt điều kiện trên hàng thật và cột dự đoán của confusion matrix. |
+| `ai20k-codex-08-cm-15`, `ai20k-codex-11-cm-10` | Trùng bản chất | Thay câu chọn tập hiệu chỉnh bằng bài đọc dấu độ dốc logistic calibrator và hệ quả cho ranking. |
+| `ai20k-codex-11-cm-13` | Thiếu dữ kiện, Lời giải | Nêu xác suất hậu nghiệm, chi phí hằng, hành động không ràng buộc và ngưỡng tối ưu. |
+| `ai20k-codex-01-cm-09`, `ai20k-codex-11-cm-21` | Trùng bản chất | Thay đánh giá importance trên cặp bản sao bằng so sánh effect dị biệt bị che trong đường trung bình. |
+| `ai20k-codex-11-cm-08`, `ai20k-codex-11-cv-03` | Trùng bản chất | Thay tên thao tác suy luận phổ thông bằng kiểm tra công dụng của skip connection trong phân đoạn. |
+| `ai20k-codex-10-bp-08`, `ai20k-codex-11-cv-05` | Trùng bản chất | Thay phép đếm pixel bằng chuyển tọa độ box qua tiền xử lý letterbox. |
+| `ai20k-codex-06-cv-09`, `ai20k-codex-11-cv-10` | Trùng bản chất | Thay chẩn đoán RGB/BGR bằng lỗi viền khi nội suy ảnh có alpha. |
+| `ai20k-codex-11-cv-11` | Thiếu dữ kiện | Giới hạn yêu cầu vào nguồn ngẫu nhiên của PyTorch Dropout, tránh hứa toàn bộ inference bitwise deterministic. |
+| `ai20k-codex-11-cv-15` | Mơ hồ, Lời giải | Nêu loss distillation theo phân phối softmax ở cùng temperature và chiều KL. |
+| `ai20k-codex-09-cl-01`, `ai20k-codex-11-cl-05` | Trùng bản chất | Thay nhận diện tác vụ sentiment bằng bài phân tích phủ định và đối tượng trong aspect sentiment. |
+| `ai20k-codex-09-d-09`, `ai20k-codex-11-cl-17` | Trùng bản chất | Thay bài đối chiếu đơn vị bằng bài so phạm vi của con số và mẫu số giữa các phiên bản. |
+| `ai20k-codex-01-ci-01`, `ai20k-codex-11-ci-04` | Trùng bản chất | Thay định nghĩa readiness bằng phân tích khác biệt giữa startup probe và liveness của Kubernetes. |
+| `ai20k-codex-03-ci-03`, `ai20k-codex-10-bp-04`, `ai20k-codex-11-ci-05` | Trùng bản chất | Thay benchmark cold/warm bằng yêu cầu sizing nếu có số liệu cả hai nhóm. |
+| `ai20k-codex-01-ci-07`, `ai20k-codex-11-ci-08` | Trùng bản chất | Thay retry jitter thông thường bằng phân loại lỗi theo contract trước khi tiêu retry budget. |
+| `ai20k-codex-11-ci-10` | Thiếu dữ kiện, Lời giải | Làm rõ idempotency ở đích thực thi và fencing chống worker chậm áp lại trạng thái cũ. |
+| `ai20k-codex-11-cl-04`, `ai20k-codex-11-d-07` | Trùng bản chất | Thay trạng thái chờ duyệt bằng phân tích approval hết hiệu lực sau khi nội dung đổi phiên bản. |
+| `ai20k-codex-10-d-14`, `ai20k-codex-11-d-08` | Trùng bản chất | Thay xếp hạng bắc cầu toàn phần bằng xác định quan hệ chưa được suy ra trong thứ tự bộ phận. |
+| `ai20k-codex-03-d-03`, `ai20k-codex-11-d-09` | Trùng bản chất | Thay chênh lệch điểm phần trăm bằng tính điểm hòa vốn của pilot với chi phí cố định. |
+| `ai20k-codex-10-cl-05`, `ai20k-codex-11-d-14` | Trùng bản chất | Thay kiểm claim từng phần bằng kiểm mẫu số trong báo cáo audit đã thay rubric. |
+| `ai20k-codex-09-d-07`, `ai20k-codex-11-d-18` | Trùng bản chất, Thiếu dữ kiện | Thay chuẩn hóa theo dải khi không có common support bằng câu nhận diện thiếu dữ liệu để so trong cùng dải. |
+| `ai20k-codex-11-coding-rotate-grid` | Mơ hồ | Công khai chi phí phụ ngoài ma trận đầu ra và cách tính trường hợp không có ô. |
+| `ai20k-codex-11-coding-meeting-peak` | Mơ hồ, Lời giải | Công khai độ phức tạp và giải thích vì sao đỉnh nhu cầu đồng thời đạt được bằng xếp phòng tham lam. |
+
+| `ai20k-b-sql-count`, `ai20k-codex-06-bd-13` | Trùng bản chất | Cùng fixture và quy tắc COUNT(cột) bỏ NULL. Giữ câu seed, thay câu batch 06 bằng lọc nhóm với hai điều kiện HAVING. |
+| `ai20k-codex-01-bd-14`, `ai20k-codex-09-bd-05` | Trùng bản chất | Cùng fixture và cùng quy tắc SUM bỏ NULL; thêm bình phương chưa đổi bản chất. Thay câu batch 09 bằng giao tập hợp có NULL. |
 
 ## Độ khó
 
@@ -189,22 +296,56 @@ Hiệu chỉnh theo kiến thức tiền đề, độ dài lập luận và kh�
 | `ai20k-codex-05-cm-12` | Expert → Hard |
 | `ai20k-codex-05-cv-05` | Expert → Hard |
 | `ai20k-codex-05-cv-08` | Expert → Hard |
+| `ai20k-codex-06-bp-17` | Expert → Hard |
+| `ai20k-codex-06-bp-22` | Expert → Hard |
+| `ai20k-codex-06-bd-15` | Expert → Hard |
+| `ai20k-codex-06-bd-18` | Expert → Hard |
+| `ai20k-codex-06-cv-12` | Expert → Hard |
+| `ai20k-codex-06-cv-13` | Expert → Hard |
+| `ai20k-codex-06-cl-15` | Expert → Hard |
+| `ai20k-codex-06-ci-07` | Expert → Hard |
 | `ai20k-codex-07-a-16` | Hard → Easy |
 | `ai20k-codex-07-a-20` | Expert → Hard |
+| `ai20k-codex-07-bp-15` | Expert → Hard |
+| `ai20k-codex-07-bp-21` | Expert → Hard |
+| `ai20k-codex-07-bd-17` | Expert → Hard |
+| `ai20k-codex-07-cm-13` | Expert → Hard |
+| `ai20k-codex-07-cv-10` | Expert → Hard |
+| `ai20k-codex-07-ci-06` | Hard → Medium |
+| `ai20k-codex-07-d-13` | Expert → Hard |
 | `ai20k-codex-08-a-15` | Expert → Hard |
+| `ai20k-codex-08-bp-07` | Expert → Hard |
+| `ai20k-codex-08-bp-15` | Expert → Hard |
 | `ai20k-codex-08-bp-18` | Hard → Easy |
+| `ai20k-codex-08-bd-14` | Expert → Hard |
+| `ai20k-codex-08-cm-13` | Expert → Hard |
+| `ai20k-codex-08-cm-14` | Expert → Hard |
+| `ai20k-codex-08-cv-09` | Expert → Hard |
+| `ai20k-codex-08-cv-10` | Expert → Hard |
+| `ai20k-codex-08-cl-15` | Expert → Hard |
+| `ai20k-codex-08-cl-17` | Expert → Hard |
+| `ai20k-codex-08-ci-08` | Expert → Medium |
+| `ai20k-codex-08-ci-09` | Expert → Hard |
+| `ai20k-codex-08-d-08` | Medium → Hard |
+| `ai20k-codex-09-bp-12` | Expert → Hard |
 | `ai20k-codex-10-a-08` | Hard → Easy |
+| `ai20k-codex-10-ci-08` | Hard → Easy |
+| `ai20k-codex-10-d-15` | Hard → Medium |
 | `ai20k-codex-11-a-06` | Medium → Hard |
 | `ai20k-codex-11-a-10` | Expert → Hard |
 
-**Easy** 306 · **Medium** 541 · **Hard** 535 · **Expert** 118
+**Easy** 307 · **Medium** 543 · **Hard** 558 · **Expert** 92
+
 
 ## Thực thi và kiểm tra repository
 
 - Xác minh độc lập bằng Docker tắt mạng, không mount workspace. Python chạy với filesystem read-only và user không đặc quyền. CPython 3.12.16, NumPy 2.4.6, Pandas 2.3.3, SQLite 3.54.1, PostgreSQL 17.11.
 - Với mã Python, đối chiếu stdout hoặc trạng thái và chạy thêm fixture trên 7 lời giải coding. Bản gốc báo 6 `NameError` trong các snippet được thử. Bản sửa khớp kết quả dự kiến của 127 ID, gồm truy vấn SQLite được dựng fixture trong bộ nhớ và các fixture tương đương cho câu mô tả API.
-- `bank:check -- --docker-image python:3.12-alpine`, `npm run lint`, `npm test`, `npm run build` và `npm run bank:audit` dùng ở checkpoint này. Validation kho Final Review xác nhận cấu trúc bao mã hóa.
-- Dedup theo fingerprint, mẫu mã và ngưỡng từ vựng của repository chạy trên toàn bộ 1.500 bản ghi. Kiểm tra trùng về bản chất dựa trên đối chiếu các cặp đã tìm thấy, với phần rà soát thủ công còn tiếp tục.
+- Lint, validation, 82 bài test và build đều đạt. Validation kho Final Review xác nhận cấu trúc bao mã hóa.
+- `npm run bank:check -- --docker-image python:3.12-alpine` báo 1.500 câu độc lập và 205 kiểm tra tự động đạt, với 0 kiểm tra Python bị bỏ qua. `npm run bank:audit` báo 0 bản ghi Approved sai schema và 0 cặp cần xử lý theo cấu hình dedup của repository.
+- Dedup theo fingerprint, mẫu mã và ngưỡng từ vựng của repository chạy trên toàn bộ 1.500 bản ghi. Kiểm tra trùng về bản chất dựa trên đối chiếu các cặp đã tìm thấy, qua từng batch và thêm một vòng rà 41 cặp được xếp hạng gần nhau theo từ vựng trên toàn bộ ngân hàng. Hai câu SQL được thay và chạy lại sau vòng này. Các phép so sánh hỗ trợ phát hiện trùng, chưa bảo đảm tìm được mọi cặp diễn giải giống nhau.
+
+- Các đợt tiếp nối kiểm chứng bằng CPython, NumPy, Pandas hoặc SQLite trong container cách ly và đưa tổng số ID đã thực thi thành công lên 295. Phạm vi theo ID được ghi trong checkpoint TSV.
 
 ## Nguồn đối chiếu
 
@@ -217,3 +358,9 @@ Hiệu chỉnh theo kiến thức tiền đề, độ dài lập luận và kh�
 - Phép sai phân và đổi dạng bảng, isolation theo snapshot, Group Normalization và tail-based sampling. [NumPy diff](https://numpy.org/doc/stable/reference/generated/numpy.diff.html) · [Pandas melt](https://pandas.pydata.org/docs/reference/api/pandas.melt.html) · [PostgreSQL isolation](https://www.postgresql.org/docs/current/transaction-iso.html) · [Group Normalization](https://arxiv.org/abs/1803.08494) · [OpenTelemetry sampling](https://opentelemetry.io/docs/concepts/sampling/)
 - Phép chia số trong SQL, cost-complexity pruning và cảnh báo error budget. [PostgreSQL numeric operators](https://www.postgresql.org/docs/current/functions-math.html) · [scikit-learn tree pruning](https://scikit-learn.org/stable/modules/tree.html#minimal-cost-complexity-pruning) · [Google SRE alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
 - Số nguyên nullable, conformal prediction, IPS, AdamW và định danh tool. [Pandas nullable integers](https://pandas.pydata.org/docs/user_guide/integer_na.html) · [Conformal prediction](https://arxiv.org/abs/2107.07511) · [Dudík et al.](https://arxiv.org/abs/1103.4601) · [Decoupled Weight Decay](https://arxiv.org/abs/1711.05101) · [MCP Tools](https://modelcontextprotocol.io/specification/2025-11-25/server/tools)
+- Quy tắc Python, chuẩn hóa theo token, đo thời gian GPU và phiên bản container. [Python built-ins](https://docs.python.org/3.12/library/functions.html) · [Dataclasses](https://docs.python.org/3.12/library/dataclasses.html) · [Gradient accumulation](https://huggingface.co/blog/gradient_accumulation) · [CUDA events](https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__EVENT.html) · [Docker multi-platform](https://docs.docker.com/build/building/multi-platform/)
+- Phép nhóm và phạm vi SQL, hiệu chỉnh xác suất, giao thức HTTP và hạn chế suy ra ô nhỏ. [PostgreSQL table expressions](https://www.postgresql.org/docs/current/queries-table-expressions.html) · [scikit-learn calibration](https://scikit-learn.org/stable/modules/calibration.html) · [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110#name-304-not-modified) · [ABS disclosure control](https://www.abs.gov.au/statistics/understanding-statistics/data-confidentiality-guide/treating-aggregate-data)
+- Fill-in-the-middle, speculative decoding, xếp hạng và khả năng MCP. [FIM](https://arxiv.org/abs/2207.14255) · [Speculative decoding](https://arxiv.org/abs/2211.17192) · [NDCG](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ndcg_score.html) · [MCP lifecycle](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle) · [Prometheus label cardinality](https://prometheus.io/docs/practices/naming/)
+- Hard-margin SVM, trọng số lá boosting, phụ thuộc từng cá thể và cơ chế ghi nhãn trong PU learning. [Stanford CS229](https://cs229.stanford.edu/notes2020spring/cs229-notes3.pdf) · [XGBoost](https://xgboost.readthedocs.io/en/stable/tutorials/model.html) · [scikit-learn PDP và ICE](https://scikit-learn.org/stable/modules/partial_dependence.html) · [Elkan và Noto](https://cseweb.ucsd.edu/~elkan/posonly.pdf)
+- Điều kiện khởi tạo CUDA, chia chiều attention, dropout, SyncBatchNorm và xử lý kênh alpha khi nội suy. [PyTorch multiprocessing](https://docs.pytorch.org/docs/stable/notes/multiprocessing.html) · [MultiheadAttention](https://docs.pytorch.org/docs/stable/generated/torch.nn.MultiheadAttention.html) · [Dropout](https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout) · [SyncBatchNorm](https://docs.pytorch.org/docs/main/generated/torch.nn.SyncBatchNorm.html) · [W3C CSS Color, nội suy có alpha](https://www.w3.org/TR/css-color-4/#interpolation-alpha)
+- Định dạng chat, kiểm thiên lệch vị trí của LLM judge và thay đổi kiểu chuỗi Pandas theo phiên bản. [Hugging Face chat templates](https://huggingface.co/docs/transformers/main/en/chat_template_advanced) · [MT-Bench và Chatbot Arena](https://arxiv.org/abs/2306.05685) · [Pandas StringDtype](https://pandas.pydata.org/pandas-docs/stable/user_guide/migration-3-strings.html)

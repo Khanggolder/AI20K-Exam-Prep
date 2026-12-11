@@ -597,12 +597,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Luồng thêm cạnh vô hướng. Khi thêm cạnh u–v, DSU nói u và v đã cùng component. Điều đó có nghĩa gì nếu đếm cycle theo edge mới?",
+      "question": "Một đồ thị vô hướng đơn nhận thêm cạnh u–v giữa hai đỉnh khác nhau. Cạnh u–v chưa có trong đồ thị. DSU báo u và v đã cùng thành phần liên thông. Điều này cho biết gì về cạnh sắp thêm?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Đã có đường nối u,v; cạnh mới sẽ đóng một vòng theo mô hình đa cạnh/đồ thị đang dùng"
+          "text": "Đã có đường nối u với v nên cạnh mới khép một chu trình."
         },
         {
           "key": "B",
@@ -616,13 +616,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "DSU kiểm kết nối trước cạnh mới.",
+      "explanation": "Có một đường đi đơn từ u đến v. Cạnh u–v chưa tồn tại, nên đường đi cũ cùng cạnh mới tạo thành một chu trình.",
       "optionExplanations": {
-        "A": "DSU kiểm kết nối trước cạnh mới.",
+        "A": "Có một đường đi đơn từ u đến v. Cạnh u–v chưa tồn tại, nên đường đi cũ cùng cạnh mới tạo thành một chu trình.",
         "B": "find chung đã chứng minh chúng liên thông trước đó.",
         "C": "Component định nghĩa theo kết nối."
       },
-      "takeaways": "DSU kiểm kết nối trước cạnh mới.",
+      "takeaways": "Có một đường đi đơn từ u đến v. Cạnh u–v chưa tồn tại, nên đường đi cũ cùng cạnh mới tạo thành một chu trình.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -636,15 +636,15 @@
         "locator": "batch-10/bp/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "edb1c616c9e15655",
-      "semanticFingerprint": "a53960681c7f6a94",
+      "contentHash": "a0602595da387aba",
+      "semanticFingerprint": "ba4c7b3297828f50",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:30.013Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu rõ cạnh mới giữa hai đỉnh khác nhau trong đồ thị đơn, tránh mơ hồ với event trùng lặp."
       }
     },
     {
@@ -852,13 +852,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Chuỗi y nằm trong list thứ hai ở vế phải.",
+      "explanation": "Toán tử in tìm thấy chuỗi y tại chỉ số 1 trong list. Kết quả của phép kiểm tra là bool True, nên print hiển thị True.",
       "optionExplanations": {
-        "A": "Chuỗi y nằm trong list thứ hai ở vế phải.",
+        "A": "Toán tử in tìm thấy chuỗi y tại chỉ số 1 trong list. Kết quả của phép kiểm tra là bool True, nên print hiển thị True.",
         "B": "Membership thấy y ở vị trí index 1.",
         "C": "in cho bool, không cho index."
       },
-      "takeaways": "Chuỗi y nằm trong list thứ hai ở vế phải.",
+      "takeaways": "Toán tử in tìm thấy chuỗi y tại chỉ số 1 trong list. Kết quả của phép kiểm tra là bool True, nên print hiển thị True.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -872,7 +872,7 @@
         "locator": "batch-10/bp/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "python-output",
@@ -881,10 +881,10 @@
       "contentHash": "033dc10ab0adcf23",
       "semanticFingerprint": "a546c900f0bdcabc",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:30.013Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Chạy đoạn Python trong sandbox Docker và so stdout với đáp án."
+        "notes": "Sửa diễn đạt sai về list và phân biệt kiểu bool với int khi in."
       }
     },
     {
@@ -1176,40 +1176,40 @@
       "id": "ai20k-codex-10-bp-12",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Stable sorting equal priorities event order",
+      "subtopic": "Stable two-pass sorting precedence",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "scenario",
-      "question": "Các ticket cùng mức ưu tiên phải giữ thứ tự đến. Thuộc tính thuật toán sort nào đáp ứng điều kiện?",
+      "question": "Có các bản ghi (ID, mức ưu tiên, giờ đến) lần lượt là (A, 1, 9), (B, 2, 8), (C, 1, 7). Chạy sort ổn định tăng dần theo giờ đến, sau đó sort ổn định tăng dần theo mức ưu tiên. Thứ tự ID cuối là gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Ổn định"
+          "text": "C, A, B"
         },
         {
           "key": "B",
-          "text": "In-place"
+          "text": "C, B, A"
         },
         {
           "key": "C",
-          "text": "Sắp xếp giảm dần"
+          "text": "A, C, B"
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Phần tử có key bằng nhau giữ thứ tự tương đối.",
+      "explanation": "Lượt đầu cho C, B, A. Lượt cuối đưa nhóm ưu tiên 1 lên trước và giữ thứ tự C trước A trong nhóm đó.",
       "optionExplanations": {
-        "A": "Phần tử có key bằng nhau giữ thứ tự tương đối.",
-        "B": "Thuộc tính về bộ nhớ không nói về tie.",
-        "C": "Chiều sắp xếp không quyết định tie."
+        "A": "Lượt đầu cho C, B, A. Lượt cuối đưa nhóm ưu tiên 1 lên trước và giữ thứ tự C trước A trong nhóm đó.",
+        "B": "Đây là thứ tự sau lượt sắp xếp theo giờ đến, chưa áp khóa chính là mức ưu tiên.",
+        "C": "Lượt cuối giữ thứ tự C trước A từ lượt theo giờ đến vì cả hai cùng ưu tiên 1."
       },
-      "takeaways": "Phần tử có key bằng nhau giữ thứ tự tương đối.",
+      "takeaways": "Lượt đầu cho C, B, A. Lượt cuối đưa nhóm ưu tiên 1 lên trước và giữ thứ tự C trước A trong nhóm đó.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Stable sorting equal priorities event order"
+        "Stable two-pass sorting precedence"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -1219,15 +1219,15 @@
         "locator": "batch-10/bp/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "c3b497542f13e3e1",
-      "semanticFingerprint": "680b593c691e828f",
+      "contentHash": "c5186006c4e44e41",
+      "semanticFingerprint": "cb6be1aa41538b05",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.737Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Câu định nghĩa stable sort trùng câu seed. Thay bằng dự đoán thứ tự khi ghép hai lượt sort ổn định."
       }
     },
     {
@@ -1238,12 +1238,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Hàm tạo generator từ list, đọc sau khi caller thay đổi list. Muốn đọc snapshot ngay lúc tạo, sửa gì?",
+      "question": "Một hàm đồng bộ bình thường trả generator expression đọc list số nguyên. Caller có thể sửa list sau khi hàm trả về nhưng trước khi duyệt generator. Muốn generator đọc đúng snapshot tại thời điểm gọi hàm, cần làm gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Sao chép list trước khi tạo biểu thức generator và lặp trên bản sao"
+          "text": "Trong thân hàm đồng bộ, tạo bản sao list ngay rồi trả generator expression duyệt bản sao đó."
         },
         {
           "key": "B",
@@ -1257,13 +1257,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Generator đánh giá lười, còn bản sao tách danh sách ban đầu nếu phần tử bất biến.",
+      "explanation": "Bản sao list được tạo ngay khi gọi hàm đồng bộ. Vì phần tử là số nguyên bất biến, bản sao nông tách đủ dữ liệu khỏi việc sửa các vị trí của list gốc.",
       "optionExplanations": {
-        "A": "Generator đánh giá lười, còn bản sao tách danh sách ban đầu nếu phần tử bất biến.",
+        "A": "Bản sao list được tạo ngay khi gọi hàm đồng bộ. Vì phần tử là số nguyên bất biến, bản sao nông tách đủ dữ liệu khỏi việc sửa các vị trí của list gốc.",
         "B": "yield vẫn lười và còn đọc alias.",
         "C": "Kiểu khai báo không tạo snapshot."
       },
-      "takeaways": "Generator đánh giá lười, còn bản sao tách danh sách ban đầu nếu phần tử bất biến.",
+      "takeaways": "Bản sao list được tạo ngay khi gọi hàm đồng bộ. Vì phần tử là số nguyên bất biến, bản sao nông tách đủ dữ liệu khỏi việc sửa các vị trí của list gốc.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -1277,15 +1277,15 @@
         "locator": "batch-10/bp/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "70dd8d2e23e76614",
-      "semanticFingerprint": "c72bb47d7ef8a9c5",
+      "contentHash": "90766dffb219d853",
+      "semanticFingerprint": "845234ba0d45f5f4",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.738Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu thời điểm snapshot và phần tử bất biến để bản sao nông đủ."
       }
     },
     {
@@ -1489,13 +1489,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Nếu cần không chia sẻ vùng b nhớ, phải yêu cầu copy rõ.",
+      "explanation": "Với ndarray số có dtype và layout tương thích, np.asarray có thể dùng lại dữ liệu gốc. Nếu cần ghi mà không tác động tới caller, có thể tạo bản sao rõ ràng bằng np.array(x, copy=True).",
       "optionExplanations": {
-        "A": "Nếu cần không chia sẻ vùng b nhớ, phải yêu cầu copy rõ.",
+        "A": "Với ndarray số có dtype và layout tương thích, np.asarray có thể dùng lại dữ liệu gốc. Nếu cần ghi mà không tác động tới caller, có thể tạo bản sao rõ ràng bằng np.array(x, copy=True).",
         "B": "Nó trả ndarray, không bắt buộc tạo list.",
         "C": "Views và conversions có thể chia sẻ storage."
       },
-      "takeaways": "Nếu cần không chia sẻ vùng b nhớ, phải yêu cầu copy rõ.",
+      "takeaways": "Với ndarray số có dtype và layout tương thích, np.asarray có thể dùng lại dữ liệu gốc. Nếu cần ghi mà không tác động tới caller, có thể tạo bản sao rõ ràng bằng np.array(x, copy=True).",
       "hints": [],
       "tags": [
         "bank-group:data",
@@ -1509,15 +1509,15 @@
         "locator": "batch-10/bd/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "5b258082d52f7d9a",
       "semanticFingerprint": "b19029156e0d53c0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.738Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Sửa cụm từ lỗi hiển thị và nêu cách copy cho mảng số."
       }
     },
     {
@@ -1586,7 +1586,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Chuẩn bị lowercase mọi tên không thiếu. Chuyển cột bằng astype(str) khiến vài missing thành string có chữ 'None' hoặc 'nan'. Chọn hướng nào bảo toàn NA semantics?",
+      "question": "Trên pandas 2.x với cấu hình mặc định, chuyển cột object bằng astype(str) có thể biến None và NaN thành chuỗi chữ. Muốn lowercase các tên có mặt và bảo toàn trạng thái NA bằng dtype tường minh, chọn cách nào?",
       "codeSnippet": "",
       "options": [
         {
@@ -1605,13 +1605,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "String extension hỗ trợ trạng thái missing thay vì token text thật.",
+      "explanation": "Dùng astype(\"string\").str.lower() với nullable StringDtype. Giá trị thiếu vẫn được nhận diện bởi isna(). Từ pandas 3.0, astype(\"str\") mặc định cũng bảo toàn trạng thái thiếu, nên giả thiết về phiên bản trong đề là cần thiết.",
       "optionExplanations": {
-        "A": "String extension hỗ trợ trạng thái missing thay vì token text thật.",
+        "A": "Dùng astype(\"string\").str.lower() với nullable StringDtype. Giá trị thiếu vẫn được nhận diện bởi isna(). Từ pandas 3.0, astype(\"str\") mặc định cũng bảo toàn trạng thái thiếu, nên giả thiết về phiên bản trong đề là cần thiết.",
         "B": "Giữ lẫn missing với dữ liệu.",
         "C": "Có thể gộp tên thật với dữ liệu mất."
       },
-      "takeaways": "String extension hỗ trợ trạng thái missing thay vì token text thật.",
+      "takeaways": "Dùng astype(\"string\").str.lower() với nullable StringDtype. Giá trị thiếu vẫn được nhận diện bởi isna(). Từ pandas 3.0, astype(\"str\") mặc định cũng bảo toàn trạng thái thiếu, nên giả thiết về phiên bản trong đề là cần thiết.",
       "hints": [],
       "tags": [
         "bank-group:data",
@@ -1625,15 +1625,15 @@
         "locator": "batch-10/bd/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "319320cd34b8da3e",
-      "semanticFingerprint": "15b79793c3ab5b94",
+      "contentHash": "ccfba604b428b5d9",
+      "semanticFingerprint": "f002ec513442a906",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.738Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt astype(str) trên pandas 2.x với thay đổi hành vi ở pandas 3.0."
       }
     },
     {
@@ -1876,7 +1876,7 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Với hard-margin SVM, nhân w và b của một siêu phẳng với số dương cho cùng dự đoán. Quy ước khoảng cách functional bằng 1 ở support vectors cho phép tối ưu mục tiêu nào?",
+      "question": "Trong hard-margin SVM tuyến tính với w khác 0, ta cố định thang của (w,b) bằng các ràng buộc y_i(w·x_i+b) ≥ 1. Để tăng khoảng cách giữa hai biên w·x+b = ±1, cần làm gì?",
       "codeSnippet": "",
       "options": [
         {
@@ -1895,13 +1895,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Sau khi cố định thang bằng constraint, khoảng cách mỗi bên là nghịch đảo norm của w.",
+      "explanation": "Khoảng cách giữa hai mặt phẳng song song là 2/||w||. Tối thiểu hóa ||w||² trên miền khả thi tương đương tối đa hóa khoảng cách đó.",
       "optionExplanations": {
-        "A": "Sau khi cố định thang bằng constraint, khoảng cách mỗi bên là nghịch đảo norm của w.",
+        "A": "Khoảng cách giữa hai mặt phẳng song song là 2/||w||. Tối thiểu hóa ||w||² trên miền khả thi tương đương tối đa hóa khoảng cách đó.",
         "B": "Quan hệ với margin theo chiều ngược lại.",
         "C": "Điều đó buộc biên qua gốc và đổi tập nghiệm."
       },
-      "takeaways": "Sau khi cố định thang bằng constraint, khoảng cách mỗi bên là nghịch đảo norm của w.",
+      "takeaways": "Khoảng cách giữa hai mặt phẳng song song là 2/||w||. Tối thiểu hóa ||w||² trên miền khả thi tương đương tối đa hóa khoảng cách đó.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -1915,15 +1915,15 @@
         "locator": "batch-10/cm/1"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "8ced5a709d8c1f70",
-      "semanticFingerprint": "228e2ba5b7fb6fb4",
+      "contentHash": "fd2e4a9b43189633",
+      "semanticFingerprint": "5e7e1b05d021afd4",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.738Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Dùng signed functional margin và nêu đúng bài toán tối ưu có ràng buộc."
       }
     },
     {
@@ -1992,15 +1992,15 @@
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "Trong lá XGBoost, tổng gradient là -6, tổng Hessian là 4, lambda L2 bằng 2 và learning rate bằng 1. Trọng số lá tối ưu là bao nhiêu?",
+      "question": "Trong cây hồi quy XGBoost, xấp xỉ Taylor bậc hai cho một lá có tổng gradient −6, tổng Hessian 4 và hệ số L2 bằng 2. L1 bằng 0, không giới hạn độ lớn trọng số lá và learning rate bằng 1. Trọng số tối ưu của lá là bao nhiêu?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
         "1"
       ],
-      "explanation": "Tối thiểu hóa xấp xỉ bậc hai cho w=-G/(H+lambda).",
+      "explanation": "Bỏ hằng số, mục tiêu là −6w + 3w². Đạo hàm −6 + 6w bằng 0 tại w = 1, và đạo hàm bậc hai dương.",
       "optionExplanations": {},
-      "takeaways": "Tối thiểu hóa xấp xỉ bậc hai cho w=-G/(H+lambda).",
+      "takeaways": "Bỏ hằng số, mục tiêu là −6w + 3w². Đạo hàm −6 + 6w bằng 0 tại w = 1, và đạo hàm bậc hai dương.",
       "hints": [],
       "tags": [
         "bank-group:ml",
@@ -2014,59 +2014,59 @@
         "locator": "batch-10/cm/3"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
         "expression": "-(-6)/(4+2)"
       },
-      "contentHash": "cf097aed4863fe83",
-      "semanticFingerprint": "06b66823a1d4c483",
+      "contentHash": "0ec53aecea65dcb6",
+      "semanticFingerprint": "901adc65e8014de5",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.739Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: -(-6)/(4+2)."
+        "notes": "Bổ sung L1, giới hạn trọng số và cấu hình để công thức trọng số lá áp dụng."
       }
     },
     {
       "id": "ai20k-codex-10-cm-04",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Variance control bagged regression",
+      "subtopic": "Learning curve degenerate gap interpretation",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Nhiều cây có phương sai giống nhau và sai số ngẫu nhiên tương quan rất mạnh. Tác động của việc thêm cây giống nhau vào trung bình là gì?",
+      "question": "Một bộ phân loại được huấn luyện với số mẫu tăng dần. Train error tăng từ 5% lên 15%, validation error giữ quanh 25% trên cùng tập validation. Bằng chứng này trực tiếp cho thấy điều gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Lợi ích giảm phương sai bị giới hạn bởi tương quan"
+          "text": "Validation error đã giảm 10 điểm phần trăm."
         },
         {
           "key": "B",
-          "text": "Phương sai chắc chắn bằng 0 khi đủ cây"
+          "text": "Khoảng cách train–validation nhỏ hơn chủ yếu vì train error tăng."
         },
         {
           "key": "C",
-          "text": "Bias giảm theo quy tắc nghịch đảo số cây"
+          "text": "Mô hình hiện đạt Bayes error của bài toán."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Phần sai số chung không được khử khi lấy trung bình.",
+      "explanation": "Khoảng cách giảm từ khoảng 20 xuống 10 điểm phần trăm dù chất lượng trên tập validation chưa cải thiện.",
       "optionExplanations": {
-        "A": "Phần sai số chung không được khử khi lấy trung bình.",
-        "B": "Sai số tương quan hoàn toàn có thể không giảm chút nào.",
-        "C": "Lấy trung bình phụ thuộc đặc tính bias của từng cây."
+        "A": "Mọi mức validation error trong đề vẫn quanh 25%.",
+        "B": "Khoảng cách giảm từ khoảng 20 xuống 10 điểm phần trăm dù chất lượng trên tập validation chưa cải thiện.",
+        "C": "Từ hai đường cong này chưa biết giới hạn sai số Bayes."
       },
-      "takeaways": "Phần sai số chung không được khử khi lấy trung bình.",
+      "takeaways": "Khoảng cách giảm từ khoảng 20 xuống 10 điểm phần trăm dù chất lượng trên tập validation chưa cải thiện.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Variance control bagged regression"
+        "Learning curve degenerate gap interpretation"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -2076,15 +2076,15 @@
         "locator": "batch-10/cm/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "f3145d961ae68ae9",
-      "semanticFingerprint": "ee4f074cfc83977e",
+      "contentHash": "ed9bdc3c9de032de",
+      "semanticFingerprint": "64f484d08f08dfbe",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.739Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay nhận xét phương sai ensemble tương quan bằng diễn giải phản ví dụ của đường cong học."
       }
     },
     {
@@ -2252,40 +2252,40 @@
       "id": "ai20k-codex-10-cm-08",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Learning curve contrast sample volume",
+      "subtopic": "Dependent cross-validation folds and uncertainty",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Khi tăng số mẫu huấn luyện, khoảng cách giữa train error thấp và validation error cao đang thu hẹp đều. Quan sát này hỗ trợ quyết định nào?",
+      "question": "K-fold cross-validation với k=5 tạo năm điểm số. Nhóm lập khoảng tin cậy bằng cách coi năm điểm là năm lần đo i.i.d. Tại sao giả định độc lập đáng nghi?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Tiếp tục thu thập dữ liệu nếu chi phí hợp lý và kiểm tra đường cong có bão hòa"
+          "text": "Các mô hình giữa các fold được huấn luyện trên nhiều mẫu trùng nhau nên sai số ở các fold có thể phụ thuộc."
         },
         {
           "key": "B",
-          "text": "Dừng đo validation vì train error đã thấp"
+          "text": "Nếu hai fold có cùng cỡ, mọi điểm số của chúng chắc chắn bằng nhau."
         },
         {
           "key": "C",
-          "text": "Đổi ngay thành mô hình có độ phức tạp cao hơn"
+          "text": "Chỉ cần đổi điểm số từ tỷ lệ sang phần trăm để loại phụ thuộc."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Xu hướng cho thấy validation error có thể tiếp tục cải thiện khi giảm phương sai.",
+      "explanation": "Các tập test tách nhau vẫn không làm các mô hình đã fit độc lập, vì phần lớn dữ liệu train lặp lại.",
       "optionExplanations": {
-        "A": "Xu hướng cho thấy validation error có thể tiếp tục cải thiện khi giảm phương sai.",
-        "B": "Train error không cho thấy hiệu năng trên mẫu mới.",
-        "C": "Bằng chứng hiện tại chưa cho thấy thiếu độ phức tạp."
+        "A": "Các tập test tách nhau vẫn không làm các mô hình đã fit độc lập, vì phần lớn dữ liệu train lặp lại.",
+        "B": "Cỡ fold bằng nhau không khiến mẫu, mô hình hoặc mức sai số bằng nhau.",
+        "C": "Đổi đơn vị không thay cấu trúc dữ liệu trùng giữa các lần fit."
       },
-      "takeaways": "Xu hướng cho thấy validation error có thể tiếp tục cải thiện khi giảm phương sai.",
+      "takeaways": "Các tập test tách nhau vẫn không làm các mô hình đã fit độc lập, vì phần lớn dữ liệu train lặp lại.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Learning curve contrast sample volume"
+        "Dependent cross-validation folds and uncertainty"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -2295,15 +2295,15 @@
         "locator": "batch-10/cm/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "cbb6bc99414b8593",
-      "semanticFingerprint": "e9059a25dc78857b",
+      "contentHash": "1f112a809269d8cd",
+      "semanticFingerprint": "080854fb1c6afadc",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.739Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay kết luận từ điểm validation tăng theo kích thước mẫu bằng chẩn đoán khoảng dao động khi các fold chồng lấp."
       }
     },
     {
@@ -2851,23 +2851,23 @@
       "id": "ai20k-codex-10-cm-19",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Loss scale with sample weights",
+      "subtopic": "Effective sample size under unequal weights",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "Ba mẫu có loss 1, 2, 6 và trọng số lần lượt 2, 1, 3. Nếu weighted mean chia tổng trọng số, kết quả xấp xỉ đến 9 chữ số thập phân là bao nhiêu?",
+      "question": "Trong đánh giá có trọng số, dùng chỉ số kích thước mẫu hiệu dụng ESS = (Σw_i)² / Σw_i². Với trọng số [1,1,4], ESS bằng bao nhiêu?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
-        "3.666666667"
+        "2"
       ],
-      "explanation": "Tổng weighted loss là 22, chia 6 rồi làm tròn sau chữ số thứ chín.",
+      "explanation": "Tổng trọng số bằng 6, còn tổng bình phương bằng 1+1+16=18. ESS = 36/18 = 2. Trọng số tập trung làm ESS nhỏ hơn số quan sát thực.",
       "optionExplanations": {},
-      "takeaways": "Tổng weighted loss là 22, chia 6 rồi làm tròn sau chữ số thứ chín.",
+      "takeaways": "Tổng trọng số bằng 6, còn tổng bình phương bằng 1+1+16=18. ESS = 36/18 = 2. Trọng số tập trung làm ESS nhỏ hơn số quan sát thực.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Loss scale with sample weights"
+        "Effective sample size under unequal weights"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -2877,19 +2877,19 @@
         "locator": "batch-10/cm/19"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
-        "expression": "(2*1+1*2+3*6)/(2+1+3)"
+        "expression": "(1+1+4)*(1+1+4)/(1+1+4*4)"
       },
-      "contentHash": "468e0e94319e72a4",
-      "semanticFingerprint": "16cd6040cf491cb8",
+      "contentHash": "4788586bd73de17e",
+      "semanticFingerprint": "8ed19ef7a06c27de",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.740Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: (2*1+1*2+3*6)/(2+1+3)."
+        "notes": "Thay phép trung bình có trọng số bằng tính kích thước hiệu dụng của mẫu có trọng số."
       }
     },
     {
@@ -3424,40 +3424,40 @@
       "id": "ai20k-codex-10-cv-09",
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
-      "subtopic": "Feature pyramid object scale merge",
+      "subtopic": "Background counterfactual image dependence",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Backbone làm giảm mạnh độ phân giải ở tầng sâu. Detector bỏ sót vật thể nhỏ. Phương án kiến trúc nào trực tiếp giữ chi tiết vị trí và bổ sung ngữ nghĩa sâu?",
+      "question": "Bộ phân loại luôn dự báo máy xúc đúng trên công trường nhưng thường sai khi cùng loại máy xuất hiện trong nhà kho. Thử nghiệm nào trực tiếp kiểm ảnh hưởng của nền lên dự báo?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Kết hợp feature map nông độ phân giải cao với đường top-down đã upsample"
+          "text": "Chọn hai bộ ảnh khác nhau về loại máy lẫn nền rồi gộp điểm."
         },
         {
           "key": "B",
-          "text": "Chỉ tăng số class đầu ra"
+          "text": "Tạo cặp ảnh hợp lệ giữ nguyên đối tượng và chỉ thay nền, đo thay đổi dự báo theo cặp."
         },
         {
           "key": "C",
-          "text": "Dùng global pooling trước khi định vị mọi vật thể nhỏ"
+          "text": "Chỉ tăng kích thước ảnh khi cả hai loại nền cùng xuất hiện."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Feature pyramid có thông tin vị trí tốt và ngữ nghĩa từ tầng sâu.",
+      "explanation": "Mỗi cặp giữ bằng chứng về đối tượng cố định để đo độ nhạy của dự báo với nền. Cần kiểm ảnh ghép không tạo artefact bất thường.",
       "optionExplanations": {
-        "A": "Feature pyramid có thông tin vị trí tốt và ngữ nghĩa từ tầng sâu.",
-        "B": "Đổi số lớp không phục hồi chi tiết không gian.",
-        "C": "Pooling toàn cục xóa lưới tọa độ."
+        "A": "Cả đối tượng và nền đều thay đổi nên không cô lập được vai trò của nền.",
+        "B": "Mỗi cặp giữ bằng chứng về đối tượng cố định để đo độ nhạy của dự báo với nền. Cần kiểm ảnh ghép không tạo artefact bất thường.",
+        "C": "Độ phân giải không kiểm chứng được lời giải thích về nền."
       },
-      "takeaways": "Feature pyramid có thông tin vị trí tốt và ngữ nghĩa từ tầng sâu.",
+      "takeaways": "Mỗi cặp giữ bằng chứng về đối tượng cố định để đo độ nhạy của dự báo với nền. Cần kiểm ảnh ghép không tạo artefact bất thường.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
-        "Feature pyramid object scale merge"
+        "Background counterfactual image dependence"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -3467,55 +3467,55 @@
         "locator": "batch-10/cv/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "5427cbb532490df9",
-      "semanticFingerprint": "d808a0568af6c9f4",
+      "contentHash": "4f6bec209fbf5cbb",
+      "semanticFingerprint": "4416582999b10b37",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.740Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay kiến trúc FPN cho vật thể nhỏ bằng chẩn đoán phụ thuộc nền ở bộ phân loại ảnh."
       }
     },
     {
       "id": "ai20k-codex-10-cv-10",
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
-      "subtopic": "Ordinal regression adjacent categories",
+      "subtopic": "Ordinal cumulative probability monotonicity",
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Mô hình ảnh đánh giá mức độ xước theo ba mức có thứ tự. Muốn phạt dự đoán hai mức sai xa nhau hơn dự đoán lệch một mức. Đánh giá nào phù hợp?",
+      "question": "Với ba mức xước 0, 1, 2, hệ thống dùng hai head để ước lượng q₁=P(Y≥1|x) và q₂=P(Y≥2|x). Head cho q₁=0,35 và q₂=0,6. Điều gì cần sửa?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Báo sai số tuyệt đối trên bậc thứ hạng cùng ma trận nhầm lẫn"
+          "text": "Giữ nguyên cả hai vì từng giá trị riêng đều nằm trong [0,1]."
         },
         {
           "key": "B",
-          "text": "Chỉ báo top-1 accuracy"
+          "text": "Buộc q₂≤q₁, chẳng hạn dùng một tham số hóa đơn điệu, rồi hiệu chỉnh lại trên dữ liệu xác thực."
         },
         {
           "key": "C",
-          "text": "Sắp các nhãn theo tên ngẫu nhiên để tính khoảng cách"
+          "text": "Buộc q₁+q₂=1 vì các biến cố loại trừ nhau."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Sai số theo khoảng bậc sử dụng thứ tự, ma trận chỉ ra hướng nhầm.",
+      "explanation": "Biến cố Y≥2 là tập con của Y≥1. Nếu q₂ lớn hơn q₁, xác suất của mức 1 từ hiệu q₁−q₂ sẽ âm.",
       "optionExplanations": {
-        "A": "Sai số theo khoảng bậc sử dụng thứ tự, ma trận chỉ ra hướng nhầm.",
-        "B": "Mọi dự đoán sai đều đóng góp như nhau.",
-        "C": "Khoảng cách sau hoán vị không phản ánh cấp độ xước."
+        "A": "Miền của từng xác suất chưa đủ vì các biến cố lồng nhau.",
+        "B": "Biến cố Y≥2 là tập con của Y≥1. Nếu q₂ lớn hơn q₁, xác suất của mức 1 từ hiệu q₁−q₂ sẽ âm.",
+        "C": "Y≥2 đồng thời thuộc Y≥1, nên hai xác suất tích lũy không có ràng buộc tổng bằng 1."
       },
-      "takeaways": "Sai số theo khoảng bậc sử dụng thứ tự, ma trận chỉ ra hướng nhầm.",
+      "takeaways": "Biến cố Y≥2 là tập con của Y≥1. Nếu q₂ lớn hơn q₁, xác suất của mức 1 từ hiệu q₁−q₂ sẽ âm.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
-        "Ordinal regression adjacent categories"
+        "Ordinal cumulative probability monotonicity"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -3525,15 +3525,15 @@
         "locator": "batch-10/cv/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "0d0efe6adfe9a374",
-      "semanticFingerprint": "4302dca64bdbda75",
+      "contentHash": "75231a8a936557f0",
+      "semanticFingerprint": "aa29653ff7fd6d6f",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.740Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay lại câu đánh giá nhãn thứ bậc bằng kiểm tính nhất quán của mô hình ngưỡng tích lũy."
       }
     },
     {
@@ -3933,23 +3933,23 @@
       "id": "ai20k-codex-10-cv-18",
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
-      "subtopic": "Conv receptive field dilation one axis",
+      "subtopic": "Receptive center spacing across strided blocks",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
-      "question": "Một conv 1D có 4 hệ số kernel, dilation 3, stride 1. Tính độ dài trường tiếp nhận của một output tính cả vị trí khoảng trống.",
+      "question": "Hai tầng CNN nối tiếp có stride theo chiều ngang lần lượt là 2 và 3. Bỏ qua mẫu sát biên. Hai vị trí ngang liền kề ở output cuối có tâm trường tiếp nhận trên ảnh gốc cách nhau bao nhiêu pixel?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
-        "10"
+        "6"
       ],
-      "explanation": "Các offset là 0,3,6,9, nên từ đầu đến cuối bao phủ 10 vị trí.",
+      "explanation": "Dịch một vị trí ở output cuối dịch 3 vị trí ở feature map trung gian. Mỗi vị trí trung gian cách 2 pixel gốc nên khoảng cách tâm là 3 × 2 = 6.",
       "optionExplanations": {},
-      "takeaways": "Các offset là 0,3,6,9, nên từ đầu đến cuối bao phủ 10 vị trí.",
+      "takeaways": "Dịch một vị trí ở output cuối dịch 3 vị trí ở feature map trung gian. Mỗi vị trí trung gian cách 2 pixel gốc nên khoảng cách tâm là 3 × 2 = 6.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
-        "Conv receptive field dilation one axis"
+        "Receptive center spacing across strided blocks"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -3959,19 +3959,19 @@
         "locator": "batch-10/cv/18"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
-        "expression": "1+(4-1)*3"
+        "expression": "2*3"
       },
-      "contentHash": "913578be7ffb2746",
-      "semanticFingerprint": "777e05a955d21534",
+      "contentHash": "dcb6baa7bf9bca3f",
+      "semanticFingerprint": "5c3efca3c756354b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.741Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 1+(4-1)*3."
+        "notes": "Thay phép tính chiều hiệu dụng cùng công thức bằng bài về bước nhảy trường tiếp nhận qua stride."
       }
     },
     {
@@ -4648,40 +4648,40 @@
       "id": "ai20k-codex-10-cl-13",
       "module": "C",
       "topic": "LLM, RAG & Agent",
-      "subtopic": "Beam length comparison likelihood normalization",
+      "subtopic": "Grammar constrained decoding with spanning tokens",
       "difficulty": "Expert",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Beam search dùng tổng log-prob và cho phép chuỗi kết thúc sớm. Vì sao có thể ưu ái câu trả lời quá ngắn?",
+      "question": "Bộ giải mã chỉ được sinh chuỗi JSON khớp ngữ pháp. Tokenizer có token biểu diễn chuỗi gồm dấu ngoặc kép đóng, dấu phẩy và dấu ngoặc kép mở. Muốn cho phép token đó khi hợp lệ mà không mở đường cho chuỗi sai, bộ lọc token nên làm gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Mỗi token thêm có log-prob không dương nên tổng có xu hướng giảm theo độ dài"
+          "text": "Chỉ kiểm ký tự đầu token và cho phép nguyên token nếu ký tự đó hợp lệ."
         },
         {
           "key": "B",
-          "text": "Log-prob mỗi token luôn dương"
+          "text": "Chạy thử toàn bộ phần văn bản mà token sẽ nối thêm qua trạng thái parser hiện tại. Chỉ chấp nhận nếu mọi bước hợp lệ và vẫn có thể hoàn tất ngữ pháp."
         },
         {
           "key": "C",
-          "text": "Beam search không cho chọn EOS"
+          "text": "Cấm mọi token chứa hơn một dấu phân cách JSON."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Tổng thô so các chuỗi khác độ dài có thiên lệch; length normalization là một lựa chọn tùy nhiệm vụ.",
+      "explanation": "Nhiều ký tự trong một token có thể đi qua nhiều trạng thái. Quy tắc kiểm toàn đoạn xét chính xác các chuyển trạng thái đó.",
       "optionExplanations": {
-        "A": "Tổng thô so các chuỗi khác độ dài có thiên lệch; length normalization là một lựa chọn tùy nhiệm vụ.",
-        "B": "Log của xác suất trong (0,1] không dương.",
-        "C": "EOS có thể xuất hiện và kết thúc candidate trong đề."
+        "A": "Các ký tự sau có thể đưa parser vào trạng thái không hợp lệ.",
+        "B": "Nhiều ký tự trong một token có thể đi qua nhiều trạng thái. Quy tắc kiểm toàn đoạn xét chính xác các chuyển trạng thái đó.",
+        "C": "Cách này có thể chặn các token hợp lệ và làm thay đổi khả năng hoàn thành chuỗi dù ngữ pháp cho phép."
       },
-      "takeaways": "Tổng thô so các chuỗi khác độ dài có thiên lệch; length normalization là một lựa chọn tùy nhiệm vụ.",
+      "takeaways": "Nhiều ký tự trong một token có thể đi qua nhiều trạng thái. Quy tắc kiểm toàn đoạn xét chính xác các chuyển trạng thái đó.",
       "hints": [],
       "tags": [
         "bank-group:llm",
-        "Beam length comparison likelihood normalization"
+        "Grammar constrained decoding with spanning tokens"
       ],
       "estimatedTime": 140,
       "score": 1,
@@ -4691,15 +4691,15 @@
         "locator": "batch-10/cl/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "663a176741884cf1",
-      "semanticFingerprint": "eed4a94b900af420",
+      "contentHash": "52d53184c66f0905",
+      "semanticFingerprint": "d66dd32442a6cca4",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.741Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay length bias của tổng log-prob bằng tính đúng của FSA masking theo trạng thái và token đa ký tự."
       }
     },
     {
@@ -5303,23 +5303,23 @@
       "id": "ai20k-codex-10-ci-02",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Error budget monthly decimal",
+      "subtopic": "Error budget burn rate in a window",
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "numerical",
-      "question": "SLO cho phép 0,1% request lỗi trong tháng. Nếu có đúng 200.000 request, tối đa bao nhiêu request lỗi vẫn đạt SLO?",
+      "question": "SLO cho phép tỷ lệ lỗi 0,2%. Trong một cửa sổ có đúng 4.000 request đủ điều kiện và 24 request lỗi. Burn rate được định nghĩa là tỷ lệ lỗi quan sát chia cho tỷ lệ lỗi cho phép. Burn rate bằng bao nhiêu lần?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
-        "200"
+        "3"
       ],
-      "explanation": "Error budget là 200.000 nhân tỷ lệ 0,001.",
+      "explanation": "24/4.000 = 0,006, tức 0,6%. Chia 0,6% cho 0,2% cho burn rate 3 lần.",
       "optionExplanations": {},
-      "takeaways": "Error budget là 200.000 nhân tỷ lệ 0,001.",
+      "takeaways": "24/4.000 = 0,006, tức 0,6%. Chia 0,6% cho 0,2% cho burn rate 3 lần.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Error budget monthly decimal"
+        "Error budget burn rate in a window"
       ],
       "estimatedTime": 75,
       "score": 1,
@@ -5329,19 +5329,19 @@
         "locator": "batch-10/ci/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
-        "expression": "200000*0.001"
+        "expression": "(24/4000)/0.002"
       },
-      "contentHash": "af9612448be75216",
-      "semanticFingerprint": "0c1e2413519afaa0",
+      "contentHash": "fb22fc9414c7bfb3",
+      "semanticFingerprint": "c26758f9586e42c3",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.742Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 200000*0.001."
+        "notes": "Thay error budget tổng tháng bằng tỷ lệ đốt ngân sách của một cửa sổ quan sát."
       }
     },
     {
@@ -5406,40 +5406,40 @@
       "id": "ai20k-codex-10-ci-04",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Safe queued work drop priority",
+      "subtopic": "Queue fairness with per-tenant concurrency",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Queue xử lý video có backlog. Sự kiện cảnh báo mới cần kết quả trong 2 giây, báo cáo tổng hợp có thể đợi 5 phút. Cách thiết kế nào giảm timeout cảnh báo trước?",
+      "question": "Worker đọc video từ nhiều tenant. Khi tenant X gửi đột biến, mọi slot chạy bị X chiếm và các tenant ít tải không còn tiến triển. Mục tiêu là cô lập tải giữa tenant nhưng vẫn tận dụng slot đang rảnh. Thiết kế nào phù hợp?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Tách lane hoặc dùng priority kèm giới hạn chống đói và deadline"
+          "text": "Tách hàng chờ theo tenant, bảo đảm lượt phục vụ hoặc mức đồng thời theo tenant và cho mượn phần rảnh theo quy tắc."
         },
         {
           "key": "B",
-          "text": "Duy nhất FIFO bất kể deadline"
+          "text": "Đảo hàng đợi toàn cục để luôn xử lý tác vụ mới nhất."
         },
         {
           "key": "C",
-          "text": "Tăng retention của log"
+          "text": "Không giới hạn số worker của một tenant vì đã có tổng giới hạn toàn hệ thống."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Giữ năng lực cho việc gấp, quản lý từng mức SLO.",
+      "explanation": "Phân bổ theo tenant tạo cơ hội tiến triển cho tenant nhỏ, còn cho mượn công suất giúp dùng tài nguyên khi tenant khác nhàn.",
       "optionExplanations": {
-        "A": "Giữ năng lực cho việc gấp, quản lý từng mức SLO.",
-        "B": "Job tổng hợp dài có thể giữ head-of-line.",
-        "C": "Giữ log lâu không thay đổi lập lịch."
+        "A": "Phân bổ theo tenant tạo cơ hội tiến triển cho tenant nhỏ, còn cho mượn công suất giúp dùng tài nguyên khi tenant khác nhàn.",
+        "B": "Tenant đột biến vẫn có thể chiếm phần lớn tác vụ mới và tác vụ cũ có thể chờ mãi.",
+        "C": "Tổng giới hạn bảo vệ công suất, nhưng vẫn để một tenant chiếm trọn công suất đó."
       },
-      "takeaways": "Giữ năng lực cho việc gấp, quản lý từng mức SLO.",
+      "takeaways": "Phân bổ theo tenant tạo cơ hội tiến triển cho tenant nhỏ, còn cho mượn công suất giúp dùng tài nguyên khi tenant khác nhàn.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Safe queued work drop priority"
+        "Queue fairness with per-tenant concurrency"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -5449,15 +5449,15 @@
         "locator": "batch-10/ci/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "d14af3282ed9543b",
-      "semanticFingerprint": "8ba726e0877755a7",
+      "contentHash": "090d02b89147a026",
+      "semanticFingerprint": "76048eabf58cdd75",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.742Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay ưu tiên tác vụ theo deadline bằng phép tách head-of-line của hàng đợi theo tenant."
       }
     },
     {
@@ -5468,12 +5468,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Một process phục vụ mỗi model replica dùng 2 GB trọng số và 0,5 GB overhead đều riêng. Container có 5 GB usable, kích hoạt replica thứ ba gây OOM. Quyết định dung lượng nào đúng?",
+      "question": "Container có đúng 5 GB cho trọng số và overhead tĩnh. Mỗi replica riêng cần 2 GB trọng số và 0,5 GB overhead tĩnh, chưa tính vùng nhớ động khi suy luận. Từ đó suy ra gì về khả năng chứa replica?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Giới hạn hai replica theo giả định này và đo headroom cho request"
+          "text": "Về bộ nhớ tĩnh, tối đa hai replica. Khi có request, cần đo thêm vùng nhớ động trước khi chọn số replica thực tế."
         },
         {
           "key": "B",
@@ -5487,13 +5487,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Hai replica đã dùng hết 5 GB; thực tế nên dành dự phòng cho buffer và tăng tải theo tài nguyên.",
+      "explanation": "Hai replica dùng đúng 2 × 2,5 = 5 GB cho phần tĩnh. Ba replica cần 7,5 GB và chắc chắn vượt mức. Hai replica cũng hết dự phòng cho phần động nếu giới hạn này bao gồm bộ nhớ suy luận.",
       "optionExplanations": {
-        "A": "Hai replica đã dùng hết 5 GB; thực tế nên dành dự phòng cho buffer và tăng tải theo tài nguyên.",
+        "A": "Hai replica dùng đúng 2 × 2,5 = 5 GB cho phần tĩnh. Ba replica cần 7,5 GB và chắc chắn vượt mức. Hai replica cũng hết dự phòng cho phần động nếu giới hạn này bao gồm bộ nhớ suy luận.",
         "B": "Đề nói vùng nhớ riêng; cần cơ chế chia sẻ rõ ràng.",
         "C": "Không làm nhỏ trọng số hoặc overhead."
       },
-      "takeaways": "Hai replica đã dùng hết 5 GB; thực tế nên dành dự phòng cho buffer và tăng tải theo tài nguyên.",
+      "takeaways": "Hai replica dùng đúng 2 × 2,5 = 5 GB cho phần tĩnh. Ba replica cần 7,5 GB và chắc chắn vượt mức. Hai replica cũng hết dự phòng cho phần động nếu giới hạn này bao gồm bộ nhớ suy luận.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
@@ -5507,55 +5507,55 @@
         "locator": "batch-10/ci/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "946e32d977fc0217",
-      "semanticFingerprint": "7f287287be6e0e2f",
+      "contentHash": "d9414ec46ff930e1",
+      "semanticFingerprint": "9f05bd0bd66bb87a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.742Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu trần hai replica chỉ cho bộ nhớ tĩnh, không khẳng định hai replica phục vụ được."
       }
     },
     {
       "id": "ai20k-codex-10-ci-06",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Temporary model unavailability queue expiry",
+      "subtopic": "Multiplicative nested retry attempts",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Dịch vụ async có job phải hoàn thành trong 10 phút. Sau outage 1 giờ, worker khôi phục. Quy tắc nào tránh tiêu tài nguyên vào mọi job hết hạn?",
+      "question": "Client gọi gateway tối đa 3 attempt, tính cả lần đầu. Mỗi attempt của gateway gọi service tối đa 3 attempt, cũng tính cả lần đầu. Nếu mọi attempt lỗi và không có cơ chế ngắt ở tầng khác, một yêu cầu của người dùng gây tối đa bao nhiêu lời gọi tới service?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Kiểm deadline trước khi chạy, đánh dấu hết hạn theo contract và báo trạng thái cho caller"
+          "text": "3"
         },
         {
           "key": "B",
-          "text": "Retry vô hạn theo thứ tự đến"
+          "text": "6"
         },
         {
           "key": "C",
-          "text": "Xóa job hết hạn mà giữ trạng thái đang xử lý"
+          "text": "9"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "Loại việc quá hạn minh bạch và dành năng lực cho job còn hữu ích.",
+      "explanation": "Mỗi lần trong 3 lần gọi gateway có thể khởi tạo 3 lời gọi service. Tổng tối đa là 3 × 3 = 9.",
       "optionExplanations": {
-        "A": "Loại việc quá hạn minh bạch và dành năng lực cho job còn hữu ích.",
-        "B": "Backlog cũ làm tăng trễ cho job mới.",
-        "C": "Caller không biết công việc kết thúc."
+        "A": "Đây chỉ là số lần gọi từ client tới gateway.",
+        "B": "Số lần gọi service phải tính 3 attempt trong từng lượt gọi tới gateway, không cộng ngân sách của hai tầng.",
+        "C": "Mỗi lần trong 3 lần gọi gateway có thể khởi tạo 3 lời gọi service. Tổng tối đa là 3 × 3 = 9."
       },
-      "takeaways": "Loại việc quá hạn minh bạch và dành năng lực cho job còn hữu ích.",
+      "takeaways": "Mỗi lần trong 3 lần gọi gateway có thể khởi tạo 3 lời gọi service. Tổng tối đa là 3 × 3 = 9.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Temporary model unavailability queue expiry"
+        "Multiplicative nested retry attempts"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -5565,15 +5565,15 @@
         "locator": "batch-10/ci/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "a2338e73a5d7a04c",
-      "semanticFingerprint": "12a9e3230665a93f",
+      "contentHash": "f814c82612ee051c",
+      "semanticFingerprint": "6d1c3c32b6b16053",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.742Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay bỏ việc quá hạn bằng định lượng khuếch đại số attempt từ retry lồng nhau."
       }
     },
     {
@@ -5639,7 +5639,7 @@
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
       "subtopic": "Cost idle capacity normalized utilization",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "targetTrack": "Level 3 → 4",
       "questionType": "numerical",
       "question": "Một GPU được cấp phát liên tục 24 giờ, chỉ có workload trong 6 giờ. Tỷ lệ giờ có workload theo phần trăm là bao nhiêu?",
@@ -5656,7 +5656,7 @@
         "bank-group:mlops",
         "Cost idle capacity normalized utilization"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 50,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5664,7 +5664,7 @@
         "locator": "batch-10/ci/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "arithmetic",
@@ -5673,10 +5673,10 @@
       "contentHash": "02452dbc8f116dc8",
       "semanticFingerprint": "a2c6777ab4e37ebb",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.743Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu phép tính và đáp án bằng QA số học: 100*6/24."
+        "notes": "Đổi nhãn Easy cho phép tính tỷ lệ một bước."
       }
     },
     {
@@ -6089,40 +6089,40 @@
       "id": "ai20k-codex-10-d-07",
       "module": "D",
       "topic": "Logic, Responsible AI & Product",
-      "subtopic": "Rare group metric uncertainty",
+      "subtopic": "Missing outcomes bounded accuracy",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Báo cáo chính xác 100% cho một nhóm có 3 mẫu đánh giá. Khi so với nhóm có 1.000 mẫu, công bố thêm gì?",
+      "question": "Trong pilot, 70 trên 100 tác vụ đã có nhãn kết quả, với 63 tác vụ đúng. 30 nhãn còn thiếu có thể thuộc bất kỳ kết quả nào. Cận dưới và cận trên của tỷ lệ đúng trên toàn bộ đúng 100 tác vụ này là gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Cỡ mẫu và mức bất định theo nhóm"
+          "text": "63% đến 93%"
         },
         {
           "key": "B",
-          "text": "Một chữ số thập phân nữa"
+          "text": "Chính xác 90%"
         },
         {
           "key": "C",
-          "text": "Chỉ một điểm chung ngoài báo cáo nhóm"
+          "text": "70% đến 100%"
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Điểm trên 3 mẫu phụ thuộc mạnh từng trường hợp.",
+      "explanation": "Nếu toàn bộ 30 ca thiếu đều sai thì có 63 ca đúng. Nếu tất cả đúng thì có 93. Cả hai chia cho 100 ca.",
       "optionExplanations": {
-        "A": "Điểm trên 3 mẫu phụ thuộc mạnh từng trường hợp.",
-        "B": "Không tăng lượng thông tin thực tế.",
-        "C": "Che bất định và khác biệt giữa các nhóm."
+        "A": "Nếu toàn bộ 30 ca thiếu đều sai thì có 63 ca đúng. Nếu tất cả đúng thì có 93. Cả hai chia cho 100 ca.",
+        "B": "63/70 là tỷ lệ trong các ca biết nhãn. Chưa có giả thiết để áp tỷ lệ đó cho 30 ca thiếu.",
+        "C": "70 là số ca có nhãn. Trong số đó đã biết 7 ca sai, nên không thể đạt 100% trên toàn bộ."
       },
-      "takeaways": "Điểm trên 3 mẫu phụ thuộc mạnh từng trường hợp.",
+      "takeaways": "Nếu toàn bộ 30 ca thiếu đều sai thì có 63 ca đúng. Nếu tất cả đúng thì có 93. Cả hai chia cho 100 ca.",
       "hints": [],
       "tags": [
         "bank-group:logic",
-        "Rare group metric uncertainty"
+        "Missing outcomes bounded accuracy"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -6132,15 +6132,15 @@
         "locator": "batch-10/d/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7d22cd9efb874ddc",
-      "semanticFingerprint": "dd3a5532d1c6e1e9",
+      "contentHash": "4c1435ab3d8f787a",
+      "semanticFingerprint": "2c1f64f699a2ae75",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.743Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay kết luận từ ba mẫu bằng bài kiểm tác động của mẫu thiếu nhãn kết quả."
       }
     },
     {
@@ -6437,40 +6437,40 @@
       "id": "ai20k-codex-10-d-13",
       "module": "D",
       "topic": "Logic, Responsible AI & Product",
-      "subtopic": "Diversity selection vs raw feedback",
+      "subtopic": "Randomized response prevalence estimator",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Chỉ các khách đã bấm nút báo lỗi mới vào mẫu review. Muốn ước lượng tỷ lệ lỗi toàn bộ traffic, thay đổi gì?",
+      "question": "Khảo sát ẩn danh dùng cơ chế sau. Với xác suất 1/2, người trả lời chọn Có/Không đúng sự thật. Nếu không rơi vào nhánh đó, họ tung đồng xu công bằng và trả lời Có nếu ngửa. Nếu tỷ lệ Có theo kỳ vọng là 35%, tỷ lệ Có thật của quần thể theo mô hình là bao nhiêu?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Lấy mẫu đại diện trên toàn traffic, kể cả khách không phản hồi"
+          "text": "10%"
         },
         {
           "key": "B",
-          "text": "Lấy thêm nhiều lượt đã bấm nút"
+          "text": "20%"
         },
         {
           "key": "C",
-          "text": "Chia báo lỗi cho số reviewer"
+          "text": "35%"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Cơ chế chọn mẫu theo lỗi cảm nhận làm tỷ lệ hiện tại lệch.",
+      "explanation": "Gọi p là tỷ lệ Có thật. Ta có 0,35 = 0,5p + 0,5 × 0,5, suy ra p = 0,2.",
       "optionExplanations": {
-        "A": "Cơ chế chọn mẫu theo lỗi cảm nhận làm tỷ lệ hiện tại lệch.",
-        "B": "Không sửa nguồn thiên lệch.",
-        "C": "Mẫu số không phải tổng lượt sử dụng."
+        "A": "Nhánh tung xu tạo nền 25%. Phần 10 điểm phần trăm còn lại đến từ một nửa mẫu trả lời thật, nên phải nhân đôi.",
+        "B": "Gọi p là tỷ lệ Có thật. Ta có 0,35 = 0,5p + 0,5 × 0,5, suy ra p = 0,2.",
+        "C": "Tỷ lệ này còn gồm câu trả lời Có do tung xu."
       },
-      "takeaways": "Cơ chế chọn mẫu theo lỗi cảm nhận làm tỷ lệ hiện tại lệch.",
+      "takeaways": "Gọi p là tỷ lệ Có thật. Ta có 0,35 = 0,5p + 0,5 × 0,5, suy ra p = 0,2.",
       "hints": [],
       "tags": [
         "bank-group:logic",
-        "Diversity selection vs raw feedback"
+        "Randomized response prevalence estimator"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -6480,15 +6480,15 @@
         "locator": "batch-10/d/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "03a4fa903c8b644a",
-      "semanticFingerprint": "559d7dd46e9e136a",
+      "contentHash": "84648e887b923a80",
+      "semanticFingerprint": "1e5209d517300c4c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.743Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay thu mẫu đại diện sau phản hồi tự chọn bằng suy luận với randomized response có quy tắc xác định."
       }
     },
     {
@@ -6554,7 +6554,7 @@
       "module": "D",
       "topic": "Logic, Responsible AI & Product",
       "subtopic": "Definition adverse impact denominator",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Cần so tỷ lệ được model đề xuất theo nhóm. Nhóm G có nhiều người được đề xuất hơn, nhưng số ứng viên cũng gấp nhiều lần. Nên so gì?",
@@ -6588,7 +6588,7 @@
         "bank-group:logic",
         "Definition adverse impact denominator"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -6596,15 +6596,15 @@
         "locator": "batch-10/d/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "3345d2f964e7b3a6",
       "semanticFingerprint": "a9f76651ec3595a6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.744Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Dễ nếu chỉ chọn mẫu số nhóm đã nêu. Đổi nhãn Medium phù hợp diễn giải tỷ lệ."
       }
     },
     {
@@ -7018,7 +7018,7 @@
       "subtopic": "Unique sorted value-pair count",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
-      "question": "Viết count_pairs(values, target) đếm số cặp giá trị phân biệt (a,b), a≤b, có tổng target. Mỗi cặp dùng hai vị trí khác nhau trong list đã sắp xếp. Một cặp giá trị chỉ tính một lần dù có nhiều cách chọn vị trí.",
+      "question": "Viết count_pairs(values, target) đếm số cặp giá trị khác nhau theo nghĩa cặp (a,b) duy nhất, với a≤b và a+b=target, lấy từ list đã sắp xếp. Hai giá trị được phép bằng nhau nếu lấy từ hai vị trí khác nhau.",
       "explanation": "Dùng hai con trỏ từ hai đầu. Nếu tổng nhỏ thì tăng đầu trái, nếu lớn thì giảm đầu phải. Khi bằng đích, tăng bộ đếm rồi bỏ mọi bản sao của hai giá trị đã khớp.",
       "takeaways": "Tính theo cặp giá trị yêu cầu bỏ các bản sao, nhưng (a,a) chỉ hợp lệ khi có ít nhất hai vị trí.",
       "rubric": [
@@ -7029,7 +7029,7 @@
         "problemStatement": "Viết count_pairs(values, target) đếm số cặp giá trị phân biệt (a,b), a≤b, có tổng target. Mỗi cặp dùng hai vị trí khác nhau trong list đã sắp xếp. Một cặp giá trị chỉ tính một lần dù có nhiều cách chọn vị trí.",
         "inputSpec": "List số nguyên không giảm và số nguyên target.",
         "outputSpec": "Số cặp giá trị hợp lệ.",
-        "constraints": "0 ≤ len(values) ≤ 100.000. Không sửa list.",
+        "constraints": "0 ≤ len(values) ≤ 100.000. Không sửa list. Cần O(n) thời gian và O(1) bộ nhớ bổ sung, với n = len(values).",
         "samples": [
           {
             "input": "[[1,1,2,2,3,3,4,5],6]",
@@ -7081,15 +7081,15 @@
         "locator": "batch-10/coding/ai20k-codex-10-coding-pair-count"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "bddf02e16e97ad01",
-      "semanticFingerprint": "e4417012d89792eb",
+      "contentHash": "d24e1ea32ba01a7b",
+      "semanticFingerprint": "75fe76775087463b",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:26:31.745Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lời giải và độ phức tạp; bank:review yêu cầu chạy toàn bộ ca mẫu và ca ẩn bằng Docker."
+        "notes": "Làm rõ cặp giá trị có thể bằng nhau miễn dùng hai vị trí; công khai ràng buộc độ phức tạp đã dùng để chấm."
       }
     },
     {

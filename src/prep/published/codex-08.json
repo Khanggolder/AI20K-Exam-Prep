@@ -1157,7 +1157,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Python dataclass slots tradeoff",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Nhiều instance Python lặp cùng layout field; bạn cân nhắc __slots__ để giảm overhead. Đổi lại cần kiểm tra hạn chế nào?",
@@ -1191,7 +1191,7 @@
         "bank-group:programming",
         "Python dataclass slots tradeoff"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1199,15 +1199,15 @@
         "locator": "batch-08/bp/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "011dee7564ef8394",
       "semanticFingerprint": "8aebe48c8bc109aa",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.794Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -1223,7 +1223,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Gắn đúng timezone nguồn cho naive trước, chuẩn hóa cả hai về mốc đồng nhất"
+          "text": "Diễn giải naive theo múi giờ nguồn thật, xử lý giờ mơ hồ hoặc không tồn tại theo contract, rồi so sánh hai instant."
         },
         {
           "key": "B",
@@ -1237,13 +1237,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Naive thiếu thông tin để xác định instant và không thể so trực tiếp theo trục thời gian.",
+      "explanation": "Naive không xác định instant nếu thiếu múi giờ. Khi giờ địa phương bị lặp hoặc bị nhảy qua vì DST, cần thêm thông tin hoặc chính sách rõ. Sau đó có thể đổi cả hai sang UTC để so.",
       "optionExplanations": {
-        "A": "Naive thiếu thông tin để xác định instant và không thể so trực tiếp theo trục thời gian.",
+        "A": "Naive không xác định instant nếu thiếu múi giờ. Khi giờ địa phương bị lặp hoặc bị nhảy qua vì DST, cần thêm thông tin hoặc chính sách rõ. Sau đó có thể đổi cả hai sang UTC để so.",
         "B": "Hai giờ local khác timezone có thể không cùng thứ tự instant.",
         "C": "Không thêm thông tin timezone gốc."
       },
-      "takeaways": "Naive thiếu thông tin để xác định instant và không thể so trực tiếp theo trục thời gian.",
+      "takeaways": "Naive không xác định instant nếu thiếu múi giờ. Khi giờ địa phương bị lặp hoặc bị nhảy qua vì DST, cần thêm thông tin hoặc chính sách rõ. Sau đó có thể đổi cả hai sang UTC để so.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -1257,15 +1257,15 @@
         "locator": "batch-08/bp/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "3a0f9a513d00f8eb",
+      "contentHash": "a164791532ed5038",
       "semanticFingerprint": "4feca08ba0d2d249",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.794Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ giờ nguồn phải ánh xạ duy nhất sang instant, hoặc cần policy phân giải DST."
       }
     },
     {
@@ -1467,7 +1467,7 @@
         },
         {
           "key": "C",
-          "text": "Bỏ mọi cạnh weight 0 rồi suy đường BFs"
+          "text": "Bỏ mọi cạnh trọng số 0 rồi dùng BFS."
         }
       ],
       "correctAnswers": [
@@ -1493,15 +1493,15 @@
         "locator": "batch-08/bp/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "1cd401480aef3d3a",
+      "contentHash": "e4c3dc8bd9f1f7bb",
       "semanticFingerprint": "e4f719b52a3eca81",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.794Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Sửa typo và nêu lý do BFS không thay việc biểu diễn cạnh trọng số 0."
       }
     },
     {
@@ -1566,40 +1566,40 @@
       "id": "ai20k-codex-08-bp-14",
       "module": "B",
       "topic": "Python & Thuật toán",
-      "subtopic": "Heap pruning processing stale deadlines",
+      "subtopic": "Compacting a scheduler heap with excess tombstones",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Scheduler cancel nhiều task bằng cách đánh dấu invalid nhưng heap vẫn còn entry. Khi pop một task, xử lý dấu invalid thế nào?",
+      "question": "Scheduler lazy deletion đã bỏ đúng task hủy khi pop, nhưng heap còn 10.000 mục, chỉ 200 mục đang có hiệu lực. Làm gì để giảm bộ nhớ mà vẫn giữ mọi task sống và đúng thứ tự ưu tiên?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Bỏ entry không còn hợp lệ và tiếp tục pop tới entry current đầu tiên"
+          "text": "Bỏ 9.800 mục đầu theo thứ tự trong list backing của heap."
         },
         {
           "key": "B",
-          "text": "Chạy task invalid rồi đánh dấu lại"
+          "text": "Lấy đúng các mục có hiệu lực từ sổ task, dựng heap mới bằng heapify rồi thay heap cũ khi đã đồng bộ với cập nhật."
         },
         {
           "key": "C",
-          "text": "Xóa toàn bộ heap khi gặp invalid"
+          "text": "Chỉ đổi priority của mọi mục hủy thành giá trị rất lớn."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Lazy deletion tránh chạy task đã hủy và vẫn giữ invariant heap.",
+      "explanation": "heapify xây lại thứ tự ưu tiên theo khóa của các mục còn sống. Thay heap đúng thời điểm tránh bỏ sót task vừa thêm hoặc hủy.",
       "optionExplanations": {
-        "A": "Lazy deletion tránh chạy task đã hủy và vẫn giữ invariant heap.",
-        "B": "Hủy không được tôn trọng.",
-        "C": "Làm mất task còn hợp lệ."
+        "A": "List backing của heap không cho biết mục nào đã bị hủy. Có thể bỏ nhầm task sống.",
+        "B": "heapify xây lại thứ tự ưu tiên theo khóa của các mục còn sống. Thay heap đúng thời điểm tránh bỏ sót task vừa thêm hoặc hủy.",
+        "C": "Cách này vẫn giữ tombstone trong bộ nhớ, không giảm số mục."
       },
-      "takeaways": "Lazy deletion tránh chạy task đã hủy và vẫn giữ invariant heap.",
+      "takeaways": "heapify xây lại thứ tự ưu tiên theo khóa của các mục còn sống. Thay heap đúng thời điểm tránh bỏ sót task vừa thêm hoặc hủy.",
       "hints": [],
       "tags": [
         "bank-group:programming",
-        "Heap pruning processing stale deadlines"
+        "Compacting a scheduler heap with excess tombstones"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -1609,15 +1609,15 @@
         "locator": "batch-08/bp/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "02a375eb112b3a65",
-      "semanticFingerprint": "cf679e7a576d6fbe",
+      "contentHash": "5ac9f938d5680cf2",
+      "semanticFingerprint": "7445d0a724e7a449",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.794Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng kỹ thuật bỏ mục heap lỗi thời ở lúc pop. Thay bằng kiểm soát bộ nhớ heap khi lazy deletion để lại nhiều tombstone."
       }
     },
     {
@@ -1625,7 +1625,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Hash bucket amortization tradeoff",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Một hash table có load factor cao và nhiều va chạm. Rehash sang nhiều bucket hơn có lợi gì và tốn gì?",
@@ -1659,7 +1659,7 @@
         "bank-group:programming",
         "Hash bucket amortization tradeoff"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1667,15 +1667,15 @@
         "locator": "batch-08/bp/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "9245d29a18a56294",
       "semanticFingerprint": "0386674319b4a634",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.794Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -2382,7 +2382,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Muốn lấy event từ đầu tháng 3 tới trước đầu tháng 4 trên cột timestamp. Predicate nào tránh phải đoán precision cuối ngày?",
+      "question": "Cột timestamp UTC cần lọc trọn tháng 3 của một năm đã chọn. start_march và start_april là 00:00 UTC ngày đầu hai tháng cùng năm. Điều kiện nào không phụ thuộc độ chính xác phần lẻ của giây?",
       "codeSnippet": "",
       "options": [
         {
@@ -2421,15 +2421,15 @@
         "locator": "batch-08/bd/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "dd28b6e5f5346b2f",
-      "semanticFingerprint": "38d4cc8bf8c3e0bc",
+      "contentHash": "80c5c6dc6b92dd55",
+      "semanticFingerprint": "cdcb753b5256bb61",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.796Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cố định cận theo UTC và cùng năm để điều kiện khoảng thời gian xác định."
       }
     },
     {
@@ -2611,7 +2611,7 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "SQL transaction deadlock retry scope",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Một transaction nhiều update bị database hủy do deadlock. Nếu retry nghiệp vụ được phép, đơn vị retry nào giữ nhất quán?",
@@ -2645,7 +2645,7 @@
         "bank-group:data",
         "SQL transaction deadlock retry scope"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2653,15 +2653,15 @@
         "locator": "batch-08/bd/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "27224ec2133a3b05",
       "semanticFingerprint": "88bc849a0246e499",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.796Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -2949,7 +2949,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Train và validation đều thấp, nhưng validation tăng rõ rệt mỗi khi bổ sung dữ liệu cùng miền. Kết luận nào hợp lý trước khi đầu tư data collection?",
+      "question": "Điểm train và validation đều thấp theo metric càng cao càng tốt, nhưng điểm validation tăng rõ rệt mỗi khi bổ sung dữ liệu cùng miền. Kết luận nào hợp lý trước khi đầu tư data collection?",
       "codeSnippet": "",
       "options": [
         {
@@ -2988,15 +2988,15 @@
         "locator": "batch-08/cm/4"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "a327b7876e5a00c8",
-      "semanticFingerprint": "c0dce80c3e6ab1d0",
+      "contentHash": "e29ba0230e36c63c",
+      "semanticFingerprint": "c151cdfadada4370",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.796Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt score càng cao càng tốt và loss càng thấp càng tốt."
       }
     },
     {
@@ -3029,7 +3029,7 @@
       "explanation": "Giữ quan hệ đơn điệu dù hàm có thể phẳng ở một số khoảng.",
       "optionExplanations": {
         "A": "Giữ quan hệ đơn điệu dù hàm có thể phẳng ở một số khoảng.",
-        "B": "Isotonic có thể là hàm bậc thang.",
+        "B": "Đơn điệu không giảm cho phép đoạn phẳng và không buộc slope 1 hay mô hình tuyến tính toàn miền.",
         "C": "Hạ một số xác suất không có nghĩa mapping tổng thể phải nghịch biến."
       },
       "takeaways": "Giữ quan hệ đơn điệu dù hàm có thể phẳng ở một số khoảng.",
@@ -3046,15 +3046,15 @@
         "locator": "batch-08/cm/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "5c4d9c48f1596360",
       "semanticFingerprint": "234c6ba3ef1aa095",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.796Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Lý do nhiễu phải phù hợp cả isotonic dạng bậc và nội suy tuyến tính."
       }
     },
     {
@@ -3468,7 +3468,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Sensitivity analysis distribution shifts",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Offline score rất tốt khi train và test đều có dữ liệu sạch. Production thường thiếu 20% feature do upstream. Thiết kế đánh giá stress test nào hợp lý?",
@@ -3502,7 +3502,7 @@
         "bank-group:ml",
         "Sensitivity analysis distribution shifts"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3510,15 +3510,15 @@
         "locator": "batch-08/cm/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "f9e8079590c32251",
       "semanticFingerprint": "0d3b0ca99aeb38b4",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.797Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -3526,7 +3526,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Causal policy cost proxy shift",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Muốn dùng model dự đoán khả năng tương tác để quyết định gửi ưu đãi, nhưng đối tượng vốn đã mua cũng có score cao. Metric nào hẹp hơn để nhắm hiệu quả biên của ưu đãi?",
@@ -3560,7 +3560,7 @@
         "bank-group:ml",
         "Causal policy cost proxy shift"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3568,15 +3568,15 @@
         "locator": "batch-08/cm/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "cac53c3bc784dfd8",
       "semanticFingerprint": "39ac60144afb3c88",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.797Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -3935,12 +3935,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Dùng Conv1D kernel 3 cho dự đoán streaming tại t. Muốn output dùng t,t−1,t−2, không dùng tương lai. Padding/mask nên thế nào?",
+      "question": "Conv1D có kernel 3, stride 1, dilation 1 và cần một output cho mỗi timestep. Output ở t chỉ được dùng t,t−1,t−2. Cấu hình nào đúng?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Pad chỉ phía trái theo receptive field cần và cấu hình khai thác hiện tại/quá khứ"
+          "text": "Pad 2 vị trí chỉ ở bên trái; cửa sổ ứng với output t kết thúc ở phần tử t."
         },
         {
           "key": "B",
@@ -3954,13 +3954,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Không tạo cửa sổ có t+1 trong đầu vào mỗi output online.",
+      "explanation": "Với hai vị trí pad trái, cửa sổ dài 3 luôn kết thúc tại input hiện tại. Hai phần tử còn lại thuộc quá khứ hoặc padding ở đầu chuỗi.",
       "optionExplanations": {
-        "A": "Không tạo cửa sổ có t+1 trong đầu vào mỗi output online.",
+        "A": "Với hai vị trí pad trái, cửa sổ dài 3 luôn kết thúc tại input hiện tại. Hai phần tử còn lại thuộc quá khứ hoặc padding ở đầu chuỗi.",
         "B": "Với kernel 3 có thể nhìn t+1.",
         "C": "Không tự bảo đảm train và stream cùng thông tin khả dụng."
       },
-      "takeaways": "Không tạo cửa sổ có t+1 trong đầu vào mỗi output online.",
+      "takeaways": "Với hai vị trí pad trái, cửa sổ dài 3 luôn kết thúc tại input hiện tại. Hai phần tử còn lại thuộc quá khứ hoặc padding ở đầu chuỗi.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
@@ -3974,15 +3974,15 @@
         "locator": "batch-08/cv/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "7e5623d429253c9d",
-      "semanticFingerprint": "04491bf37eebb006",
+      "contentHash": "6fb8c2bd3eb9d06f",
+      "semanticFingerprint": "ee9444fff8838620",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.797Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Chỉ rõ stride và dilation đều 1 cùng phép căn output, để receptive field đúng ba thời điểm yêu cầu."
       }
     },
     {
@@ -4106,7 +4106,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Instance segmentation matching two objects",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Hai mask dự đoán cùng trỏ vào một instance thật, instance thứ hai bỏ sót. Vì sao metric per-image pixel hợp có thể hữu ích nhưng chưa đủ cho nhiệm vụ đếm cá thể?",
@@ -4140,7 +4140,7 @@
         "bank-group:dlcv",
         "Instance segmentation matching two objects"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4148,57 +4148,57 @@
         "locator": "batch-08/cv/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "2dc81fb4707b7e52",
       "semanticFingerprint": "81955a67ceb37b62",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.798Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
       "id": "ai20k-codex-08-cv-10",
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
-      "subtopic": "Model batch-dependent outputs diagnosis",
-      "difficulty": "Expert",
+      "subtopic": "Detecting accidental normalization over image batch axis",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Trong inference, ảnh đầu ra khác khi ghép batch với ảnh khác dù input cùng. Bên cạnh randomness, kiểm tra điều kiện nào đáng làm nhất nếu có lớp giữ train behavior?",
+      "question": "Một toán tử chuẩn hóa dự kiến tính mean riêng cho từng ảnh và từng kênh, trên tensor N×C×H×W. Nó hiện tính mean trên trục N,H,W rồi trừ khỏi tensor. Vì sao cùng ảnh đổi kết quả khi thêm ảnh khác, và cần sửa trục nào?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Các lớp phụ thuộc batch, như BatchNorm ở train mode, và chế độ eval inference"
+          "text": "Vì trục C bị bỏ. Cần tính mean qua C,H,W để mọi kênh và ảnh dùng chung một thống kê."
         },
         {
           "key": "B",
-          "text": "Chỉ đổi kích thước file JPEG trên disk"
+          "text": "Vì N lẫn nhiều ảnh. Tính mean chỉ trên H,W, giữ hai chiều singleton để broadcast theo từng ảnh và kênh."
         },
         {
           "key": "C",
-          "text": "Thêm một ảnh ngẫu nhiên khác để nhiễu ổn định"
+          "text": "Vì tensor có W ở cuối; chuyển sang NHWC mà vẫn lấy trung bình qua batch."
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Thống kê batch có thể làm activation ảnh đó thay đổi tùy các mẫu đi cùng.",
+      "explanation": "Rút H,W cho shape (N,C,1,1). Mọi ảnh có thống kê độc lập, nên thêm ảnh khác không làm đổi mean của ảnh đang xét.",
       "optionExplanations": {
-        "A": "Thống kê batch có thể làm activation ảnh đó thay đổi tùy các mẫu đi cùng.",
-        "B": "Cùng input tensor vẫn có vấn đề theo batch.",
-        "C": "Không loại phụ thuộc batch ngoài ý muốn."
+        "A": "Gộp C thay đổi yêu cầu từng kênh. Các trục cần rút gọn là H và W.",
+        "B": "Rút H,W cho shape (N,C,1,1). Mọi ảnh có thống kê độc lập, nên thêm ảnh khác không làm đổi mean của ảnh đang xét.",
+        "C": "Đổi thứ tự vật lý của trục không loại phụ thuộc do lấy mean qua nhiều ảnh."
       },
-      "takeaways": "Thống kê batch có thể làm activation ảnh đó thay đổi tùy các mẫu đi cùng.",
+      "takeaways": "Rút H,W cho shape (N,C,1,1). Mọi ảnh có thống kê độc lập, nên thêm ảnh khác không làm đổi mean của ảnh đang xét.",
       "hints": [],
       "tags": [
         "bank-group:dlcv",
-        "Model batch-dependent outputs diagnosis"
+        "Detecting accidental normalization over image batch axis"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4206,15 +4206,15 @@
         "locator": "batch-08/cv/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "a1ec01e4ac6959ef",
-      "semanticFingerprint": "62778df1a32e3dec",
+      "contentHash": "7ac1a91e20af3d6f",
+      "semanticFingerprint": "e5be38fd8e5bee5d",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.798Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng chẩn đoán BatchNorm dùng thống kê batch trong inference/fine-tune. Thay bằng phân biệt trục của phép chuẩn hóa thủ công."
       }
     },
     {
@@ -4569,40 +4569,40 @@
       "id": "ai20k-codex-08-cl-06",
       "module": "C",
       "topic": "LLM, RAG & Agent",
-      "subtopic": "Embedding dimension mismatch migration",
+      "subtopic": "Speculative decoding verification by the target model",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Index hiện lưu vector 768 chiều. Query encoder mới trả 1.024 chiều và search lỗi. Cách xử lý tương thích nào phù hợp?",
+      "question": "Một mô hình nhỏ đề xuất chuỗi token để tăng tốc sinh. Ứng dụng cần giữ phân phối đầu ra của mô hình lớn theo thuật toán speculative sampling chính xác. Bước nào cần có?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Re-embed corpus và deploy index/query encoder đồng bộ phiên bản; giữ đường rollback"
+          "text": "Cho mô hình lớn xác minh token nháp, áp quy tắc nhận/chối và lấy mẫu hiệu chỉnh theo phân phối target."
         },
         {
           "key": "B",
-          "text": "Pad query hoặc cắt 256 chiều rồi coi đã cùng model"
+          "text": "Dùng toàn bộ token nháp mà không gọi mô hình lớn."
         },
         {
           "key": "C",
-          "text": "Ép mọi vector thành scalar tổng"
+          "text": "Chọn token nháp tham lam rồi luôn coi token được chấp nhận nếu cả hai mô hình cùng tokenizer."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Các vector cùng không gian và shape cần trùng contract.",
+      "explanation": "Bản nháp chỉ là đề xuất. Bước hiệu chỉnh sau khi từ chối và quy tắc chấp nhận mới bảo toàn phân phối mục tiêu.",
       "optionExplanations": {
-        "A": "Các vector cùng không gian và shape cần trùng contract.",
-        "B": "Cùng shape không đảm bảo cùng không gian biểu diễn.",
-        "C": "Mất cơ sở tìm tương tự ngữ nghĩa."
+        "A": "Bản nháp chỉ là đề xuất. Bước hiệu chỉnh sau khi từ chối và quy tắc chấp nhận mới bảo toàn phân phối mục tiêu.",
+        "B": "Kết quả lúc đó có phân phối của mô hình nháp, có thể khác target.",
+        "C": "Tokenizer chung không bảo đảm hai phân phối xác suất token giống nhau."
       },
-      "takeaways": "Các vector cùng không gian và shape cần trùng contract.",
+      "takeaways": "Bản nháp chỉ là đề xuất. Bước hiệu chỉnh sau khi từ chối và quy tắc chấp nhận mới bảo toàn phân phối mục tiêu.",
       "hints": [],
       "tags": [
         "bank-group:llm",
-        "Embedding dimension mismatch migration"
+        "Speculative decoding verification by the target model"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -4612,15 +4612,15 @@
         "locator": "batch-08/cl/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "057d5d2401e48020",
-      "semanticFingerprint": "36a8bde9cda7e83d",
+      "contentHash": "ef3a1e7f19fe1437",
+      "semanticFingerprint": "456e6c1743e25aec",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.798Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng cách triển khai đồng bộ encoder/index khi embedding thay đổi. Thay bằng cơ chế speculative decoding kiểm tra bản nháp."
       }
     },
     {
@@ -4685,40 +4685,40 @@
       "id": "ai20k-codex-08-cl-08",
       "module": "C",
       "topic": "LLM, RAG & Agent",
-      "subtopic": "Hallucination contradiction claim granularity",
+      "subtopic": "Claim verification rates with separate missing-evidence class",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Câu trả lời kể 5 fact và một fact trái tài liệu rõ ràng. Chỉ chấm whole-answer “có nguồn” vì citation tồn tại cuối bài. Sửa rubric?",
+      "question": "Rubric phân loại mỗi claim đúng một trạng thái. Trong 20 claim, 11 được nguồn hỗ trợ, 2 bị nguồn phủ định, 7 chưa đủ bằng chứng. Dùng cùng mẫu số là toàn bộ claim, tỷ lệ mâu thuẫn và tỷ lệ thiếu căn cứ lần lượt là bao nhiêu?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Tách claim, đánh giá từng claim được support, contradicted hay chưa đủ evidence"
+          "text": "45% và 0%"
         },
         {
           "key": "B",
-          "text": "Bỏ qua fact trái nguồn nếu bốn fact còn lại đúng"
+          "text": "10% và 35%"
         },
         {
           "key": "C",
-          "text": "Chỉ đếm số citation"
+          "text": "15,38% và 35%"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Tránh một nguồn hợp lệ che claim sai khác trong cùng câu trả lời.",
+      "explanation": "Mâu thuẫn là 2/20. Thiếu căn cứ là 7/20; không được suy từ thiếu căn cứ rằng nguồn đã phủ định claim.",
       "optionExplanations": {
-        "A": "Tránh một nguồn hợp lệ che claim sai khác trong cùng câu trả lời.",
-        "B": "Có thể chấp nhận lỗi quan trọng dù tổng quan có vẻ tốt.",
-        "C": "Count không xác nhận quan hệ evidence–claim."
+        "A": "Gộp hai trạng thái khác nhau thành 9/20 làm mất lý do của lỗi.",
+        "B": "Mâu thuẫn là 2/20. Thiếu căn cứ là 7/20; không được suy từ thiếu căn cứ rằng nguồn đã phủ định claim.",
+        "C": "Tỷ lệ đầu đã chia 2 cho 13 claim có bằng chứng, trái với mẫu số 20 theo đề."
       },
-      "takeaways": "Tránh một nguồn hợp lệ che claim sai khác trong cùng câu trả lời.",
+      "takeaways": "Mâu thuẫn là 2/20. Thiếu căn cứ là 7/20; không được suy từ thiếu căn cứ rằng nguồn đã phủ định claim.",
       "hints": [],
       "tags": [
         "bank-group:llm",
-        "Hallucination contradiction claim granularity"
+        "Claim verification rates with separate missing-evidence class"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -4728,15 +4728,15 @@
         "locator": "batch-08/cl/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "77d000ce982fbe4c",
-      "semanticFingerprint": "e8faeeaecec33193",
+      "contentHash": "8fbef491180a132c",
+      "semanticFingerprint": "dc03dd458a3bcddc",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.798Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng rubric hỗ trợ claim và căn cứ citation. Thay bằng ca tính riêng tỷ lệ mâu thuẫn và tỷ lệ thiếu căn cứ."
       }
     },
     {
@@ -4917,40 +4917,40 @@
       "id": "ai20k-codex-08-cl-12",
       "module": "C",
       "topic": "LLM, RAG & Agent",
-      "subtopic": "State machine monotonic tool plan IDs",
+      "subtopic": "Agent joins distinguishing mandatory and optional tool results",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Kết quả async tool về sau khi user đã đổi các slot đầu vào. Agent sắp ghép response được tạo từ phiên bản intent cũ vào report mới. Chặn thế nào?",
+      "question": "Agent tổng hợp báo cáo từ số liệu kế toán bắt buộc và một bảng ghi chú bổ sung. Hai tool chạy độc lập. Theo contract, số liệu chính phải được xác minh; ghi chú có thể vắng nếu báo rõ. Bảng ghi chú timeout nhưng số liệu đã xác minh đầy đủ. Host nên làm gì?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Gắn tool call với request/state version và chỉ nhận kết quả khớp version đang active"
+          "text": "Trả báo cáo với số liệu đã xác minh, đánh dấu phần ghi chú chưa lấy được."
         },
         {
           "key": "B",
-          "text": "Sắp tool results theo timestamp mới nhất rồi lấy bản về sau cùng"
+          "text": "Coi ghi chú trống là bằng chứng rằng không có ghi chú nào."
         },
         {
           "key": "C",
-          "text": "Đổi tên state để tránh kiểm tra version"
+          "text": "Chặn báo cáo dù phần bắt buộc đã đủ, vì mọi tool phải thành công."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Kết quả cũ phải được bỏ hoặc ghi là stale, không dùng cho state mới.",
+      "explanation": "Điều kiện hoàn tất của phần bắt buộc đã thỏa. Trạng thái của nguồn bổ sung được báo riêng để tránh hiểu nhầm là đã kiểm tra.",
       "optionExplanations": {
-        "A": "Kết quả cũ phải được bỏ hoặc ghi là stale, không dùng cho state mới.",
-        "B": "Bản về muộn có thể thuộc input cũ.",
-        "C": "Tên không ràng buộc kết quả với request."
+        "A": "Điều kiện hoàn tất của phần bắt buộc đã thỏa. Trạng thái của nguồn bổ sung được báo riêng để tránh hiểu nhầm là đã kiểm tra.",
+        "B": "Timeout không xác minh được nguồn rỗng.",
+        "C": "Contract cho phép trả báo cáo khi chỉ thiếu nguồn bổ sung và đã báo rõ."
       },
-      "takeaways": "Kết quả cũ phải được bỏ hoặc ghi là stale, không dùng cho state mới.",
+      "takeaways": "Điều kiện hoàn tất của phần bắt buộc đã thỏa. Trạng thái của nguồn bổ sung được báo riêng để tránh hiểu nhầm là đã kiểm tra.",
       "hints": [],
       "tags": [
         "bank-group:llm",
-        "State machine monotonic tool plan IDs"
+        "Agent joins distinguishing mandatory and optional tool results"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -4960,15 +4960,15 @@
         "locator": "batch-08/cl/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "1e752674400e11cf",
-      "semanticFingerprint": "73fda3df46424569",
+      "contentHash": "a771e78f35a12b98",
+      "semanticFingerprint": "25ea173cfab6912c",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.798Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng cách chặn kết quả tool thuộc revision cũ. Thay bằng điều kiện hoàn tất với nguồn bắt buộc và nguồn bổ sung."
       }
     },
     {
@@ -4983,9 +4983,9 @@
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [],
-      "explanation": "Host xác minh source/URI cuối cùng thuộc tập được phép và quyền truy cập hiện thời trước khi đọc hoặc sử dụng. Lưu provenance, báo nguồn không khả dụng khi bị từ chối, tránh tự tải hoặc đưa text ngoài scope vào context.",
+      "explanation": "Host xác minh quyền và phạm vi với URI ban đầu và từng đích redirect trước khi đi tiếp. Chặn hoặc báo nguồn không khả dụng khi đích ngoài phạm vi, kể cả khi URI đầu hợp lệ. Lưu nguồn được phép đã xác minh trước khi đưa bằng chứng vào context.",
       "optionExplanations": {},
-      "takeaways": "Host xác minh source/URI cuối cùng thuộc tập được phép và quyền truy cập hiện thời trước khi đọc hoặc sử dụng. Lưu provenance, báo nguồn không khả dụng khi bị từ chối, tránh tự tải hoặc đưa text ngoài scope vào context.",
+      "takeaways": "Host xác minh quyền và phạm vi với URI ban đầu và từng đích redirect trước khi đi tiếp. Chặn hoặc báo nguồn không khả dụng khi đích ngoài phạm vi, kể cả khi URI đầu hợp lệ. Lưu nguồn được phép đã xác minh trước khi đưa bằng chứng vào context.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -4999,19 +4999,19 @@
         "locator": "batch-08/cl/13"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "rubric": [
-        "Có kiểm tra quyền và phạm vi cả locator đầu và đích cuối trước khi sử dụng.",
+        "Kiểm tra quyền và phạm vi của URI ban đầu và từng đích redirect trước khi tải hoặc dùng dữ liệu.",
         "Có provenance và fallback rõ khi không có nguồn hợp lệ."
       ],
       "contentHash": "313f6dc9eca35681",
       "semanticFingerprint": "473424e4dd2b13b3",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.799Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Nêu rõ kiểm tra ở mọi bước redirect trước khi fetch để không chạm đích ngoài phạm vi."
       }
     },
     {
@@ -5077,7 +5077,7 @@
       "module": "C",
       "topic": "LLM, RAG & Agent",
       "subtopic": "Agent multi-tool quorum outcome",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Ba worker cùng dùng một backend đã lỗi và cùng trả trạng thái rỗng. Supervisor muốn coi đa số là xác nhận không có dữ liệu. Thiếu bước kiểm tra gì?",
@@ -5111,7 +5111,7 @@
         "bank-group:llm",
         "Agent multi-tool quorum outcome"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5119,15 +5119,15 @@
         "locator": "batch-08/cl/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "f9c2ca871157a224",
       "semanticFingerprint": "081ce34241ee07a0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.799Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -5193,7 +5193,7 @@
       "module": "C",
       "topic": "LLM, RAG & Agent",
       "subtopic": "Lightweight adapter composition conflict",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Hai adapter tối ưu hai style khác nhau. Nhóm định cộng delta của chúng rồi công bố hỗ trợ cả hai vì số chiều khớp. Kiểm tra nào cần nhất?",
@@ -5227,7 +5227,7 @@
         "bank-group:llm",
         "Lightweight adapter composition conflict"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5235,15 +5235,15 @@
         "locator": "batch-08/cl/17"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "61b00e61c2faa100",
       "semanticFingerprint": "e553bd39e79b8da6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.799Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -5540,7 +5540,7 @@
         },
         {
           "key": "B",
-          "text": "Không rủi ro vì half-open chứng minh downstream bay giờ khỏe"
+          "text": "Không rủi ro vì half-open chứng minh downstream bây giờ khỏe"
         },
         {
           "key": "C",
@@ -5570,15 +5570,15 @@
         "locator": "batch-08/ci/6"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "1dff419d083a5839",
+      "contentHash": "5683485f712f9c17",
       "semanticFingerprint": "474af233326972c6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.799Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Sửa lỗi chính tả trong lựa chọn B."
       }
     },
     {
@@ -5643,42 +5643,42 @@
       "id": "ai20k-codex-08-ci-08",
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
-      "subtopic": "Throughput adaptive microbatch scheduling",
-      "difficulty": "Expert",
+      "subtopic": "Batch flush deadline accounting for bounded GPU service time",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Batch service có traffic dạng burst ngắn, p99 tăng do chờ queue. Tối ưu max batch theo GPU có thể cần thêm policy gì?",
+      "question": "Request lâu nhất vào hàng đợi ở 0 ms và cần hoàn tất trước hoặc đúng 100 ms. Một batch sau khi được gửi sang GPU mất tối đa 35 ms đến khi trả kết quả, đã gồm overhead. Chưa có việc khác trên GPU. Muốn bảo đảm deadline trong mô hình này, batch chứa request đó phải được gửi muộn nhất lúc nào?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Điều kiện flush theo deadline của request lâu nhất và cap token/size để tránh queue lâu"
+          "text": "100 ms"
         },
         {
           "key": "B",
-          "text": "Luôn đợi đúng max batch bất kể có đủ request kịp không"
+          "text": "35 ms"
         },
         {
           "key": "C",
-          "text": "Dùng batch size vô hạn để giảm số lần kernel"
+          "text": "65 ms"
         }
       ],
       "correctAnswers": [
-        "A"
+        "C"
       ],
-      "explanation": "Batching không chỉ tối đa hóa GPU, cần giới hạn chờ theo SLO.",
+      "explanation": "Điều kiện thời gian gửi + 35≤100 cho cận 65 ms, kể cả batch chưa đầy.",
       "optionExplanations": {
-        "A": "Batching không chỉ tối đa hóa GPU, cần giới hạn chờ theo SLO.",
-        "B": "Cửa sổ burst kết thúc có thể làm batch chờ lâu.",
-        "C": "Vượt bộ nhớ và delay không bị chặn."
+        "A": "Lúc bắt đầu còn cần tối đa 35 ms để trả kết quả nên vượt deadline.",
+        "B": "Đây là thời gian phục vụ, không phải cận muộn nhất cho thời điểm bắt đầu.",
+        "C": "Điều kiện thời gian gửi + 35≤100 cho cận 65 ms, kể cả batch chưa đầy."
       },
-      "takeaways": "Batching không chỉ tối đa hóa GPU, cần giới hạn chờ theo SLO.",
+      "takeaways": "Điều kiện thời gian gửi + 35≤100 cho cận 65 ms, kể cả batch chưa đầy.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
-        "Throughput adaptive microbatch scheduling"
+        "Batch flush deadline accounting for bounded GPU service time"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5686,15 +5686,15 @@
         "locator": "batch-08/ci/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "69aff51f22ea54aa",
-      "semanticFingerprint": "dd8eda35b325abaf",
+      "contentHash": "92d34b33fdcea7b2",
+      "semanticFingerprint": "4b26650498a6eb09",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.799Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng chỉ định max batch và max queue delay. Thay bằng tính thời điểm flush theo deadline trừ thời gian phục vụ."
       }
     },
     {
@@ -5702,7 +5702,7 @@
       "module": "C",
       "topic": "MLOps & AI Infrastructure",
       "subtopic": "Metrics dimension cardinality",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Metrics time series thêm label user_id hàng triệu giá trị, làm backend giám sát quá tải. Cách giảm cardinality vẫn giữ khả năng điều tra ca lẻ?",
@@ -5736,7 +5736,7 @@
         "bank-group:mlops",
         "Metrics dimension cardinality"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -5744,15 +5744,15 @@
         "locator": "batch-08/ci/9"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "957952a41c0bacb1",
       "semanticFingerprint": "c02f6388648bbf9e",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.799Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh nhãn theo số bước suy luận và kiến thức tiền đề."
       }
     },
     {
@@ -6210,42 +6210,42 @@
       "id": "ai20k-codex-08-d-08",
       "module": "D",
       "topic": "Logic, Responsible AI & Product",
-      "subtopic": "Product hidden downstream workload",
-      "difficulty": "Medium",
+      "subtopic": "Estimating missed errors from a stratified review sample",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
-      "question": "Tính năng sinh báo cáo giảm thao tác viết nhưng tự tạo nhiều phiếu cần chuyên viên xác minh. Muốn đo tác động lên đội chuyên viên, cần metric nào?",
+      "question": "Trong 1.000 báo cáo, bộ lọc gắn cờ 100. Review toàn bộ nhóm gắn cờ tìm đúng 50 báo cáo lỗi. Trong 900 báo cáo còn lại, mẫu ngẫu nhiên 90 báo cáo có 9 lỗi. Nếu ngoại suy tỷ lệ mẫu cho nhóm không gắn cờ, ước lượng bao nhiêu phần trăm báo cáo lỗi bị bộ lọc bỏ sót?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Số ca cần xác minh theo mức khó và tổng giờ chuyên viên, bên cạnh chất lượng cuối"
+          "text": "Khoảng 15,3%"
         },
         {
           "key": "B",
-          "text": "Chỉ đo số report sinh tự động"
+          "text": "Khoảng 64,3%"
         },
         {
           "key": "C",
-          "text": "Chỉ so thời gian tải web"
+          "text": "Khoảng 10%"
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "Đo trực tiếp workload mới do tính năng tạo ra.",
+      "explanation": "Nhóm không gắn cờ có ước lượng 900×9/90=90 lỗi. Tổng lỗi ước lượng là 50+90=140. Tỷ lệ bỏ sót là 90/140≈64,3%.",
       "optionExplanations": {
-        "A": "Đo trực tiếp workload mới do tính năng tạo ra.",
-        "B": "Không phản ánh chi phí xác minh.",
-        "C": "Không đo công việc hậu kiểm."
+        "A": "9/(9+50) trộn số lỗi trong mẫu với số lỗi kiểm hết, bỏ qua việc nhóm không gắn cờ được lấy mẫu 10%.",
+        "B": "Nhóm không gắn cờ có ước lượng 900×9/90=90 lỗi. Tổng lỗi ước lượng là 50+90=140. Tỷ lệ bỏ sót là 90/140≈64,3%.",
+        "C": "9/90 là tỷ lệ lỗi trong nhóm không gắn cờ, chưa phải tỷ lệ bỏ sót trong toàn bộ báo cáo lỗi."
       },
-      "takeaways": "Đo trực tiếp workload mới do tính năng tạo ra.",
+      "takeaways": "Nhóm không gắn cờ có ước lượng 900×9/90=90 lỗi. Tổng lỗi ước lượng là 50+90=140. Tỷ lệ bỏ sót là 90/140≈64,3%.",
       "hints": [],
       "tags": [
         "bank-group:logic",
-        "Product hidden downstream workload"
+        "Estimating missed errors from a stratified review sample"
       ],
-      "estimatedTime": 75,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -6253,15 +6253,15 @@
         "locator": "batch-08/d/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "ae3059909b5f58e2",
-      "semanticFingerprint": "dc30e7686d622dd3",
+      "contentHash": "0c6bcd5455d0e3ee",
+      "semanticFingerprint": "73e582d7d30f5c73",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T06:02:01.800Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cùng cách đo khối lượng hậu kiểm theo giờ chuyên viên và số ca. Thay bằng ước lượng lỗi bị bỏ sót qua mẫu ngẫu nhiên nhóm không cảnh báo."
       }
     },
     {

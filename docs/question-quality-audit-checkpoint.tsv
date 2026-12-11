@@ -770,15 +770,115 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 06	ai20k-codex-06-a-15	đối chiếu đầy đủ	A	A	Factor exp(m) before taking log, remaining terms ≤1	—	—
 06	ai20k-codex-06-a-16	đối chiếu đầy đủ	A	A	Product zero with g nonzero forces λ=0 | difficulty M on context, algebra itself direct	—	—
 06	ai20k-codex-06-a-17	đối chiếu đầy đủ	1.5	1.5	.9*2+.1*(−3)	—	—
-06	ai20k-codex-06-bp-01	kiểm tra có chọn lọc	—	—	—	python	—
-06	ai20k-codex-06-bp-03	kiểm tra có chọn lọc	—	—	—	—	—
-06	ai20k-codex-06-bp-04	kiểm tra có chọn lọc	—	—	—	python	—
-06	ai20k-codex-06-bp-07	kiểm tra có chọn lọc	—	—	—	python	—
-06	ai20k-codex-06-bp-08	kiểm tra có chọn lọc	—	—	—	python	—
-06	ai20k-codex-06-bp-12	kiểm tra có chọn lọc	—	—	—	python	—
-06	ai20k-codex-06-bd-11	kiểm tra có chọn lọc	—	—	—	sql	—
-06	ai20k-codex-06-bd-12	kiểm tra có chọn lọc	—	—	—	sql	—
-06	ai20k-codex-06-bd-13	kiểm tra có chọn lọc	—	—	—	sql	—
+06	ai20k-codex-06-bp-01	đối chiếu đầy đủ	A	A	Nonempty str is true regardless of text	python	—
+06	ai20k-codex-06-bp-02	đối chiếu đầy đủ	A	A	Full slice copies outer list; item replacement independent	python	—
+06	ai20k-codex-06-bp-03	đối chiếu đầy đủ	A	A	Index −1 is last d	python	—
+06	ai20k-codex-06-bp-04	đối chiếu đầy đủ	A	A	Order by lengths 1,3,4	python	—
+06	ai20k-codex-06-bp-05	đối chiếu đầy đủ	A	A	Else runs on normal completion of try, not return or handled exception	—	—
+06	ai20k-codex-06-bp-06	đối chiếu đầy đủ	A	A	endswith accepts tuple of suffixes; second positional arg would be start	python	—
+06	ai20k-codex-06-bp-07	đối chiếu đầy đủ	A	A	Filter evens 2 and 4 then square	python	—
+06	ai20k-codex-06-bp-08	đối chiếu đầy đủ	A	A	Comprehension's x has its own scope	python	—
+06	ai20k-codex-06-bp-09	đối chiếu đầy đủ	A	A	Arguments are evaluated before method lookup call completes	python	—
+06	ai20k-codex-06-bp-10	đối chiếu đầy đủ	A	A	Bound method stores obj; no duplicate self	python	—
+06	ai20k-codex-06-bp-11	đối chiếu đầy đủ	A	A	compare=False excludes field from ordering and equality	python	—
+06	ai20k-codex-06-bp-12	đối chiếu đầy đủ	A	A	Append 2 and 3, stop on default zero	python	—
+06	ai20k-codex-06-bp-13	đối chiếu đầy đủ	A	A	JSON string retains leading zeros and becomes str	python	—
+06	ai20k-codex-06-bp-14	đối chiếu đầy đủ	A	A	Shallow copy snapshots top-level bindings; values immutable	python	—
+06	ai20k-codex-06-bp-15	đối chiếu đầy đủ	A	A	Direct counts efficient if dense modest integer range	—	—
+06	ai20k-codex-06-bp-16	đối chiếu đầy đủ	A	A	One list per vertex and one entry per directed edge	—	—
+06	ai20k-codex-06-bp-17	đối chiếu đầy đủ	A	A	One side does not cross pivot; check its sorted interval	—	Expert → Hard
+06	ai20k-codex-06-bp-18	đối chiếu đầy đủ	A	A	Unique counter resolves priority ties before task is compared	python	—
+06	ai20k-codex-06-bp-19	đối chiếu đầy đủ	A	A	get(A) refreshes A; evict B on insertion of new C	—	—
+06	ai20k-codex-06-bp-20	đối chiếu đầy đủ	A	A	Inject fixed date and remove reliance on real clock	python	—
+06	ai20k-codex-06-bp-21	đối chiếu đầy đủ	A	A	Empty sum has additive identity 0	—	—
+06	ai20k-codex-06-bp-22	đối chiếu đầy đủ	A	A	Distinct ascending input yields empty and n−1 partition under standard first pivot	—	Expert → Hard
+06	ai20k-codex-06-bd-01	đối chiếu đầy đủ	A	A	zeros_like takes existing array shape/dtype and fills zero	python	—
+06	ai20k-codex-06-bd-02	đối chiếu đầy đủ	0.25	0.25	5 points define 4 intervals of 1/4	python	—
+06	ai20k-codex-06-bd-03	đối chiếu đầy đủ	A	A	Reduction over d retains singleton axis for broadcasting per row	python	—
+06	ai20k-codex-06-bd-04	đối chiếu đầy đủ	A	A	Compare to zero elementwise then use any; negative input defeats x.any	python	—
+06	ai20k-codex-06-bd-05	đối chiếu đầy đủ	A	A	Promoted result float cannot cast back under default same-kind in-place rule	python	—
+06	ai20k-codex-06-bd-06	đối chiếu đầy đủ	A	A	drop=True discards prior index rather than materializing column	python	—
+06	ai20k-codex-06-bd-07	đối chiếu đầy đủ	A	A	Both rows labeled A included	python	—
+06	ai20k-codex-06-bd-08	đối chiếu đầy đủ	A	A	min_count counts nonmissing observations; with 0 valid return missing	python	—
+06	ai20k-codex-06-bd-09	đối chiếu đầy đủ	A	A	Specific ascending flag per sort key	python	—
+06	ai20k-codex-06-bd-10	đối chiếu đầy đủ	A	A	Bind values independently of SQL grammar; case/length checks do not enforce boundary	—	—
+06	ai20k-codex-06-bd-11	đối chiếu đầy đủ	7	7	MAX=8 → NULLIF yields NULL → fallback 7	sql	—
+06	ai20k-codex-06-bd-12	đối chiếu đầy đủ	2	2	Exactly two rows match value=2; NULL goes to ELSE 0	sql	—
+06	ai20k-codex-06-bd-13	đối chiếu đầy đủ	1	1	Count of all rows 4 minus 3 nonnull | Bản thay thế đã tự giải lại: Hai nhóm đều có hai hàng. AVG của nhóm a là 2 vì AVG bỏ NULL. AVG của nhóm b là (2+8)/2=5. Chỉ nhóm b qua hai điều kiện HAVING, nên truy vấn ngoài đếm được 1.	sql	—
+06	ai20k-codex-06-bd-14	đối chiếu đầy đủ	A	A	Explicit grouping sets aggregate at two separate grains	—	—
+06	ai20k-codex-06-bd-15	đối chiếu đầy đủ	A	A	Filter eligible rows before selecting earliest per user; tie-break unique event id	sql	Expert → Hard
+06	ai20k-codex-06-bd-16	đối chiếu đầy đủ	A	A	LATERAL subquery sees preceding FROM inputs	—	—
+06	ai20k-codex-06-bd-17	đối chiếu đầy đủ	A	A	Compare source control totals and manifest, partition existence insufficient	—	—
+06	ai20k-codex-06-bd-18	đối chiếu đầy đủ	A	A	Unit-aware parse on a per-source basis avoids factor-of-1000 shift	—	Expert → Hard
+06	ai20k-codex-06-bd-19	đối chiếu đầy đủ	A	A	Local midnight UTC+7 is previous day 17:00 UTC; read overlapping UTC partitions	—	—
+06	ai20k-codex-06-cm-01	đối chiếu đầy đủ	A	A	−0.2 <0 and raw score need not be probability	—	—
+06	ai20k-codex-06-cm-02	đối chiếu đầy đủ	A	A	Any sample median minimizes sum of absolute deviations	—	—
+06	ai20k-codex-06-cm-03	đối chiếu đầy đủ	A	A	Interpret both codes in identical label mapping before comparison	—	—
+06	ai20k-codex-06-cm-04	đối chiếu đầy đủ	A	A	Denominator zero; report explicit zero-division policy	—	—
+06	ai20k-codex-06-cm-05	đối chiếu đầy đủ	A	A	Threshold applied after scoring, changes decisions only	—	—
+06	ai20k-codex-06-cm-06	đối chiếu đầy đủ	A	A	Age times group indicator lets derivative of fitted mean vary by group	—	—
+06	ai20k-codex-06-cm-07	đối chiếu đầy đủ	A	A	Paired protocol across predetermined seeds separates seed noise	—	—
+06	ai20k-codex-06-cm-08	đối chiếu đầy đủ	A	A	Independent bootstrap learners vs additive sequential correction	—	—
+06	ai20k-codex-06-cm-09	đối chiếu đầy đủ	A	A	Same measurement choices or sensitivity analysis	—	—
+06	ai20k-codex-06-cm-10	đối chiếu đầy đủ	0.5	0.5	All positive-negative pairs tie and score half	—	—
+06	ai20k-codex-06-cm-11	đối chiếu đầy đủ	A	A	Uniform rank with fixed nonempty prefix: expectation exactly prevalence	python	—
+06	ai20k-codex-06-cm-12	đối chiếu đầy đủ	A	A	s=(b−a)/max(a,b); negative iff nearest other mean distance smaller	—	—
+06	ai20k-codex-06-cm-13	đối chiếu đầy đủ	A	A	No observed ground truth for recent cohort; fabricated targets bias training	—	—
+06	ai20k-codex-06-cm-14	đối chiếu đầy đủ	A	A	Fresh estimators and transformations per fold prevent cross-fold state	—	—
+06	ai20k-codex-06-cm-15	đối chiếu đầy đủ	A	A	Support overlap at each context; denominator of IPS positive on target support	—	—
+06	ai20k-codex-06-cm-16	đối chiếu đầy đủ	A	A	Worst-group target minimizes maximum group average loss, with adversarial group weights a possible implementation	—	—
+06	ai20k-codex-06-cv-01	đối chiếu đầy đủ	A	A	One vector per image, twelve independent batch elements	—	—
+06	ai20k-codex-06-cv-02	đối chiếu đầy đủ	A	A	Forward pass evaluates model; backward gradients then optimizer update	—	—
+06	ai20k-codex-06-cv-03	đối chiếu đầy đủ	A	A	Unique largest input is second; passes upstream gradient only there	—	—
+06	ai20k-codex-06-cv-04	đối chiếu đầy đủ	A	A	Zero-indexed 5-way mapping is 0 through 4, out-of-bounds needs mapping check	—	—
+06	ai20k-codex-06-cv-05	đối chiếu đầy đủ	A	A	Inspect stage boundaries for first nonfinite tensor	—	—
+06	ai20k-codex-06-cv-06	đối chiếu đầy đủ	A	A	Mix one-hot with soft prior; moderate smoothing retains correct class preference	—	—
+06	ai20k-codex-06-cv-07	đối chiếu đầy đủ	A	A	Stride coarsens early spatial sampling; tiny objects may disappear	—	—
+06	ai20k-codex-06-cv-08	đối chiếu đầy đủ	A	A	Void target becomes supervised as background incorrectly	—	—
+06	ai20k-codex-06-cv-09	đối chiếu đầy đủ	A	A	BGR/RGB swap red and blue even when shape is identical	—	—
+06	ai20k-codex-06-cv-10	đối chiếu đầy đủ	A	A	Check ordering and valid positive area before IoU	—	—
+06	ai20k-codex-06-cv-11	đối chiếu đầy đủ	A	A	Guidelines and adjudication standardize instance boundaries	—	—
+06	ai20k-codex-06-cv-12	đối chiếu đầy đủ	A	A	AP depends on matching IoU and interpolation convention	—	Expert → Hard
+06	ai20k-codex-06-cv-13	đối chiếu đầy đủ	A	A	Final padded timestep not actual last valid token; gather lengths or packed state	—	Expert → Hard
+06	ai20k-codex-06-cl-01	đối chiếu đầy đủ	A	A	Tokenizer already established exactly two input tokens	—	—
+06	ai20k-codex-06-cl-02	đối chiếu đầy đủ	A	A	Claim-scoped citation supports verification, not automatic truth	—	—
+06	ai20k-codex-06-cl-03	đối chiếu đầy đủ	A	A	Maximum joint autoregressive likelihood uses sum log conditional token probabilities	—	—
+06	ai20k-codex-06-cl-04	đối chiếu đầy đủ	A	A	Teacher forcing sees gold prefixes, autoregressive inference sees own errors	—	—
+06	ai20k-codex-06-cl-05	đối chiếu đầy đủ	A	A	Grounding error shifts planned event to completed	—	—
+06	ai20k-codex-06-cl-06	đối chiếu đầy đủ	A	A	Blind pseudo-relevance expansion compounds wrong topics	—	—
+06	ai20k-codex-06-cl-07	đối chiếu đầy đủ	A	A	Keep vector and text revisions paired; replace and remove stale entries	—	—
+06	ai20k-codex-06-cl-08	đối chiếu đầy đủ	A	A	Reserve query budget before selecting or truncating long evidence	—	—
+06	ai20k-codex-06-cl-09	đối chiếu đầy đủ	A	A	MMR trades relevance against redundancy with selected items	—	—
+06	ai20k-codex-06-cl-10	đối chiếu đầy đủ	A	A	0.5 ratio = 50 percent after normalization	—	—
+06	ai20k-codex-06-cl-11	đối chiếu đầy đủ	A	A	Honor supported invalidation/version checks for contents by URI	—	—
+06	ai20k-codex-06-cl-12	đối chiếu đầy đủ	A	A	Report unavailable and bounded retry; network failure is not zero inventory	—	—
+06	ai20k-codex-06-cl-13	đối chiếu đầy đủ	A	A	Token-denominator length weighting, not average batch means	python	—
+06	ai20k-codex-06-cl-14	đối chiếu đầy đủ	A	A	Approval must bind immutable action and be verified by executor	—	—
+06	ai20k-codex-06-cl-15	đối chiếu đầy đủ	A	A	More index search candidates possibly improves recall, benchmark latency simultaneously	—	Expert → Hard
+06	ai20k-codex-06-ci-01	đối chiếu đầy đủ	A	A	Horizontal adds replicas; vertical changes resources per replica	—	—
+06	ai20k-codex-06-ci-02	đối chiếu đầy đủ	0.995	0.995	19900/20000	—	—
+06	ai20k-codex-06-ci-03	đối chiếu đầy đủ	A	A	Lock transitive versions and reproduce install environment	—	—
+06	ai20k-codex-06-ci-04	đối chiếu đầy đủ	A	A	Open-loop arrival process exposes queue effects independent of feedback	—	—
+06	ai20k-codex-06-ci-05	đối chiếu đầy đủ	A	A	Versioned schema checks with rollback or fallback measure actual regression	—	—
+06	ai20k-codex-06-ci-06	đối chiếu đầy đủ	24	24	2*4*3	—	—
+06	ai20k-codex-06-ci-07	đối chiếu đầy đủ	A	A	Resume exact data snapshot and iterator state; same optimizer/commit alone insufficient	—	Expert → Hard
+06	ai20k-codex-06-ci-08	đối chiếu đầy đủ	A	A	Capacity reservation or fair scheduling avoids starvation	—	—
+06	ai20k-codex-06-d-01	đối chiếu đầy đủ	A	A	Mandatory gate cannot be overridden by preferences	—	—
+06	ai20k-codex-06-d-02	đối chiếu đầy đủ	A	A	Available false predicate and sensitive true means OR true	—	—
+06	ai20k-codex-06-d-03	đối chiếu đầy đủ	3	3	ceil(51/25)	—	—
+06	ai20k-codex-06-d-04	đối chiếu đầy đủ	A	A	H implies contradiction under accepted premises	—	—
+06	ai20k-codex-06-d-05	đối chiếu đầy đủ	A	A	Normalize comparable scales and directions before weighting, keep guardrails separate	—	—
+06	ai20k-codex-06-d-06	đối chiếu đầy đủ	A	A	Same cohort age and activity definition	—	—
+06	ai20k-codex-06-d-07	đối chiếu đầy đủ	A	A	Timeline and systemic follow-up with owners and completion test	—	—
+06	ai20k-codex-06-d-08	đối chiếu đầy đủ	A	A	Show uncertain OCR field and source; require human correction before submitting	—	—
+06	ai20k-codex-06-d-09	đối chiếu đầy đủ	A	A	Separate opt-ins by purpose and explain data involved	—	—
+06	ai20k-codex-06-d-10	đối chiếu đầy đủ	A	A	Safe examples and separate access to raw evaluation text	—	—
+06	ai20k-codex-06-d-11	đối chiếu đầy đủ	A	A	Conditional P(blocked | actually legitimate, group)	—	—
+06	ai20k-codex-06-d-12	đối chiếu đầy đủ	A	A	Model card only extrapolates within evidence and lists gaps	—	—
+06	ai20k-codex-06-d-13	đối chiếu đầy đủ	A	A	Identify authorized retention exceptions, minimize and log	—	—
+06	ai20k-codex-06-d-14	đối chiếu đầy đủ	A	A	Block or counterbalance model positions to control within-session drift	—	—
+06	ai20k-codex-06-d-15	đối chiếu đầy đủ	A	A	Longer dwell may reflect friction, check completion/retries and survey	—	—
+06	ai20k-codex-06-d-16	đối chiếu đầy đủ	A	A	Assign accountable review role with provenance access	—	—
 07	ai20k-codex-07-a-01	đối chiếu đầy đủ	A	A	Probabilities lie [0,1]	—	—
 07	ai20k-codex-07-a-02	đối chiếu đầy đủ	A	A	Transpose leaves every diagonal entry unchanged	—	—
 07	ai20k-codex-07-a-03	đối chiếu đầy đủ	2	2	SD scales by  | 1/3 | ; shift irrelevant	—	—
@@ -799,11 +899,112 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 07	ai20k-codex-07-a-18	đối chiếu đầy đủ	12	12	g'(u)=exp(u)=3; multiply 3*4	—	—
 07	ai20k-codex-07-a-19	đối chiếu đầy đủ	A	A	Convexity of constraint domain is closure under convex combinations, no claim on loss	—	—
 07	ai20k-codex-07-a-20	đối chiếu đầy đủ	A	A	Avoid cancellation in large root; small root via product c/a when stable | difficulty M/H	—	Expert → Hard
-07	ai20k-codex-07-bp-01	kiểm tra có chọn lọc	—	—	—	python	—
-07	ai20k-codex-07-bp-04	kiểm tra có chọn lọc	—	—	—	python	—
-07	ai20k-codex-07-bp-09	kiểm tra có chọn lọc	—	—	—	python	—
-07	ai20k-codex-07-bd-10	kiểm tra có chọn lọc	—	—	—	sql	—
-07	ai20k-codex-07-bd-12	kiểm tra có chọn lọc	—	—	—	sql	—
+07	ai20k-codex-07-bp-01	đối chiếu đầy đủ	A	A	sep inserted between items	python	—
+07	ai20k-codex-07-bp-02	đối chiếu đầy đủ	A	A	bool is subclass of int	python	—
+07	ai20k-codex-07-bp-03	đối chiếu đầy đủ	A	A	pop default handles missing and removes present	python	—
+07	ai20k-codex-07-bp-04	đối chiếu đầy đủ	A	A	Empty conjunction is true	python	—
+07	ai20k-codex-07-bp-05	đối chiếu đầy đủ	A	A	Normalize identity independently from stored display	—	—
+07	ai20k-codex-07-bp-06	đối chiếu đầy đủ	A	A	First unequal tuple element determines comparison	python	—
+07	ai20k-codex-07-bp-07	đối chiếu đầy đủ	A	A	Use identity with None and preserve 0	python	—
+07	ai20k-codex-07-bp-08	đối chiếu đầy đủ	A	A	Snapshot items before mutating dictionary size	python	—
+07	ai20k-codex-07-bp-09	đối chiếu đầy đủ	A	A	Second string cd, first char c	python	—
+07	ai20k-codex-07-bp-10	đối chiếu đầy đủ	A	A	Tuple sorts by missing last then numeric value	python	—
+07	ai20k-codex-07-bp-11	đối chiếu đầy đủ	A	A	Composition models has-a and supports DI	—	—
+07	ai20k-codex-07-bp-12	đối chiếu đầy đủ	A	A	Local seeded RNG or deterministic invariants	—	—
+07	ai20k-codex-07-bp-13	đối chiếu đầy đủ	A	A	Gap k preserves kth-from-tail; assume 1≤k≤n	python	—
+07	ai20k-codex-07-bp-14	đối chiếu đầy đủ	A	A	Earliest finish exchange argument for unweighted intervals	—	—
+07	ai20k-codex-07-bp-15	đối chiếu đầy đủ	A	A	Weighted interval scheduling recurrence max take or skip	—	Expert → Hard
+07	ai20k-codex-07-bp-16	đối chiếu đầy đủ	A	A	DAG path count depends only on predecessors already counted	—	—
+07	ai20k-codex-07-bp-17	đối chiếu đầy đủ	A	A	Stable neighbor order fixes BFS tie resolution	—	—
+07	ai20k-codex-07-bp-18	đối chiếu đầy đủ	A intended	A	O(n) per level gives O(n log n); several bounds fit literal choices	python	—
+07	ai20k-codex-07-bp-19	đối chiếu đầy đủ	A	A	n live stack frames	—	—
+07	ai20k-codex-07-bp-20	đối chiếu đầy đủ	A	A	Minimum of unconsumed heads is global next	—	—
+07	ai20k-codex-07-bp-21	đối chiếu đầy đủ	A	A	Equal-prefix suffixes form contiguous lexicographic interval	—	Expert → Hard
+07	ai20k-codex-07-bp-22	đối chiếu đầy đủ	A	A	Mask just bit k; shifting alone leaves higher bits	python	—
+07	ai20k-codex-07-bp-23	đối chiếu đầy đủ	A	A	Assert sink calls, not just return value	—	—
+07	ai20k-codex-07-bp-24	đối chiếu đầy đủ	A	A	Sort set before serialization; order not defined by set	python	—
+07	ai20k-codex-07-bd-01	đối chiếu đầy đủ	A	A	Integer indexing drops second axis	python	—
+07	ai20k-codex-07-bd-02	đối chiếu đầy đủ	A	A	New singleton axis after 12 elements	python	—
+07	ai20k-codex-07-bd-03	đối chiếu đầy đủ	A	A	Running sums 1,−1,3	python	—
+07	ai20k-codex-07-bd-04	đối chiếu đầy đủ	6.5	6.5	(1*2+3*8)/4	python	—
+07	ai20k-codex-07-bd-05	đối chiếu đầy đủ	A	A	Original indices of sorted 1,5,9	python	—
+07	ai20k-codex-07-bd-06	đối chiếu đầy đủ	A	A	Derive full local date in target timezone and retain timestamp	—	—
+07	ai20k-codex-07-bd-07	đối chiếu đầy đủ	A	A	Mapping restricts fill operation to numeric columns	python	—
+07	ai20k-codex-07-bd-08	đối chiếu đầy đủ	A	A	Literal . or escaped regex matches dot only	python	—
+07	ai20k-codex-07-bd-09	đối chiếu đầy đủ	A	A	Align by labels, fill one-sided missing; if both missing pandas keeps missing	python	—
+07	ai20k-codex-07-bd-10	đối chiếu đầy đủ	5	5	Five characters A I 2 0 K	sql	—
+07	ai20k-codex-07-bd-11	đối chiếu đầy đủ	A	A	Scalar aggregate produces one row with NULL empty input	sql	—
+07	ai20k-codex-07-bd-12	đối chiếu đầy đủ	2	2	Even IDs 2,4	sql	—
+07	ai20k-codex-07-bd-13	đối chiếu đầy đủ	A	A	Semi-join avoids duplicate copies from orders; customer table unique	sql	—
+07	ai20k-codex-07-bd-14	đối chiếu đầy đủ	A	A	Window MAX of prefix in unique day order	sql	—
+07	ai20k-codex-07-bd-15	đối chiếu đầy đủ	A intended	A	Unique composite key works if both columns NOT NULL	sql	—
+07	ai20k-codex-07-bd-16	đối chiếu đầy đủ	A	A	Atomic status transition with affected-row test or row lock	—	—
+07	ai20k-codex-07-bd-17	đối chiếu đầy đủ	A	A	Immutable file generation with atomic pointer at snapshot boundary	—	Expert → Hard
+07	ai20k-codex-07-bd-18	đối chiếu đầy đủ	A	A	Targeted null rates by subgroup and form version	—	—
+07	ai20k-codex-07-bd-19	đối chiếu đầy đủ	A	A	I/O depends on columns and partitions/blocks scanned, not output rows	—	—
+07	ai20k-codex-07-cm-01	đối chiếu đầy đủ	A	A	Same shape doesn't guarantee feature positional semantics	—	—
+07	ai20k-codex-07-cm-02	đối chiếu đầy đủ	A	A	Order and ties preserved, pairwise concordance unchanged	—	—
+07	ai20k-codex-07-cm-03	đối chiếu đầy đủ	A	A	Several positives simultaneously, not mutually exclusive multiclass	—	—
+07	ai20k-codex-07-cm-04	đối chiếu đầy đủ	A	A	Log-loss evaluates assigned probabilities; argmax accuracy discards them	—	—
+07	ai20k-codex-07-cm-05	đối chiếu đầy đủ	A	A	Fewer buckets increase collision load and merge discriminating signals	—	—
+07	ai20k-codex-07-cm-06	đối chiếu đầy đủ	A	A	Feature availability allowlist/provenance and leakage regression tests	—	—
+07	ai20k-codex-07-cm-07	đối chiếu đầy đủ	A	A	exp(z)−1 inverse of log(1+y)	—	—
+07	ai20k-codex-07-cm-08	đối chiếu đầy đủ	A	A	Keep missing routing semantics consistent or fit changed pipeline	—	—
+07	ai20k-codex-07-cm-09	đối chiếu đầy đủ	A	A	Lower degrees of freedom can reduce variance with small calibration set	—	—
+07	ai20k-codex-07-cm-10	đối chiếu đầy đủ	A	A	Resample paired predictions within class so positives retained; remains small support	—	—
+07	ai20k-codex-07-cm-11	đối chiếu đầy đủ	A	A	Maximize TPR subject to FPR≤.01 on validation, independently re-evaluate	—	—
+07	ai20k-codex-07-cm-12	đối chiếu đầy đủ	A	A	Principal axes from centered train features, no labels	—	—
+07	ai20k-codex-07-cm-13	đối chiếu đầy đủ	A	A	Sum probability times loss for each action and minimize	—	Expert → Hard
+07	ai20k-codex-07-cm-14	đối chiếu đầy đủ	A	A	Holdout and metric aligned with local population	—	—
+07	ai20k-codex-07-cm-15	đối chiếu đầy đủ	A	A	Compare adapted and frozen base on same held-out client inputs	—	—
+07	ai20k-codex-07-cv-01	đối chiếu đầy đủ	A	A	Mathematical tanh of finite real in open interval	—	—
+07	ai20k-codex-07-cv-02	đối chiếu đầy đủ	A	A	Avoid backward graph storage/creation overhead	—	—
+07	ai20k-codex-07-cv-03	đối chiếu đầy đủ	A	A	12/3=4	—	—
+07	ai20k-codex-07-cv-04	đối chiếu đầy đủ	10	10	.8*12.5+.2*0	—	—
+07	ai20k-codex-07-cv-05	đối chiếu đầy đủ	A	A	Inverse translation then inverse scale, clip desired bounds	—	—
+07	ai20k-codex-07-cv-06	đối chiếu đầy đủ	A	A	Per-class NMS avoids suppressing another object's class by overlap	—	—
+07	ai20k-codex-07-cv-07	đối chiếu đầy đủ	A	A	Same spatial transform keeps mask aligned	—	—
+07	ai20k-codex-07-cv-08	đối chiếu đầy đủ	A	A	Compute per-class IoU and average valid classes equally	—	—
+07	ai20k-codex-07-cv-09	đối chiếu đầy đủ	A	A	Finite unmasked pad logits consume normalization mass	—	—
+07	ai20k-codex-07-cv-10	đối chiếu đầy đủ	A	A	Resize-convolution avoids uneven stride overlap, no guarantee of no artifacts	—	Expert → Hard
+07	ai20k-codex-07-cl-01	đối chiếu đầy đủ	A	A	Generator synthesizes output given evidence	—	—
+07	ai20k-codex-07-cl-02	đối chiếu đầy đủ	A	A	Specify target language and format explicitly	—	—
+07	ai20k-codex-07-cl-03	đối chiếu đầy đủ	A	A	Subword segmentation depends on symbols and merges, not just length/word count	—	—
+07	ai20k-codex-07-cl-04	đối chiếu đầy đủ	A	A	Curated aliases or semantic rubric, not exact string	—	—
+07	ai20k-codex-07-cl-05	đối chiếu đầy đủ	A	A	Disambiguate authorized candidates before querying/showing information	—	—
+07	ai20k-codex-07-cl-06	đối chiếu đầy đủ	A	A	Unique ID with per-engine scores/ranks and provenance	—	—
+07	ai20k-codex-07-cl-07	đối chiếu đầy đủ	A	A	Choose currently effective authoritative version	—	—
+07	ai20k-codex-07-cl-08	đối chiếu đầy đủ	A	A	Assess required facts and unsupported claims separately	—	—
+07	ai20k-codex-07-cl-09	đối chiếu đầy đủ	A	A	Run expensive pair scoring only over shortlist	—	—
+07	ai20k-codex-07-cl-10	đối chiếu đầy đủ	60	60	20*2+2*10	—	—
+07	ai20k-codex-07-cl-11	đối chiếu đầy đủ	A	A	Directions evaluated separately with relevant support and demand	—	—
+07	ai20k-codex-07-cl-12	đối chiếu đầy đủ	A	A	Compare alternative plans to shared evidence/constraints	—	—
+07	ai20k-codex-07-cl-13	đối chiếu đầy đủ	-	rubric	Classify style vs fact; verify fact against authoritative source and update authorized version with eval	—	—
+07	ai20k-codex-07-cl-14	đối chiếu đầy đủ	-	rubric	Distinguish search failure from stale evidence; require current source/date or explicit uncertainty	—	—
+07	ai20k-codex-07-ci-01	đối chiếu đầy đủ	A	A	HTTP-level success only, no guarantee of model quality or app payload	—	—
+07	ai20k-codex-07-ci-02	đối chiếu đầy đủ	A	A	Profile bottleneck, provision CPU/preprocess instead of idle GPU	—	—
+07	ai20k-codex-07-ci-03	đối chiếu đầy đủ	A	A	Pin content and dependency/image artifacts, use regression fixture	—	—
+07	ai20k-codex-07-ci-04	đối chiếu đầy đủ	A	A	Timeout leaves unknown commit result; stable key plus status avoids duplicate work	—	—
+07	ai20k-codex-07-ci-05	đối chiếu đầy đủ	A	A	Shadow compare paired data and semantic/downstream parity before cutover	—	—
+07	ai20k-codex-07-ci-06	đối chiếu đầy đủ	12	12	floor(1000/80)=12	—	Hard → Medium
+07	ai20k-codex-07-ci-07	đối chiếu đầy đủ	-	rubric	Classify eligibility and route by SLA/capability; defer or abstain when mandatory reasoning unavailable	—	—
+07	ai20k-codex-07-ci-08	đối chiếu đầy đủ	A	A	Record per-attempt dependency failures separately from final logical outcome	—	—
+07	ai20k-codex-07-d-01	đối chiếu đầy đủ	A	A	Numerator is 3 errors	—	—
+07	ai20k-codex-07-d-02	đối chiếu đầy đủ	25	25	90−28−37	—	—
+07	ai20k-codex-07-d-03	đối chiếu đầy đủ	A	A	NOT(E AND S), both false allowed	—	—
+07	ai20k-codex-07-d-04	đối chiếu đầy đủ	A	A	Conjunction needs separate accuracy evidence	—	—
+07	ai20k-codex-07-d-05	đối chiếu đầy đủ	A	A	Total = number of tickets × cost per ticket	—	—
+07	ai20k-codex-07-d-06	đối chiếu đầy đủ	A	A	Representative invitation with nonresponse checks, voluntary respondents biased	—	—
+07	ai20k-codex-07-d-07	đối chiếu đầy đủ	A	A	Predefined guardrails and impact levels for consistent stop criteria	—	—
+07	ai20k-codex-07-d-08	đối chiếu đầy đủ	A	A	Shared reproducible evidence and named ownership per boundary	—	—
+07	ai20k-codex-07-d-09	đối chiếu đầy đủ	A	A	Specify metrics, evaluation material and versions with decision rules	—	—
+07	ai20k-codex-07-d-10	đối chiếu đầy đủ	A	A	Enforce revocation at collection and handle older data under declared policy	—	—
+07	ai20k-codex-07-d-11	đối chiếu đầy đủ	A	A	Compare forward incremental value/cost, sunk costs irrelevant to decision	—	—
+07	ai20k-codex-07-d-12	đối chiếu đầy đủ	A	A	Decision affects which outcomes are observed, distorting future labels	—	—
+07	ai20k-codex-07-d-13	đối chiếu đầy đủ	A	A	Assess linkage risk after join, pseudonymization alone insufficient	—	Expert → Hard
+07	ai20k-codex-07-d-14	đối chiếu đầy đủ	A	A	Correct completion within promised time reflects stated goal	—	—
+07	ai20k-codex-07-d-15	đối chiếu đầy đủ	A	A	Actionable verified/correctable fields plus limits and appeal	—	—
+07	ai20k-codex-07-d-16	đối chiếu đầy đủ	A	A	Full human-machine workflow latency and audited final quality	—	—
 08	ai20k-codex-08-a-01	đối chiếu đầy đủ	6	6	3!=6	—	—
 08	ai20k-codex-08-a-02	đối chiếu đầy đủ	A	A	−10 and 10 cancel signed mean despite errors	—	—
 08	ai20k-codex-08-a-03	đối chiếu đầy đủ	A	A	Affine normal with mean0 and variance1	—	—
@@ -819,11 +1020,103 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 08	ai20k-codex-08-a-13	đối chiếu đầy đủ	4	4	(9−5)/(2*.5)	—	—
 08	ai20k-codex-08-a-14	đối chiếu đầy đủ	A	A	Variance in difference direction low, hence variation shared	—	—
 08	ai20k-codex-08-a-15	đối chiếu đầy đủ	A	A	Min-norm feasible uses a/(a^T a) via projection or Cauchy–Schwarz	—	Expert → Hard
-08	ai20k-codex-08-bp-01	kiểm tra có chọn lọc	—	—	—	python	—
-08	ai20k-codex-08-bp-03	kiểm tra có chọn lọc	—	—	—	python	—
-08	ai20k-codex-08-bp-10	kiểm tra có chọn lọc	—	—	—	python	—
-08	ai20k-codex-08-bp-18	kiểm tra có chọn lọc	—	—	—	—	Hard → Easy
-08	ai20k-codex-08-bd-01	kiểm tra có chọn lọc	—	—	—	python	—
+08	ai20k-codex-08-bp-01	đối chiếu đầy đủ	A	A	9%2=1 so equality false	python	—
+08	ai20k-codex-08-bp-02	đối chiếu đầy đủ	A	A	Default scale 2 despite x=4	python	—
+08	ai20k-codex-08-bp-03	đối chiếu đầy đủ	A	A	setdefault inserts 3 and returns same value	python	—
+08	ai20k-codex-08-bp-04	đối chiếu đầy đủ	A	A	all consumes lazily only through first falsy	python	—
+08	ai20k-codex-08-bp-05	đối chiếu đầy đủ	A	A	Decode text using actual UTF-8 encoding, explicit errors policy	python	—
+08	ai20k-codex-08-bp-06	đối chiếu đầy đủ	A	A	Nested with unwinds entered A; B's enter failed	python	—
+08	ai20k-codex-08-bp-07	đối chiếu đầy đủ	A	A	Slots affect dynamic attrs and dict/weakref/inheritance	—	Expert → Hard
+08	ai20k-codex-08-bp-08	đối chiếu đầy đủ	A	A	Assign intended timezone, resolve ambiguous local wall time, compare instants	python	—
+08	ai20k-codex-08-bp-09	đối chiếu đầy đủ	A	A	Join computes concatenation from pieces without repeated copying reliance	—	—
+08	ai20k-codex-08-bp-10	đối chiếu đầy đủ	A	A	Deque becomes [1,2], pop right yields 2	python	—
+08	ai20k-codex-08-bp-11	đối chiếu đầy đủ	A	A	Set of neighbors loses number of parallel edges	—	—
+08	ai20k-codex-08-bp-12	đối chiếu đầy đủ	A	A	Represent zero weight distinct from absence	—	—
+08	ai20k-codex-08-bp-13	đối chiếu đầy đủ	A	A	Min-heap supports efficient repeated smallest timestamp extraction	—	—
+08	ai20k-codex-08-bp-14	đối chiếu đầy đủ	A	A	Skip stale heap entries until one still valid, or empty	python	—
+08	ai20k-codex-08-bp-15	đối chiếu đầy đủ	A	A	Better occupancy under good hashing, O(n) move and extra buckets	—	Expert → Hard
+08	ai20k-codex-08-bp-16	đối chiếu đầy đủ	A	A	Repeat reachable negative cycle arbitrarily before t	—	—
+08	ai20k-codex-08-bp-17	đối chiếu đầy đủ	A	A	Analyze contract pre-runtime, not a workload test	—	—
+08	ai20k-codex-08-bp-18	đối chiếu đầy đủ	A	A	Loop indexes 0..len−1; empty list skipped	python	Hard → Easy
+08	ai20k-codex-08-bd-01	đối chiếu đầy đủ	A	A	Gather by given list of indexes including repeat 4	python	—
+08	ai20k-codex-08-bd-02	đối chiếu đầy đủ	A	A	isfinite false for NaN and ±Inf, negate	python	—
+08	ai20k-codex-08-bd-03	đối chiếu đầy đủ	A	A	First minimum 2 at zero-based index 1	python	—
+08	ai20k-codex-08-bd-04	đối chiếu đầy đủ	A	A	Bias length d broadcasts over n without tiling	python	—
+08	ai20k-codex-08-bd-05	đối chiếu đầy đủ	A	A	Ignore original indexes on row concat, keep ordinary columns	python	—
+08	ai20k-codex-08-bd-06	đối chiếu đầy đủ	A	A	Two distinct non-missing values	python	—
+08	ai20k-codex-08-bd-07	đối chiếu đầy đủ	A	A	assign returns new frame, no mutation of original	python	—
+08	ai20k-codex-08-bd-08	đối chiếu đầy đủ	A	A	UTC midnight converted may be wrong local day and not midnight	python	—
+08	ai20k-codex-08-bd-09	đối chiếu đầy đủ	A	A	Offset window selects same elapsed duration instead of rows	python	—
+08	ai20k-codex-08-bd-10	đối chiếu đầy đủ	A	A	Half-open range includes March only	sql	—
+08	ai20k-codex-08-bd-11	đối chiếu đầy đủ	A	A	Parenthesize OR under AND and keep status required	sql	—
+08	ai20k-codex-08-bd-12	đối chiếu đầy đủ	A	A	Separate distinct underlying missing group from display string	sql	—
+08	ai20k-codex-08-bd-13	đối chiếu đầy đủ	A	A	Item multiplicity repeats a single order shipping before sum	sql	—
+08	ai20k-codex-08-bd-14	đối chiếu đầy đủ	A	A	Replay whole rolled-back transaction, bounded retries and manage side effects	—	Expert → Hard
+08	ai20k-codex-08-bd-15	đối chiếu đầy đủ	A	A	Partition-level coverage and key checks reveal compensated global counts	—	—
+08	ai20k-codex-08-bd-16	đối chiếu đầy đủ	A	A	Compare canonical instants on common precision/units	—	—
+08	ai20k-codex-08-cm-01	đối chiếu đầy đủ	A	A	Absolute difference requires true observed y	—	—
+08	ai20k-codex-08-cm-02	đối chiếu đầy đủ	A	A	Which ground-truth label is positive specifies recall population	—	—
+08	ai20k-codex-08-cm-03	đối chiếu đầy đủ	10	10	(4+16)/2	—	—
+08	ai20k-codex-08-cm-04	đối chiếu đầy đủ	A	A	Rising validation score suggests collecting more may help; uncertain extrapolation	—	—
+08	ai20k-codex-08-cm-05	đối chiếu đầy đủ	A	A	Isotonic calibration uses a nondecreasing map	—	—
+08	ai20k-codex-08-cm-06	đối chiếu đầy đủ	A	A	Equality qualifies under ≥, fails under >	—	—
+08	ai20k-codex-08-cm-07	đối chiếu đầy đủ	A	A	Use consistent residual units, transform first for currency error	—	—
+08	ai20k-codex-08-cm-08	đối chiếu đầy đủ	A	A	Censor at observation horizon, don't fabricate event	—	—
+08	ai20k-codex-08-cm-09	đối chiếu đầy đủ	A	A	Equal labels don't supply relative order; skip or explicit tie objective	—	—
+08	ai20k-codex-08-cm-10	đối chiếu đầy đủ	A	A	Interaction term or separate representative slopes detects sign change	—	—
+08	ai20k-codex-08-cm-11	đối chiếu đầy đủ	A	A	Rerun predictions on same revised version of truth	—	—
+08	ai20k-codex-08-cm-12	đối chiếu đầy đủ	A	A	Estimate actual false alarm rates from score-stratified labeled data and cost	—	—
+08	ai20k-codex-08-cm-13	đối chiếu đầy đủ	A	A	Use representative production missingness and same inputs for baseline	—	Expert → Hard
+08	ai20k-codex-08-cm-14	đối chiếu đầy đủ	A	A	Estimate treatment effect instead of propensity to buy anyway	—	Expert → Hard
+08	ai20k-codex-08-cm-15	đối chiếu đầy đủ	A	A	Fit calibration on disjoint calibration or OOF, final test untouched	—	—
+08	ai20k-codex-08-cv-01	đối chiếu đầy đủ	A	A	Raw logits unbounded real scores	—	—
+08	ai20k-codex-08-cv-02	đối chiếu đầy đủ	A	A	exp monotonic and common denominator preserve ordering/ties	—	—
+08	ai20k-codex-08-cv-03	đối chiếu đầy đủ	A	A	Shuffle train only to avoid class-block batches	—	—
+08	ai20k-codex-08-cv-04	đối chiếu đầy đủ	A	A	Compare fixed image preprocessing outputs, not tensor shape	—	—
+08	ai20k-codex-08-cv-05	đối chiếu đầy đủ	A	A	18/20=.90	—	—
+08	ai20k-codex-08-cv-06	đối chiếu đầy đủ	A	A	Pad left by 2 assuming stride=dilation=1 and align output index t	python	—
+08	ai20k-codex-08-cv-07	đối chiếu đầy đủ	A	A	exp(z)/exp(z)=1 for singleton	—	—
+08	ai20k-codex-08-cv-08	đối chiếu đầy đủ	A	A	Validate representative real low-light data and other cohorts	—	—
+08	ai20k-codex-08-cv-09	đối chiếu đầy đủ	A	A	Global union masks lose instance identity/duplicates	—	Expert → Hard
+08	ai20k-codex-08-cv-10	đối chiếu đầy đủ	A	A	Train-mode BatchNorm depends on other batch members	python	Expert → Hard
+08	ai20k-codex-08-cv-11	đối chiếu đầy đủ	A	A	Clipping not linear, must clip accumulated gradient	—	—
+08	ai20k-codex-08-cl-01	đối chiếu đầy đủ	A	A	NER detects spans and entity type	—	—
+08	ai20k-codex-08-cl-02	đối chiếu đầy đủ	A	A	EOS semantic stop, padding shape filler; token ID may be reused under a mask	—	—
+08	ai20k-codex-08-cl-03	đối chiếu đầy đủ	A	A	Length normalization adjusts match contribution relative to length	—	—
+08	ai20k-codex-08-cl-04	đối chiếu đầy đủ	A	A	NDCG uses graded gains and rank discount	—	—
+08	ai20k-codex-08-cl-05	đối chiếu đầy đủ	A	A	Dot divided by 1*1 equals itself; may be negative	—	—
+08	ai20k-codex-08-cl-06	đối chiếu đầy đủ	A	A	Query and indexed doc embeddings must use a compatible common representation	—	—
+08	ai20k-codex-08-cl-07	đối chiếu đầy đủ	A	A	Serialize structure with JSON library to escape control chars	python	—
+08	ai20k-codex-08-cl-08	đối chiếu đầy đủ	A	A	Claim-level support/contradiction/evidence status	—	—
+08	ai20k-codex-08-cl-09	đối chiếu đầy đủ	A	A	Relevance of few matches doesn't establish comprehensive count	—	—
+08	ai20k-codex-08-cl-10	đối chiếu đầy đủ	A	A	Test original domain and target; route proven adapter subsets	—	—
+08	ai20k-codex-08-cl-11	đối chiếu đầy đủ	A	A	Matched test prompts, replicate stochastic decoding or use controlled deterministic format	—	—
+08	ai20k-codex-08-cl-12	đối chiếu đầy đủ	A	A	Bind results to current revision and drop stale	—	—
+08	ai20k-codex-08-cl-13	đối chiếu đầy đủ	-	rubric	Validate authorization again on final URI and each redirect, use allowlisted fetch, abstain if no evidence	—	—
+08	ai20k-codex-08-cl-14	đối chiếu đầy đủ	A	A	Check metadata and parse CSV structure before using row data	—	—
+08	ai20k-codex-08-cl-15	đối chiếu đầy đủ	A	A	Common backend failure invalidates independence and empty evidence	—	Expert → Hard
+08	ai20k-codex-08-cl-16	đối chiếu đầy đủ	A	A	Use advertised MCP capability, unsupported different from empty	—	—
+08	ai20k-codex-08-cl-17	đối chiếu đầy đủ	A	A	Delta summation does not guarantee performance; compare each and merge	—	Expert → Hard
+08	ai20k-codex-08-ci-01	đối chiếu đầy đủ	100	100	4*25	—	—
+08	ai20k-codex-08-ci-02	đối chiếu đầy đủ	A	A	Route back to live blue if storage/schema compatible	—	—
+08	ai20k-codex-08-ci-03	đối chiếu đầy đủ	A	A	Runtime stage only needs compiled artifacts and dependencies	—	—
+08	ai20k-codex-08-ci-04	đối chiếu đầy đủ	A	A	Numerator requires both success and within 1s over all eligible	—	—
+08	ai20k-codex-08-ci-05	đối chiếu đầy đủ	A	A	Profile actual throughput with serialization and transfer under load	—	—
+08	ai20k-codex-08-ci-06	đối chiếu đầy đủ	A	A	Limit half-open probes or recovery burst re-breaks dependency	—	—
+08	ai20k-codex-08-ci-07	đối chiếu đầy đủ	A	A	Contract integration tests and pins detect schema mismatch	—	—
+08	ai20k-codex-08-ci-08	đối chiếu đầy đủ	A	A	Bound wait by deadline, cap batch resource use	—	Expert → Medium
+08	ai20k-codex-08-ci-09	đối chiếu đầy đủ	A	A	Aggregate bounded metric dimensions, trace/log for individual diagnostics	—	Expert → Hard
+08	ai20k-codex-08-ci-10	đối chiếu đầy đủ	A	A	Retry failed shard idempotently with same manifest/version, validate completeness	—	—
+08	ai20k-codex-08-d-01	đối chiếu đầy đủ	5	5	20/4	—	—
+08	ai20k-codex-08-d-02	đối chiếu đầy đủ	A	A	Exists doesn't entail universal	—	—
+08	ai20k-codex-08-d-03	đối chiếu đầy đủ	A	A	Stopped projects excluded, survival-conditioned sample	—	—
+08	ai20k-codex-08-d-04	đối chiếu đầy đủ	A	A	Test independent hypotheses and document provenance	—	—
+08	ai20k-codex-08-d-05	đối chiếu đầy đủ	A	A	Separate least-privilege replay from broad aggregate access	—	—
+08	ai20k-codex-08-d-06	đối chiếu đầy đủ	A	A	Common threshold does not equalize conditional error	—	—
+08	ai20k-codex-08-d-07	đối chiếu đầy đủ	A	A	Severity/deadline triage with escalation and fair remaining queue	—	—
+08	ai20k-codex-08-d-08	đối chiếu đầy đủ	A	A	Review workload includes per-complexity volume and total hours	python	Medium → Hard
+08	ai20k-codex-08-d-09	đối chiếu đầy đủ	A	A	Synthetic positives, edge variants and lookalike negatives	—	—
+08	ai20k-codex-08-d-10	đối chiếu đầy đủ	-	rubric	Compare segmented performance, cost, support & uncertainty, decision rule and rollback or reconsideration triggers	—	—
 09	ai20k-codex-09-a-01	đối chiếu đầy đủ	3.75	3.75	20*.25*.75	—	—
 09	ai20k-codex-09-a-02	đối chiếu đầy đủ	15	15	6 choose 2 =6*5/2	—	—
 09	ai20k-codex-09-a-03	đối chiếu đầy đủ	A	A	E[I_A I_B]=0 and marginals positive, Cov negative	—	—
@@ -834,12 +1127,124 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 09	ai20k-codex-09-a-08	đối chiếu đầy đủ	A	A	Independent errors variance adds; sqrt(9+16)=5	—	—
 09	ai20k-codex-09-a-09	đối chiếu đầy đủ	A	A	Columns multiples of nonzero u and at least one nonzero factor	—	—
 09	ai20k-codex-09-a-10	đối chiếu đầy đủ	A	A	First-order normal equations X^T residual=0	—	—
-09	ai20k-codex-09-bp-03	kiểm tra có chọn lọc	—	—	—	python	—
-09	ai20k-codex-09-bd-05	kiểm tra có chọn lọc	—	—	—	sql	—
-09	ai20k-codex-09-bd-06	kiểm tra có chọn lọc	—	—	—	sql	—
-09	ai20k-codex-09-bd-07	kiểm tra có chọn lọc	—	—	—	sql	—
-09	ai20k-codex-09-coding-max-gain	kiểm tra có chọn lọc	—	—	—	python	—
-09	ai20k-codex-09-coding-runs	kiểm tra có chọn lọc	—	—	—	python	—
+09	ai20k-codex-09-bp-01	đối chiếu đầy đủ	A	A	empty substring always matches	python	—
+09	ai20k-codex-09-bp-02	đối chiếu đầy đủ	A	A	identity bypasses custom equality	python	—
+09	ai20k-codex-09-bp-03	đối chiếu đầy đủ	A	A	short circuit before division	python	—
+09	ai20k-codex-09-bp-04	đối chiếu đầy đủ	A	A	keyword unpack preserves names	python	—
+09	ai20k-codex-09-bp-05	đối chiếu đầy đủ	A	A	native coroutine body awaits scheduling	python	—
+09	ai20k-codex-09-bp-06	đối chiếu đầy đủ	A	A	explicit config removes ambient state	—	—
+09	ai20k-codex-09-bp-07	đối chiếu đầy đủ	A	A	ABCMeta blocks abstract instance	python	—
+09	ai20k-codex-09-bp-08	đối chiếu đầy đủ	A	A	annotation does not change return type	python	—
+09	ai20k-codex-09-bp-09	đối chiếu đầy đủ	A	A	half-open equality interval length	python	—
+09	ai20k-codex-09-bp-10	đối chiếu đầy đủ	A	A	all suffix prefixes update, Fenwick log walks	—	—
+09	ai20k-codex-09-bp-11	đối chiếu đầy đủ	A	A	one DFS per reachable component	—	—
+09	ai20k-codex-09-bp-12	đối chiếu đầy đủ	A	A	extend only from smaller prior elements	—	Expert → Hard
+09	ai20k-codex-09-bp-13	đối chiếu đầy đủ	A	A	apply higher precedence, recheck top until stopping	python	—
+09	ai20k-codex-09-bp-14	đối chiếu đầy đủ	A	A	distinct identity sentinel	python	—
+09	ai20k-codex-09-bp-15	đối chiếu đầy đủ	A	A	picklable top-level function with local resources	python	—
+09	ai20k-codex-09-bd-01	đối chiếu đầy đủ	A	A	axis 0 retained as length 1	python	—
+09	ai20k-codex-09-bd-02	đối chiếu đầy đủ	A	A	columns are axis 1	python	—
+09	ai20k-codex-09-bd-03	đối chiếu đầy đủ	A	A	include NA explicitly	python	—
+09	ai20k-codex-09-bd-04	đối chiếu đầy đủ	A	A	unique cell key reshapes without aggregate	python	—
+09	ai20k-codex-09-bd-05	đối chiếu đầy đủ	72	72	72 | Bản thay thế đã tự giải lại: Vế trái có 2 và NULL. Vế phải có NULL, 2 và 8. INTERSECT trả mỗi giá trị chung một lần và coi NULL ở hai vế là cùng giá trị khi làm phép tập hợp. COUNT(*) đếm cả hai hàng kết quả.	sql	—
+09	ai20k-codex-09-bd-06	đối chiếu đầy đủ	1	1	1	sql	—
+09	ai20k-codex-09-bd-07	đối chiếu đầy đủ	5	5	5	sql	—
+09	ai20k-codex-09-bd-08	đối chiếu đầy đủ	A	A	first inaccurate node isolates skew/stale stats	—	—
+09	ai20k-codex-09-bd-09	đối chiếu đầy đủ	A	A	producer namespace prevents false dedup	—	—
+09	ai20k-codex-09-cm-01	đối chiếu đầy đủ	A	A	binary complement is legitimate	—	—
+09	ai20k-codex-09-cm-02	đối chiếu đầy đủ	A	A	hold out unseen customer IDs to test generalization	—	—
+09	ai20k-codex-09-cm-03	đối chiếu đầy đủ	A	A	sample-weighted sum of batch means	python	—
+09	ai20k-codex-09-cm-04	đối chiếu đầy đủ	A	A	larger min leaf forbids singleton	—	—
+09	ai20k-codex-09-cm-05	đối chiếu đầy đủ	A	A	shrink multiplier on new tree	—	—
+09	ai20k-codex-09-cm-06	đối chiếu đầy đủ	A	A	iteration count selected on test	—	—
+09	ai20k-codex-09-cm-07	đối chiếu đầy đủ	A	A	predeclare runs and characterize variation	python	—
+09	ai20k-codex-09-cm-08	đối chiếu đầy đủ	A	A	precision changes with class prior	—	—
+09	ai20k-codex-09-cm-09	đối chiếu đầy đủ	A	A	active margin constraint equals 1	—	—
+09	ai20k-codex-09-cm-10	đối chiếu đầy đủ	A	A	pure impurity starts at 0	—	—
+09	ai20k-codex-09-cm-11	đối chiếu đầy đủ	A	A	enforce ordered quantile estimates	—	—
+09	ai20k-codex-09-cm-12	đối chiếu đầy đủ	A	A	conditional laws unchanged, ties half credit	—	—
+09	ai20k-codex-09-cm-13	đối chiếu đầy đủ	A	A	shared preprocessor keeps feature units aligned	python	—
+09	ai20k-codex-09-cm-14	đối chiếu đầy đủ	A	A	narrower interval at same coverage	—	—
+09	ai20k-codex-09-cm-15	đối chiếu đầy đủ	A	A	consider stability and usefulness	—	—
+09	ai20k-codex-09-cm-16	đối chiếu đầy đủ	A	A	ground truth separate from pseudo-label loop	—	—
+09	ai20k-codex-09-cm-17	đối chiếu đầy đủ	A	A	prospective shadow logs as-of inputs	—	—
+09	ai20k-codex-09-cm-18	đối chiếu đầy đủ	0	0	0	python	—
+09	ai20k-codex-09-cm-19	đối chiếu đầy đủ	A	A	accuracy is maximized by modal label	—	—
+09	ai20k-codex-09-cm-20	đối chiếu đầy đủ	A	A	score index needs published label order	python	—
+09	ai20k-codex-09-cm-21	đối chiếu đầy đủ	A	A	groupwise silhouette exposes weak cluster	—	—
+09	ai20k-codex-09-cv-01	đối chiếu đầy đủ	A	A	weights used as constants in forward	—	—
+09	ai20k-codex-09-cv-02	đối chiếu đầy đủ	A	A	out=10,in=3,k=5x5	—	—
+09	ai20k-codex-09-cv-03	đối chiếu đầy đủ	7	7	7	python	—
+09	ai20k-codex-09-cv-04	đối chiếu đầy đủ	A	A	padding must not win max	—	—
+09	ai20k-codex-09-cv-05	đối chiếu đầy đủ	A	A	channel broadcast against second axis	python	—
+09	ai20k-codex-09-cv-06	đối chiếu đầy đủ	A	A	K,V from encoder	—	—
+09	ai20k-codex-09-cv-07	đối chiếu đầy đủ	12 intended	12	underconstrained; intended 12	python	—
+09	ai20k-codex-09-cv-08	đối chiếu đầy đủ	A	A	residual derivative includes identity term	—	—
+09	ai20k-codex-09-cv-09	đối chiếu đầy đủ	A	A	translate then clip and filter by visibility	—	—
+09	ai20k-codex-09-cv-10	đối chiếu đầy đủ	A	A	lateral high-resolution and deep semantics	—	—
+09	ai20k-codex-09-cv-11	đối chiếu đầy đủ	A	A	merge translated boxes across tiles	—	—
+09	ai20k-codex-09-cv-12	đối chiếu đầy đủ	A	A	add (3,0)	—	—
+09	ai20k-codex-09-cv-13	đối chiếu đầy đủ	A	A	scale displacement by predictive uncertainty	—	—
+09	ai20k-codex-09-cv-14	đối chiếu đầy đủ	A	A	audit annotation before changing capacity	—	—
+09	ai20k-codex-09-cv-15	đối chiếu đầy đủ	A	A	factor near zero for p_t near one	—	—
+09	ai20k-codex-09-cv-16	đối chiếu đầy đủ	A	A	independent sigmoid for each Bernoulli	—	—
+09	ai20k-codex-09-cv-17	đối chiếu đầy đủ	A	A	paired same-image compression levels	—	—
+09	ai20k-codex-09-cv-18	đối chiếu đầy đủ	A	A	labels must track retained evidence	—	—
+09	ai20k-codex-09-cl-01	đối chiếu đầy đủ	A	A	document classification yields one label	—	—
+09	ai20k-codex-09-cl-02	đối chiếu đầy đủ	A	A	token appended to prefix	—	—
+09	ai20k-codex-09-cl-03	đối chiếu đầy đủ	A	A	masked model uses right context	—	—
+09	ai20k-codex-09-cl-04	đối chiếu đầy đủ	A	A	link mention to contextual entity	—	—
+09	ai20k-codex-09-cl-05	đối chiếu đầy đủ	A	A	dictionary lemma	—	—
+09	ai20k-codex-09-cl-06	đối chiếu đầy đủ	A	A	field weights evaluated on fixed relevance labels	—	—
+09	ai20k-codex-09-cl-07	đối chiếu đầy đủ	A	A	measure boundary evidence and duplicated tokens	—	—
+09	ai20k-codex-09-cl-08	đối chiếu đầy đủ	A	A	carry structured missingness and provenance	—	—
+09	ai20k-codex-09-cl-09	đối chiếu đầy đủ	A	A	map semantically equivalent abstention states	—	—
+09	ai20k-codex-09-cl-10	đối chiếu đầy đủ	A	A	additional log-prob terms nonpositive, compare only with chosen sequence semantics	—	—
+09	ai20k-codex-09-cl-11	đối chiếu đầy đủ	A intended	A	A intended, corrupted delimiter wording	python	—
+09	ai20k-codex-09-cl-12	đối chiếu đầy đủ	A	A	shape compatibility does not prove transfer	—	—
+09	ai20k-codex-09-cl-13	đối chiếu đầy đủ	A	A	swap order while retaining content	—	—
+09	ai20k-codex-09-cl-14	đối chiếu đầy đủ	200	200	200	python	—
+09	ai20k-codex-09-cl-15	đối chiếu đầy đủ	A	A	compare bilingual equivalent rubric and exceptions	—	—
+09	ai20k-codex-09-cl-16	đối chiếu đầy đủ	A	A	meter every executor attempt	—	—
+09	ai20k-codex-09-cl-17	đối chiếu đầy đủ	A	A	DAG validates upstream output before dependent node	—	—
+09	ai20k-codex-09-cl-18	đối chiếu đầy đủ	A	A	host reports actual state	—	—
+09	ai20k-codex-09-cl-19	đối chiếu đầy đủ	A	A	expire preferences before context injection	—	—
+09	ai20k-codex-09-cl-20	đối chiếu đầy đủ	-	rubric	trace snapshot versions and citations then reconstruct with restricted retention	—	—
+09	ai20k-codex-09-cl-21	đối chiếu đầy đủ	A	A	evaluate one consistent span convention	—	—
+09	ai20k-codex-09-cl-22	đối chiếu đầy đủ	A	A	schema must prohibit unlisted fields	—	—
+09	ai20k-codex-09-ci-01	đối chiếu đầy đủ	A	A	permitted bounded retry and backoff	—	—
+09	ai20k-codex-09-ci-02	đối chiếu đầy đủ	A	A	justify numeric tolerance	—	—
+09	ai20k-codex-09-ci-03	đối chiếu đầy đủ	A	A	separate anonymous route assignment and audit cohorts	—	—
+09	ai20k-codex-09-ci-04	đối chiếu đầy đủ	A	A	use supported process start and initialize GPU inside process	—	—
+09	ai20k-codex-09-ci-05	đối chiếu đầy đủ	A	A	correlate tail latency with GC and allocation	—	—
+09	ai20k-codex-09-ci-06	đối chiếu đầy đủ	A	A	deadline plus progress guarantee	—	—
+09	ai20k-codex-09-ci-07	đối chiếu đầy đủ	A	A	tag route and revision	—	—
+09	ai20k-codex-09-ci-08	đối chiếu đầy đủ	A	A	bound size-dependent memory	—	—
+09	ai20k-codex-09-ci-09	đối chiếu đầy đủ	-	rubric	deterministic fixture and metric tolerance with guarded rollout	—	—
+09	ai20k-codex-09-d-01	đối chiếu đầy đủ	A	A	120 is below 180	—	—
+09	ai20k-codex-09-d-02	đối chiếu đầy đủ	0.375	0.375	0.375	python	—
+09	ai20k-codex-09-d-03	đối chiếu đầy đủ	A	A	inclusive OR true on both	—	—
+09	ai20k-codex-09-d-04	đối chiếu đầy đủ	A	A	compare raw and reporting transformations	—	—
+09	ai20k-codex-09-d-05	đối chiếu đầy đủ	A	A	validate proxy against real outcomes	—	—
+09	ai20k-codex-09-d-06	đối chiếu đầy đủ	A	A	state verified facts, unknowns and decision effect	—	—
+09	ai20k-codex-09-d-07	đối chiếu đầy đủ	A	A	same task mix weights permit conditional comparison	—	—
+09	ai20k-codex-09-d-08	đối chiếu đầy đủ	A	A	check raw image and embedded metadata too	—	—
+09	ai20k-codex-09-d-09	đối chiếu đầy đủ	A	A	normalize units before comparing	—	—
+09	ai20k-codex-09-d-10	đối chiếu đầy đủ	A	A	approval and effective scope matter before recency	—	—
+09	ai20k-codex-09-d-11	đối chiếu đầy đủ	A	A	aggregate and limit attributes	—	—
+09	ai20k-codex-09-d-12	đối chiếu đầy đủ	A	A	support too low for reliable comparison	—	—
+09	ai20k-codex-09-d-13	đối chiếu đầy đủ	A	A	approval from authoritative workflow	—	—
+09	ai20k-codex-09-d-14	đối chiếu đầy đủ	A	A	use time-normalized rate with exposure mix	—	—
+09	ai20k-codex-09-d-15	đối chiếu đầy đủ	A	A	treat examples as hypotheses to validate	—	—
+09	ai20k-codex-09-d-16	đối chiếu đầy đủ	A	A	redress past outcomes through review	—	—
+09	ai20k-codex-09-d-17	đối chiếu đầy đủ	A	A	record reason codes and controlled locator	—	—
+09	ai20k-codex-09-d-18	đối chiếu đầy đủ	A	A	independent reviewer and predeclare metrics	—	—
+09	ai20k-codex-09-d-19	đối chiếu đầy đủ	A	A	100-3*50=-50	python	—
+09	ai20k-codex-09-d-20	đối chiếu đầy đủ	A	A	only practice-score interpretation supported	—	—
+09	ai20k-codex-09-d-21	đối chiếu đầy đủ	A	A	consistent suppression across related requests	—	—
+09	ai20k-codex-09-d-22	đối chiếu đầy đủ	-	rubric	sampling within groups, human review and staged permissions	—	—
+09	ai20k-codex-09-coding-max-gain	đối chiếu đầy đủ	-	rubric	one-pass prior minimum; empty and decreasing return zero	python-coding	—
+09	ai20k-codex-09-coding-runs	đối chiếu đầy đủ	-	rubric	RLE Unicode runs incl singleton, final flush; last constraint ambiguous	python-coding	—
 10	ai20k-codex-10-a-01	đối chiếu đầy đủ	A	A	New sample exceeds old maximum, order-stat bound rises	—	—
 10	ai20k-codex-10-a-02	đối chiếu đầy đủ	A	A	Partition covers all with disjoint cells	—	—
 10	ai20k-codex-10-a-03	đối chiếu đầy đủ	7	7	Sum diagonal 0+2+5	—	—
@@ -850,14 +1255,124 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 10	ai20k-codex-10-a-08	đối chiếu đầy đủ	0.25	0.25	Exponentiate log value	—	Hard → Easy
 10	ai20k-codex-10-a-09	đối chiếu đầy đủ	A	A	Mixed derivatives zero for separable function | clarify asking mixed entry value and reason	—	—
 10	ai20k-codex-10-a-10	đối chiếu đầy đủ	A	A	Linear combo equals (a,b,0)	—	—
-10	ai20k-codex-10-bp-05	kiểm tra có chọn lọc	—	—	—	python	—
-10	ai20k-codex-10-bp-06	kiểm tra có chọn lọc	—	—	—	python	—
-10	ai20k-codex-10-bp-07	kiểm tra có chọn lọc	—	—	—	python	—
-10	ai20k-codex-10-bp-11	kiểm tra có chọn lọc	—	—	—	python	—
-10	ai20k-codex-10-bp-14	kiểm tra có chọn lọc	—	—	—	python	—
-10	ai20k-codex-10-cv-05	kiểm tra có chọn lọc	—	—	—	—	—
-10	ai20k-codex-10-coding-pair-count	kiểm tra có chọn lọc	—	—	—	python	—
-10	ai20k-codex-10-coding-label-order	kiểm tra có chọn lọc	—	—	—	python	—
+10	ai20k-codex-10-bp-01	đối chiếu đầy đủ	A	A	read-only representation must protect backing and nested state	python	—
+10	ai20k-codex-10-bp-02	đối chiếu đầy đủ	A	A	endpoints already connected; need fresh edge and cycle convention	python	—
+10	ai20k-codex-10-bp-03	đối chiếu đầy đủ	A	A	decoded semantics equal subject to normalization	python	—
+10	ai20k-codex-10-bp-04	đối chiếu đầy đủ	A	A	isolate warmup and repeated steady-state	—	—
+10	ai20k-codex-10-bp-05	đối chiếu đầy đủ	B	B	one code point and two bytes UTF-8	python	—
+10	ai20k-codex-10-bp-06	đối chiếu đầy đủ	A	A	membership gives bool True	python	—
+10	ai20k-codex-10-bp-07	đối chiếu đầy đủ	C	C	replacement keeps position, deletion/reinsert moves to end	python	—
+10	ai20k-codex-10-bp-08	đối chiếu đầy đủ	24	24	24	python	—
+10	ai20k-codex-10-bp-09	đối chiếu đầy đủ	A	A	height bounds a single root-to-leaf path	—	—
+10	ai20k-codex-10-bp-10	đối chiếu đầy đủ	A	A	replace current kth-largest if newcomer exceeds it	python	—
+10	ai20k-codex-10-bp-11	đối chiếu đầy đủ	A	A	stop exclusive selects e,l,l	python	—
+10	ai20k-codex-10-bp-12	đối chiếu đầy đủ	A	A	stable sort preserves original tie ordering	python	—
+10	ai20k-codex-10-bp-13	đối chiếu đầy đủ	A	A	shallow snapshot only sufficient for immutable elements	python	—
+10	ai20k-codex-10-bp-14	đối chiếu đầy đủ	B	B	ordered pairs hook sees duplicates before dictionary collapse	python	—
+10	ai20k-codex-10-bp-15	đối chiếu đầy đủ	A	A	cache key must cover full dependency set	—	—
+10	ai20k-codex-10-bd-01	đối chiếu đầy đủ	A	A	cannot reshape ten into twelve	python	—
+10	ai20k-codex-10-bd-02	đối chiếu đầy đủ	A	A	asarray may alias	python	—
+10	ai20k-codex-10-bd-03	đối chiếu đầy đủ	A	A	schema constraints by column	python	—
+10	ai20k-codex-10-bd-04	đối chiếu đầy đủ	A	A	explicit nullable dtype preserves missing	python	—
+10	ai20k-codex-10-bd-05	đối chiếu đầy đủ	A	A	slice on day level independent of tenant	python	—
+10	ai20k-codex-10-bd-06	đối chiếu đầy đủ	A	A	join both key components	sql	—
+10	ai20k-codex-10-bd-07	đối chiếu đầy đủ	A	A	first matching WHEN chooses mid	sql	—
+10	ai20k-codex-10-bd-08	đối chiếu đầy đủ	A	A	filter per-row before reducing away version axis	sql	—
+10	ai20k-codex-10-cm-01	đối chiếu đầy đủ	A	A	minimize norm since plane distance is reciprocal norm	—	—
+10	ai20k-codex-10-cm-02	đối chiếu đầy đủ	A	A	unsupervised grouping	—	—
+10	ai20k-codex-10-cm-03	đối chiếu đầy đủ	1 conditional	1	1 if L1 zero and no clipping/constraints	python	—
+10	ai20k-codex-10-cm-04	đối chiếu đầy đủ	A	A	correlated errors limit averaging variance reduction	—	—
+10	ai20k-codex-10-cm-05	đối chiếu đầy đủ	1	1	1	python	—
+10	ai20k-codex-10-cm-06	đối chiếu đầy đủ	A	A	L1 induces sparse solutions	—	—
+10	ai20k-codex-10-cm-07	đối chiếu đầy đủ	A	A	one of three exclusive classes	—	—
+10	ai20k-codex-10-cm-08	đối chiếu đầy đủ	A	A	take more measurements; shrinking gap alone does not show validation improving	—	—
+10	ai20k-codex-10-cm-09	đối chiếu đầy đủ	A	A	absolute error minimized by a median	—	—
+10	ai20k-codex-10-cm-10	đối chiếu đầy đủ	A	A	unknown handling fitted in artifact schema	—	—
+10	ai20k-codex-10-cm-11	đối chiếu đầy đủ	-1	-1	-1	python	—
+10	ai20k-codex-10-cm-12	đối chiếu đầy đủ	A	A	counterfactual for policy effect needs comparable outcome	—	—
+10	ai20k-codex-10-cm-13	đối chiếu đầy đủ	0.82	0.82	0.82	python	—
+10	ai20k-codex-10-cm-14	đối chiếu đầy đủ	A	A	observed survival a lower bound at censoring	—	—
+10	ai20k-codex-10-cm-15	đối chiếu đầy đủ	A	A	selection bias requires evaluation held outside selection	—	—
+10	ai20k-codex-10-cm-16	đối chiếu đầy đủ	A	A	inverse scaler after inverse PCA	—	—
+10	ai20k-codex-10-cm-17	đối chiếu đầy đủ	25	25	25	—	—
+10	ai20k-codex-10-cm-18	đối chiếu đầy đủ	A	A	squared distance equals 2−2 dot	python	—
+10	ai20k-codex-10-cm-19	đối chiếu đầy đủ	3.666666667	3.666666667	3.666666667	python	—
+10	ai20k-codex-10-cm-20	đối chiếu đầy đủ	A	A	normalized likelihood-times-prior is 0.8	python	—
+10	ai20k-codex-10-cm-21	đối chiếu đầy đủ	A	A	0.9>=0.6 so positive	—	—
+10	ai20k-codex-10-cv-01	đối chiếu đầy đủ	1	1	1	—	—
+10	ai20k-codex-10-cv-02	đối chiếu đầy đủ	A	A	pixelwise binary mask	—	—
+10	ai20k-codex-10-cv-03	đối chiếu đầy đủ	0	0	0	python	—
+10	ai20k-codex-10-cv-04	đối chiếu đầy đủ	108	108	108	python	—
+10	ai20k-codex-10-cv-05	đối chiếu đầy đủ	B	B	interpolate patch grid and keep special token	—	—
+10	ai20k-codex-10-cv-06	đối chiếu đầy đủ	-1	-1	−1	python	—
+10	ai20k-codex-10-cv-07	đối chiếu đầy đủ	A	A	trade recompute for stored activations	—	—
+10	ai20k-codex-10-cv-08	đối chiếu đầy đủ	A	A	learnable 1x1 matches channel dimension	—	—
+10	ai20k-codex-10-cv-09	đối chiếu đầy đủ	A	A	lateral high-res then fused top-down	—	—
+10	ai20k-codex-10-cv-10	đối chiếu đầy đủ	A	A	MAE on fixed ranks assigns larger penalty	python	—
+10	ai20k-codex-10-cv-11	đối chiếu đầy đủ	A	A	transform both spatial coordinates and frame components	python	—
+10	ai20k-codex-10-cv-12	đối chiếu đầy đủ	A	A	image-level classification output	—	—
+10	ai20k-codex-10-cv-13	đối chiếu đầy đủ	A	A	need spatially aligned logits	—	—
+10	ai20k-codex-10-cv-14	đối chiếu đầy đủ	A	A	calibration empirical, target smoothing does not guarantee it	—	—
+10	ai20k-codex-10-cv-15	đối chiếu đầy đủ	A	A	positive Dice or IoU scores with empty convention	—	—
+10	ai20k-codex-10-cv-16	đối chiếu đầy đủ	0.2	0.2	0.2	python	—
+10	ai20k-codex-10-cv-17	đối chiếu đầy đủ	A	A	stratify by image shape to expose tail	—	—
+10	ai20k-codex-10-cv-18	đối chiếu đầy đủ	10	10	10	python	—
+10	ai20k-codex-10-cl-01	đối chiếu đầy đủ	A	A	one conditional next token per step	—	—
+10	ai20k-codex-10-cl-02	đối chiếu đầy đủ	A	A	client includes conversation context	—	—
+10	ai20k-codex-10-cl-03	đối chiếu đầy đủ	A	A	rerank candidates offered by retriever	—	—
+10	ai20k-codex-10-cl-04	đối chiếu đầy đủ	62	62	62	python	—
+10	ai20k-codex-10-cl-05	đối chiếu đầy đủ	A	A	compare claim directly against cited evidence	—	—
+10	ai20k-codex-10-cl-06	đối chiếu đầy đủ	A	A	exact keyword match retains SKU identity	—	—
+10	ai20k-codex-10-cl-07	đối chiếu đầy đủ	A	A	require completion and parse/validate before committing	—	—
+10	ai20k-codex-10-cl-08	đối chiếu đầy đủ	A	A	include effective dates and supersession metadata	—	—
+10	ai20k-codex-10-cl-09	đối chiếu đầy đủ	A	A	group documents by family before splitting	—	—
+10	ai20k-codex-10-cl-10	đối chiếu đầy đủ	A	A	compare same generator on ordinary and sufficient gold context	—	—
+10	ai20k-codex-10-cl-11	đối chiếu đầy đủ	0.1	0.1	0.1	python	—
+10	ai20k-codex-10-cl-12	đối chiếu đầy đủ	A	A	labeled query/document bilingual slices	—	—
+10	ai20k-codex-10-cl-13	đối chiếu đầy đủ	A	A	extra log terms nonpositive, length bias	—	—
+10	ai20k-codex-10-cl-14	đối chiếu đầy đủ	60	60	60	python	—
+10	ai20k-codex-10-cl-15	đối chiếu đầy đủ	A	A	recover layout reading order before indexing	—	—
+10	ai20k-codex-10-cl-16	đối chiếu đầy đủ	A	A	same actual prefix and safe scope, other tokens not shared	—	—
+10	ai20k-codex-10-cl-17	đối chiếu đầy đủ	A	A	no scope to send real invoice	—	—
+10	ai20k-codex-10-cl-18	đối chiếu đầy đủ	-	rubric	host reconciles all IDs with completed durable record	—	—
+10	ai20k-codex-10-cl-19	đối chiếu đầy đủ	0.8	0.8	0.8	python	—
+10	ai20k-codex-10-cl-20	đối chiếu đầy đủ	A	A	different dimensions preclude dot product	—	—
+10	ai20k-codex-10-cl-21	đối chiếu đầy đủ	A	A	parse locale-aware numeric value and unit	—	—
+10	ai20k-codex-10-cl-22	đối chiếu đầy đủ	A	A	cite each conflicting claim independently	—	—
+10	ai20k-codex-10-cl-23	đối chiếu đầy đủ	A	A	abstain until effective date supported	—	—
+10	ai20k-codex-10-ci-01	đối chiếu đầy đủ	A	A	shape channels plus axes; RGB order useful too	—	—
+10	ai20k-codex-10-ci-02	đối chiếu đầy đủ	200	200	200	python	—
+10	ai20k-codex-10-ci-03	đối chiếu đầy đủ	A	A	quantile of per-request total needed	python	—
+10	ai20k-codex-10-ci-04	đối chiếu đầy đủ	A	A	priority with service guarantees	—	—
+10	ai20k-codex-10-ci-05	đối chiếu đầy đủ	A	A	at most two before extra memory; fit needs headroom	python	—
+10	ai20k-codex-10-ci-06	đối chiếu đầy đủ	A	A	discard expired jobs with truthful status	python	—
+10	ai20k-codex-10-ci-07	đối chiếu đầy đủ	A	A	trusted expected digest compared at load	—	—
+10	ai20k-codex-10-ci-08	đối chiếu đầy đủ	25	25	25	python	Hard → Easy
+10	ai20k-codex-10-ci-09	đối chiếu đầy đủ	A	A	record actual deployed artifact id	—	—
+10	ai20k-codex-10-d-01	đối chiếu đầy đủ	A	A	dismissal interaction logged at display surface	—	—
+10	ai20k-codex-10-d-02	đối chiếu đầy đủ	A	A	restore preceding label	—	—
+10	ai20k-codex-10-d-03	đối chiếu đầy đủ	A	A	adjudicate hard cases with rubric and reasons	—	—
+10	ai20k-codex-10-d-04	đối chiếu đầy đủ	A	A	negation of exists implies none	—	—
+10	ai20k-codex-10-d-05	đối chiếu đầy đủ	A	A	interval spans both signs	—	—
+10	ai20k-codex-10-d-06	đối chiếu đầy đủ	A	A	analyze by random assignment	—	—
+10	ai20k-codex-10-d-07	đối chiếu đầy đủ	A	A	sample size and uncertainty matter	python	—
+10	ai20k-codex-10-d-08	đối chiếu đầy đủ	A	A	end-to-end work incl rework	—	—
+10	ai20k-codex-10-d-09	đối chiếu đầy đủ	A	A	evaluate representative variant with qualified reviewers	—	—
+10	ai20k-codex-10-d-10	đối chiếu đầy đủ	A	A	minimize address before processing	—	—
+10	ai20k-codex-10-d-11	đối chiếu đầy đủ	A	A	state uncertainty plus canonical verification path	—	—
+10	ai20k-codex-10-d-12	đối chiếu đầy đủ	A	A	contrapositive owner requirement	—	—
+10	ai20k-codex-10-d-13	đối chiếu đầy đủ	A	A	sample traffic beyond self-selected reporters	python	—
+10	ai20k-codex-10-d-14	đối chiếu đầy đủ	A	A	D outranks A,B,C	—	—
+10	ai20k-codex-10-d-15	đối chiếu đầy đủ	A	A	within-group proposal rate conditions on eligible	—	Hard → Medium
+10	ai20k-codex-10-d-16	đối chiếu đầy đủ	A	A	equivalent text and programmatically announced status	—	—
+10	ai20k-codex-10-d-17	đối chiếu đầy đủ	A	A	callback arrival does not prove successful persist	—	—
+10	ai20k-codex-10-d-18	đối chiếu đầy đủ	A	A	aggregate only needed fields within window	—	—
+10	ai20k-codex-10-d-19	đối chiếu đầy đủ	A	A	false AND true yields false	—	—
+10	ai20k-codex-10-d-20	đối chiếu đầy đủ	A	A	append linked correction to affected artifact	—	—
+10	ai20k-codex-10-d-21	đối chiếu đầy đủ	A	A	measure improvement against comparator	—	—
+10	ai20k-codex-10-d-22	đối chiếu đầy đủ	A	A	monitor reopen rate fixed window	—	—
+10	ai20k-codex-10-coding-pair-count	đối chiếu đầy đủ	-	rubric	two pointers with duplicate skipping after hit, same value requires two indexes	python-coding	—
+10	ai20k-codex-10-coding-label-order	đối chiếu đầy đủ	-	rubric	casefold counts then select first original once; test Unicode and empty	python-coding	—
 11	ai20k-codex-11-a-01	đối chiếu đầy đủ	-3	-3	Coordinate projection against second basis vector	—	—
 11	ai20k-codex-11-a-02	đối chiếu đầy đủ	A	A	Translation preserves ranks and shifts every order statistic +10	—	—
 11	ai20k-codex-11-a-03	đối chiếu đầy đủ	A	A	Three rows, each dot product zero	—	—
@@ -868,13 +1383,119 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 11	ai20k-codex-11-a-08	đối chiếu đầy đủ	A	A	Offset cancels in centered observations | duplicate 01-a-08	—	—
 11	ai20k-codex-11-a-09	đối chiếu đầy đủ	-0.5	-0.5	Proj=(2.5,2.5), first residual 2−2.5	—	—
 11	ai20k-codex-11-a-10	đối chiếu đầy đủ	2.56	2.56	g'(4)=8, delta variance=64*.04 | difficulty M/H	—	Expert → Hard
-11	ai20k-codex-11-bp-01	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-bp-02	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-bp-03	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-bp-07	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-bp-10	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-bd-03	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-bd-04	kiểm tra có chọn lọc	—	—	—	sql	—
-11	ai20k-codex-11-bd-06	kiểm tra có chọn lọc	—	—	—	sql	—
-11	ai20k-codex-11-coding-rotate-grid	kiểm tra có chọn lọc	—	—	—	python	—
-11	ai20k-codex-11-coding-meeting-peak	kiểm tra có chọn lọc	—	—	—	python	—
+11	ai20k-codex-11-bp-01	đối chiếu đầy đủ	B	B	AB ASCII hexadecimal 41 and 42	python	—
+11	ai20k-codex-11-bp-02	đối chiếu đầy đủ	A	A	dict literal empty	python	—
+11	ai20k-codex-11-bp-03	đối chiếu đầy đủ	C	C	sign stays first, total width four	python	—
+11	ai20k-codex-11-bp-04	đối chiếu đầy đủ	A	A	str(n) gives concatenable text	python	—
+11	ai20k-codex-11-bp-05	đối chiếu đầy đủ	A	A	oldest is front	python	—
+11	ai20k-codex-11-bp-06	đối chiếu đầy đủ	A	A	adjacent order implies global order	python	—
+11	ai20k-codex-11-bp-07	đối chiếu đầy đủ	C	C	split only first colon, keep separator	python	—
+11	ai20k-codex-11-bp-08	đối chiếu đầy đủ	A	A	matches top of stack	python	—
+11	ai20k-codex-11-bp-09	đối chiếu đầy đủ	A	A	new list identity per key	python	—
+11	ai20k-codex-11-bp-10	đối chiếu đầy đủ	A	A	finally runs before print of return value	python	—
+11	ai20k-codex-11-bp-11	đối chiếu đầy đủ	A	A	half-open binary search retains true candidate through hi=mid	python	—
+11	ai20k-codex-11-bp-12	đối chiếu đầy đủ	A	A	mark before enqueue so parallel entries do not duplicate	python	—
+11	ai20k-codex-11-bp-13	đối chiếu đầy đủ	A	A	heap merge sorted heads lazily	python	—
+11	ai20k-codex-11-bp-14	đối chiếu đầy đủ	15	15	15	python	—
+11	ai20k-codex-11-bp-15	đối chiếu đầy đủ	A	A	distance improves to -1 after A finalized	python	—
+11	ai20k-codex-11-bd-01	đối chiếu đầy đủ	A	A	tail, skew and per-stage partition footprint	—	—
+11	ai20k-codex-11-bd-02	đối chiếu đầy đủ	A	A	header names come from first row	python	—
+11	ai20k-codex-11-bd-03	đối chiếu đầy đủ	B	B	forward differences -3,0,4	python	—
+11	ai20k-codex-11-bd-04	đối chiếu đầy đủ	4 conditional	4	4 assuming unique id 4; only one row given	sql	—
+11	ai20k-codex-11-bd-05	đối chiếu đầy đủ	A	A	promote before adding to avoid uint8 wrap	python	—
+11	ai20k-codex-11-bd-06	đối chiếu đầy đủ	7	7	7	sql	—
+11	ai20k-codex-11-bd-07	đối chiếu đầy đủ	A	A	sum required before pivot cell assignment	python	—
+11	ai20k-codex-11-bd-08	đối chiếu đầy đủ	A	A	correlated NOT EXISTS ignores unrelated nullable matches; specify customer primary key	sql	—
+11	ai20k-codex-11-cm-01	đối chiếu đầy đủ	A	A	logit may be negative, probability cannot	—	—
+11	ai20k-codex-11-cm-02	đối chiếu đầy đủ	A	A	test held outside all model selection	—	—
+11	ai20k-codex-11-cm-03	đối chiếu đầy đủ	3	3	3	—	—
+11	ai20k-codex-11-cm-04	đối chiếu đầy đủ	3	3	3	python	—
+11	ai20k-codex-11-cm-05	đối chiếu đầy đủ	A	A	true positive class missed by model is FN	python	—
+11	ai20k-codex-11-cm-06	đối chiếu đầy đủ	A	A	k denotes number of clusters	—	—
+11	ai20k-codex-11-cm-07	đối chiếu đầy đủ	A	A	local constancy implies derivative zero	—	—
+11	ai20k-codex-11-cm-08	đối chiếu đầy đủ	A	A	inference forward with weights fixed	—	—
+11	ai20k-codex-11-cm-09	đối chiếu đầy đủ	A	A	unweighted macro over per-class measurements	—	—
+11	ai20k-codex-11-cm-10	đối chiếu đầy đủ	A	A	calibrate on labeled untouched data or out-of-fold scores	python	—
+11	ai20k-codex-11-cm-11	đối chiếu đầy đủ	A	A	0 if finite differentiable	—	—
+11	ai20k-codex-11-cm-12	đối chiếu đầy đủ	A	A	fraction of target among actual top 20 with enough ranked tickets	—	—
+11	ai20k-codex-11-cm-13	đối chiếu đầy đủ	A	A	threshold c_FP/(c_FP+c_FN) falls under fixed-cost well-calibrated assumptions	python	—
+11	ai20k-codex-11-cm-14	đối chiếu đầy đủ	A	A	range validation and fallback	—	—
+11	ai20k-codex-11-cm-15	đối chiếu đầy đủ	A	A	seasonal comparable calendar and separate holiday slices	—	—
+11	ai20k-codex-11-cm-16	đối chiếu đầy đủ	A	A	use outcome labels and cohorts to calculate reliability	—	—
+11	ai20k-codex-11-cm-17	đối chiếu đầy đủ	A	A	predict spread dependent on feature, measure coverage	—	—
+11	ai20k-codex-11-cm-18	đối chiếu đầy đủ	A	A	binary rank metric per target class	—	—
+11	ai20k-codex-11-cm-19	đối chiếu đầy đủ	A	A	vote negative, mean 1.97/3 positive	python	—
+11	ai20k-codex-11-cm-20	đối chiếu đầy đủ	A	A	selection conditional on true positive depends on x so fails SCAR	—	—
+11	ai20k-codex-11-cm-21	đối chiếu đầy đủ	A	A	joint shuffle preserves pair dependence while removing information jointly	python	—
+11	ai20k-codex-11-cv-01	đối chiếu đầy đủ	20	20	20	python	—
+11	ai20k-codex-11-cv-02	đối chiếu đầy đủ	A	A	red green blue	—	—
+11	ai20k-codex-11-cv-03	đối chiếu đầy đủ	A	A	forward pass	—	—
+11	ai20k-codex-11-cv-04	đối chiếu đầy đủ	0.375	0.375	0.375	python	—
+11	ai20k-codex-11-cv-05	đối chiếu đầy đủ	24	24	24	python	—
+11	ai20k-codex-11-cv-06	đối chiếu đầy đủ	A	A	nonlinear piecewise map	—	—
+11	ai20k-codex-11-cv-07	đối chiếu đầy đủ	A	A	background label is zero independently of intensity	—	—
+11	ai20k-codex-11-cv-08	đối chiếu đầy đủ	A	A	shared parameters locate same pattern, not rotation invariant	—	—
+11	ai20k-codex-11-cv-09	đối chiếu đầy đủ	13	13	13	python	—
+11	ai20k-codex-11-cv-10	đối chiếu đầy đủ	A	A	fix channel order before per-channel stats	python	—
+11	ai20k-codex-11-cv-11	đối chiếu đầy đủ	A	A	eval mode disables standard Dropout, no universal determinism	—	—
+11	ai20k-codex-11-cv-12	đối chiếu đầy đủ	A	A	classwise suppression avoids interclass removal	—	—
+11	ai20k-codex-11-cv-13	đối chiếu đầy đủ	A	A	align annotation policy across evaluations	—	—
+11	ai20k-codex-11-cv-14	đối chiếu đầy đủ	A	A	identical gradients preserve symmetry	—	—
+11	ai20k-codex-11-cv-15	đối chiếu đầy đủ	A	A	soft distribution retains non-argmax information	—	—
+11	ai20k-codex-11-cv-16	đối chiếu đầy đủ	A	A	blending overlap emphasizes well-contextualized centers	—	—
+11	ai20k-codex-11-cv-17	đối chiếu đầy đủ	A	A	per-step synchronized moments include across replicas	—	—
+11	ai20k-codex-11-cl-01	đối chiếu đầy đủ	A	A	instruction and output constraint	—	—
+11	ai20k-codex-11-cl-02	đối chiếu đầy đủ	A	A	token units can be subword and symbols	—	—
+11	ai20k-codex-11-cl-03	đối chiếu đầy đủ	4	4	4	—	—
+11	ai20k-codex-11-cl-04	đối chiếu đầy đủ	A	A	draft is awaiting approval	—	—
+11	ai20k-codex-11-cl-05	đối chiếu đầy đủ	A	A	sentiment classification	—	—
+11	ai20k-codex-11-cl-06	đối chiếu đầy đủ	A	A	source span extractive QA	—	—
+11	ai20k-codex-11-cl-07	đối chiếu đầy đủ	A	A	filter by metadata type	—	—
+11	ai20k-codex-11-cl-08	đối chiếu đầy đủ	A	A	EOS commonly terminates decoding	—	—
+11	ai20k-codex-11-cl-09	đối chiếu đầy đủ	1	1	1	python	—
+11	ai20k-codex-11-cl-10	đối chiếu đầy đủ	3000	3000	3000	python	—
+11	ai20k-codex-11-cl-11	đối chiếu đầy đủ	A	A	protect placeholders and enforce glossary	—	—
+11	ai20k-codex-11-cl-12	đối chiếu đầy đủ	A	A	enum for decoding and independent parse/validate	—	—
+11	ai20k-codex-11-cl-13	đối chiếu đầy đủ	A	A	maintain task instruction role and quoted material as data	—	—
+11	ai20k-codex-11-cl-14	đối chiếu đầy đủ	A	A	paired experiment changes examples only	—	—
+11	ai20k-codex-11-cl-15	đối chiếu đầy đủ	A	A	chat serializer adds delimiters or roles	—	—
+11	ai20k-codex-11-cl-16	đối chiếu đầy đủ	A	A	evidence passage recall not just document retrieval	—	—
+11	ai20k-codex-11-cl-17	đối chiếu đầy đủ	A	A	normalize value and verify required units	—	—
+11	ai20k-codex-11-cl-18	đối chiếu đầy đủ	A	A	align by timestamps and stable id	—	—
+11	ai20k-codex-11-cl-19	đối chiếu đầy đủ	A	A	rewrite must retain restrictions, filter beta metadata	—	—
+11	ai20k-codex-11-cl-20	đối chiếu đầy đủ	-	rubric	status completeness plus named missing warehouse; never imply full sum	—	—
+11	ai20k-codex-11-cl-21	đối chiếu đầy đủ	0.6	0.6	0.6	python	—
+11	ai20k-codex-11-cl-22	đối chiếu đầy đủ	A	A	embedding table lacks index 700	—	—
+11	ai20k-codex-11-cl-23	đối chiếu đầy đủ	A	A	bidirectional updates earlier representations when future sequence appended	—	—
+11	ai20k-codex-11-ci-01	đối chiếu đầy đủ	4	4	4	python	—
+11	ai20k-codex-11-ci-02	đối chiếu đầy đủ	A	A	counter labeled by status code class	—	—
+11	ai20k-codex-11-ci-03	đối chiếu đầy đủ	A	A	immutable dataset identity	—	—
+11	ai20k-codex-11-ci-04	đối chiếu đầy đủ	A	A	ready means eligible to accept traffic	—	—
+11	ai20k-codex-11-ci-05	đối chiếu đầy đủ	A	A	separate cold and warm cohorts	python	—
+11	ai20k-codex-11-ci-06	đối chiếu đầy đủ	100	100	100	python	—
+11	ai20k-codex-11-ci-07	đối chiếu đầy đủ	A	A	rate normalized by traffic denominator	—	—
+11	ai20k-codex-11-ci-08	đối chiếu đầy đủ	A	A	bounded backoff with jitter and aggregate deadline	—	—
+11	ai20k-codex-11-ci-09	đối chiếu đầy đủ	A	A	partition-level event time lag	—	—
+11	ai20k-codex-11-ci-10	đối chiếu đầy đủ	-	rubric	monotonic version/CAS plus reconciliation and durable idempotency keys	python	—
+11	ai20k-codex-11-d-01	đối chiếu đầy đủ	A	A	enforce access policy	—	—
+11	ai20k-codex-11-d-02	đối chiếu đầy đủ	A	A	control provides baseline under assigned conditions	—	—
+11	ai20k-codex-11-d-03	đối chiếu đầy đủ	A	A	report failure and retry	—	—
+11	ai20k-codex-11-d-04	đối chiếu đầy đủ	A	A	exactly-one fails with two	—	—
+11	ai20k-codex-11-d-05	đối chiếu đầy đủ	A	A	identify user problem first	—	—
+11	ai20k-codex-11-d-06	đối chiếu đầy đủ	A	A	stable ID and cited suspect passage	—	—
+11	ai20k-codex-11-d-07	đối chiếu đầy đủ	A	A	pending review	—	—
+11	ai20k-codex-11-d-08	đối chiếu đầy đủ	A	A	M by transitivity	python	—
+11	ai20k-codex-11-d-09	đối chiếu đầy đủ	10	10	10	python	—
+11	ai20k-codex-11-d-10	đối chiếu đầy đủ	A	A	two implications entail ticket creation	—	—
+11	ai20k-codex-11-d-11	đối chiếu đầy đủ	3	3	3	python	—
+11	ai20k-codex-11-d-12	đối chiếu đầy đủ	A	A	spillover undermines isolated group contrast	—	—
+11	ai20k-codex-11-d-13	đối chiếu đầy đủ	A	A	restrict access to case Q and required evidence	—	—
+11	ai20k-codex-11-d-14	đối chiếu đầy đủ	A	A	audit individual verifiable claims	—	—
+11	ai20k-codex-11-d-15	đối chiếu đầy đủ	A	A	offer review process and data correction	—	—
+11	ai20k-codex-11-d-16	đối chiếu đầy đủ	A	A	selection by difficulty biases partial sample	—	—
+11	ai20k-codex-11-d-17	đối chiếu đầy đủ	A	A	quality and editing longitudinally	—	—
+11	ai20k-codex-11-d-18	đối chiếu đầy đủ	A	A	stratify and apply common weights only where shared support exists	—	—
+11	ai20k-codex-11-d-19	đối chiếu đầy đủ	A	A	low-friction error taxonomy and controlled link	—	—
+11	ai20k-codex-11-d-20	đối chiếu đầy đủ	A	A	conditioning on collider opens association	—	—
+11	ai20k-codex-11-coding-rotate-grid	đối chiếu đầy đủ	-	rubric	map output[j][m-1-i] from input[i][j], empties return []	python-coding	—
+11	ai20k-codex-11-coding-meeting-peak	đối chiếu đầy đủ	-	rubric	sweep half-open intervals, end before start; peak concurrency equals min rooms	python-coding	—
