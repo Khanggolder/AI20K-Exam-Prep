@@ -645,13 +645,114 @@ seed	ai20k-d-selective	đối chiếu đầy đủ	A	A	Denominator changes with 
 05	ai20k-codex-05-a-16	đối chiếu đầy đủ	A	A	Central difference gives  | h | − | −h | =0 while one-sided slopes ±1	—	—
 05	ai20k-codex-05-a-17	đối chiếu đầy đủ	A	A	Square root of δ^T Σ^-1 δ; inverse scales low-variance directions more | missing specify invertible covariance or regularization	—	—
 05	ai20k-codex-05-a-18	đối chiếu đầy đủ	1	1	Median2 then sorted distances 0,0,1,2,7	—	—
-05	ai20k-codex-05-bp-01	kiểm tra có chọn lọc	—	—	—	python	—
-05	ai20k-codex-05-bp-02	kiểm tra có chọn lọc	—	—	—	python	—
-05	ai20k-codex-05-bp-05	kiểm tra có chọn lọc	—	—	—	python	—
-05	ai20k-codex-05-bp-07	kiểm tra có chọn lọc	—	—	—	python	—
-05	ai20k-codex-05-bd-11	kiểm tra có chọn lọc	—	—	—	sql	—
-05	ai20k-codex-05-bd-12	kiểm tra có chọn lọc	—	—	—	sql	—
-05	ai20k-codex-05-bd-13	kiểm tra có chọn lọc	—	—	—	sql	—
+05	ai20k-codex-05-bp-01	đối chiếu đầy đủ	A	A	extend appends iterable items individually	python	—
+05	ai20k-codex-05-bp-02	đối chiếu đầy đủ	A	A	Evaluate RHS before rebinding both targets	python	—
+05	ai20k-codex-05-bp-03	đối chiếu đầy đủ	15	15	Start10 then add2,3	python	—
+05	ai20k-codex-05-bp-04	đối chiếu đầy đủ	A	A	Prefix exact, containment/suffix do not enforce start	—	—
+05	ai20k-codex-05-bp-05	đối chiếu đầy đủ	A	A	next defaults on empty iterator	python	—
+05	ai20k-codex-05-bp-06	đối chiếu đầy đủ	A	A	Duplicate binding for parameter x	—	—
+05	ai20k-codex-05-bp-07	đối chiếu đầy đủ	A intended	A	Slice deletion indices 0,2; value 10,12; stored option contamination	python	—
+05	ai20k-codex-05-bp-08	đối chiếu đầy đủ	A	A	Implicit None on normal fall-through	—	—
+05	ai20k-codex-05-bp-09	đối chiếu đầy đủ	A	A	Exception matches subclasses; first match wins	—	—
+05	ai20k-codex-05-bp-10	đối chiếu đầy đủ	A	A	Return special value to try reflected comparison	—	Expert → Hard
+05	ai20k-codex-05-bp-11	đối chiếu đầy đủ	A	A	Equal hashable objects must hash equally, collisions allowed for unequal	—	Expert → Medium
+05	ai20k-codex-05-bp-12	đối chiếu đầy đủ	A	A	Atomic same-filesystem replacement gives old/new path not partial contents	—	—
+05	ai20k-codex-05-bp-13	đối chiếu đầy đủ	A	A	Separate fixed windows; sliding regulation differs	—	—
+05	ai20k-codex-05-bp-14	đối chiếu đầy đủ	A	A	Tuple preserves ordered component boundaries	—	—
+05	ai20k-codex-05-bp-15	đối chiếu đầy đủ	A	A	Difference boundary updates + prefix sums | mention sentinel slot n	python	—
+05	ai20k-codex-05-bp-16	đối chiếu đầy đủ	A	A	Prefix min cached per element, duplicates preserved	—	—
+05	ai20k-codex-05-bp-17	đối chiếu đầy đủ	A	A	Heap lagging entries greater than warehouse dist now known	—	—
+05	ai20k-codex-05-bp-18	đối chiếu đầy đủ	A	A	Monotone false to true, find leftmost true	—	—
+05	ai20k-codex-05-bp-19	đối chiếu đầy đủ	0	0	8 modulo8	—	—
+05	ai20k-codex-05-bp-20	đối chiếu đầy đủ	A	A	At least n and at most 3n	—	—
+05	ai20k-codex-05-bp-21	đối chiếu đầy đủ	A	A	Subsequence ordered, gaps allowed	—	—
+05	ai20k-codex-05-bp-22	đối chiếu đầy đủ	A	A	Independent oracle and properties reduce shared bug	—	—
+05	ai20k-codex-05-bp-23	đối chiếu đầy đủ	A	A	Kahn frontier plus priority scheduling	—	—
+05	ai20k-codex-05-bd-01	đối chiếu đầy đủ	24	24	Product 2*3*4	—	—
+05	ai20k-codex-05-bd-02	đối chiếu đầy đủ	A	A	np.ones initializes every value to 1	—	—
+05	ai20k-codex-05-bd-03	đối chiếu đầy đủ	A	A	Two matching cells, each represented by two axis coordinates	python	—
+05	ai20k-codex-05-bd-04	đối chiếu đầy đủ	A	A	ascontiguousarray preserves logical values as C layout, adds copy if needed	python	—
+05	ai20k-codex-05-bd-05	đối chiếu đầy đủ	A	A	axis1 length3 cannot be squeezed	python	Hard → Medium
+05	ai20k-codex-05-bd-06	đối chiếu đầy đủ	A	A	repeat each element twice; tile/concatenate repeat whole vector	python	—
+05	ai20k-codex-05-bd-07	đối chiếu đầy đủ	A	A	dtypes yields per-column types	—	—
+05	ai20k-codex-05-bd-08	đối chiếu đầy đủ	A	A	Two values meet min_periods, average6	python	—
+05	ai20k-codex-05-bd-09	đối chiếu đầy đủ	A	A	indicator captures left_only, right_only and both	python	—
+05	ai20k-codex-05-bd-10	đối chiếu đầy đủ	A intended	A	Nullable Int64 prevents coercion; parse before float loses precision; string alternative violates requested integer dtype	python	—
+05	ai20k-codex-05-bd-11	đối chiếu đầy đủ	1	1	8≥5 yields 1, require unique row id	sql	—
+05	ai20k-codex-05-bd-12	đối chiếu đầy đủ	2	2	SQLite integer division truncates toward 0	sql	—
+05	ai20k-codex-05-bd-13	đối chiếu đầy đủ	2	2	BETWEEN inclusive ids2,3	sql	—
+05	ai20k-codex-05-bd-14	đối chiếu đầy đủ	A	A	Argmax row vs max scalar, separate match/tie-breaker	—	—
+05	ai20k-codex-05-bd-15	đối chiếu đầy đủ	A	A	Half-open predicate on indexed field, correct timezone and next local day	—	—
+05	ai20k-codex-05-bd-16	đối chiếu đầy đủ	A	A	Null-safe equality or equality OR both null, no sentinel collision	—	Expert → Medium
+05	ai20k-codex-05-bd-17	đối chiếu đầy đủ	A	A	Offsets per partition and consumer group	—	—
+05	ai20k-codex-05-bd-18	đối chiếu đầy đủ	A	A	Bounded dedup state plus explicit late policy	—	Expert → Hard
+05	ai20k-codex-05-bd-19	đối chiếu đầy đủ	A	A	Compare counts/control stats by same partition grain and snapshot	—	—
+05	ai20k-codex-05-bd-20	đối chiếu đầy đủ	A	A	Quarantine malformed records with replay and monitoring	—	—
+05	ai20k-codex-05-cm-01	đối chiếu đầy đủ	A	A	Unlabeled segmentation groups naturally clustering	—	—
+05	ai20k-codex-05-cm-02	đối chiếu đầy đủ	A	A	TP / actual positives	—	—
+05	ai20k-codex-05-cm-03	đối chiếu đầy đủ	A	A	Actual negative classified negative	—	—
+05	ai20k-codex-05-cm-04	đối chiếu đầy đủ	2	2	(2+0+4)/3	—	—
+05	ai20k-codex-05-cm-05	đối chiếu đầy đủ	A	A	Observed .4 against predicted ~.7 in bin	—	—
+05	ai20k-codex-05-cm-06	đối chiếu đầy đủ	0.5625	0.5625	(.25−1)^2=.75²	—	—
+05	ai20k-codex-05-cm-07	đối chiếu đầy đủ	A	A	Unknown handling learned/schema fixed, no refit inference	—	—
+05	ai20k-codex-05-cm-08	đối chiếu đầy đủ	A	A	Extreme x and large effect on fit, influence not strictly determined by residual	—	—
+05	ai20k-codex-05-cm-09	đối chiếu đầy đủ	A	A	Per-class F1 uncertainty and labeled support	—	—
+05	ai20k-codex-05-cm-10	đối chiếu đầy đủ	A	A	Validate data provenance and available timestamps, names/correlation insufficient	—	—
+05	ai20k-codex-05-cm-11	đối chiếu đầy đủ	A	A	Evaluate signed and unsigned errors by region with representative data	—	—
+05	ai20k-codex-05-cm-12	đối chiếu đầy đủ	A	A	Standard guarantee relies on exchangeability in split conformal	—	Expert → Hard
+05	ai20k-codex-05-cm-13	đối chiếu đầy đủ	A	A	Pairwise score margins across documents sharing query and better/worse labels	—	—
+05	ai20k-codex-05-cm-14	đối chiếu đầy đủ	A	A	Split same transaction as group and evaluate target unit | same method as seed group CV for leakage	python	—
+05	ai20k-codex-05-cm-15	đối chiếu đầy đủ	A	A	Monotonic model constraints with targeted counterfactual-pair tests	—	—
+05	ai20k-codex-05-cv-01	đối chiếu đầy đủ	4	4	8/2	—	—
+05	ai20k-codex-05-cv-02	đối chiếu đầy đủ	A	A	Unsigned 8-bit 0..2^8−1	—	—
+05	ai20k-codex-05-cv-03	đối chiếu đầy đủ	7	7	W−1−x=9−2	—	—
+05	ai20k-codex-05-cv-04	đối chiếu đầy đủ	A	A	Rotating 6/9 may invalidate class label	—	—
+05	ai20k-codex-05-cv-05	đối chiếu đầy đủ	A	A	Ordinal supervision lacks metric scale, need justified alignment/reference	—	Expert → Hard
+05	ai20k-codex-05-cv-06	đối chiếu đầy đủ	A	A	Odd total padding cannot split equally integer	—	—
+05	ai20k-codex-05-cv-07	đối chiếu đầy đủ	A	A	Many tokens one sentiment label	—	—
+05	ai20k-codex-05-cv-08	đối chiếu đầy đủ	A	A	Explicit shrinkage outside adaptive gradient transform	—	Expert → Hard
+05	ai20k-codex-05-cv-09	đối chiếu đầy đủ	0.5	0.5	2*4/(10+6)	—	—
+05	ai20k-codex-05-cv-10	đối chiếu đầy đủ	5	5	Second 3-neighbor spans overlapping first windows; 1+2+2	—	—
+05	ai20k-codex-05-cv-11	đối chiếu đầy đủ	A	A	With frozen matching removing low-score predictions never introduces TP	—	—
+05	ai20k-codex-05-cv-12	đối chiếu đầy đủ	A	A	Bipartite assignment each real detection matched at most once, gating before assignment	—	—
+05	ai20k-codex-05-cl-01	đối chiếu đầy đủ	A	A	Uniform shape with artificial pads, mask as needed	—	—
+05	ai20k-codex-05-cl-02	đối chiếu đầy đủ	A	A	Retriever finds source candidates; optimizer not runtime retrieval	—	—
+05	ai20k-codex-05-cl-03	đối chiếu đầy đủ	A	A	Pair by exact same query, aggregate deltas to control difficulty	—	—
+05	ai20k-codex-05-cl-04	đối chiếu đầy đủ	A	A	Token-aware packing accounting context budget	—	—
+05	ai20k-codex-05-cl-05	đối chiếu đầy đủ	A	A	Ignore pad target in loss explicitly, normalize actual target count	—	—
+05	ai20k-codex-05-cl-06	đối chiếu đầy đủ	A	A	Control instructions/eval and vary example balancing	—	—
+05	ai20k-codex-05-cl-07	đối chiếu đầy đủ	A	A	Untrusted self-claimed verification not a trusted signal	—	—
+05	ai20k-codex-05-cl-08	đối chiếu đầy đủ	A	A	Heading ancestry contextualizes local chunks	—	—
+05	ai20k-codex-05-cl-09	đối chiếu đầy đủ	A	A	Beam keeps multiple candidates costs more, can prune global optimum	—	—
+05	ai20k-codex-05-cl-10	đối chiếu đầy đủ	A	A	Match literal source spans and mark paraphrases correctly	—	—
+05	ai20k-codex-05-cl-11	đối chiếu đầy đủ	A	A	Separate testing sources, replace contaminated reference test	—	—
+05	ai20k-codex-05-cl-12	đối chiếu đầy đủ	A	A	Align definitions and windows, report unresolved differences	—	—
+05	ai20k-codex-05-cl-13	đối chiếu đầy đủ	A	A	Test self-reported confidence calibration on holdout	—	—
+05	ai20k-codex-05-cl-14	đối chiếu đầy đủ	-	rubric	Session scoped slots and revisions, gate tool, discard stale results on changes/cancel	—	—
+05	ai20k-codex-05-cl-15	đối chiếu đầy đủ	A	A	Disambiguate server connection identity with local tool names	—	—
+05	ai20k-codex-05-ci-01	đối chiếu đầy đủ	A	A	Bucket counts reveal tail and yield approximate quantiles	—	—
+05	ai20k-codex-05-ci-02	đối chiếu đầy đủ	A intended	A	Measure processed watermark by partition and job status separately from write timestamp	—	—
+05	ai20k-codex-05-ci-03	đối chiếu đầy đủ	A	A	Compatible version pair or coordinated rollback covered by tests	—	—
+05	ai20k-codex-05-ci-04	đối chiếu đầy đủ	A	A	Known demand spike and startup delay justify scheduled capacity/warmup	—	—
+05	ai20k-codex-05-ci-05	đối chiếu đầy đủ	A	A	Invalid artifact mustn't enter serving, preserve verified replicas	—	—
+05	ai20k-codex-05-ci-06	đối chiếu đầy đủ	A	A	Gauge naturally up/down unlike counters	—	—
+05	ai20k-codex-05-ci-07	đối chiếu đầy đủ	-	rubric	Per-tenant reservations and hard global cap, atomic allocation/reconciliation, fair exhaustion policy	—	—
+05	ai20k-codex-05-ci-08	đối chiếu đầy đủ	A	A	Pool exhaustion observable in in-use and wait times	—	—
+05	ai20k-codex-05-d-01	đối chiếu đầy đủ	A	A	Mean doesn't bound individual max	—	—
+05	ai20k-codex-05-d-02	đối chiếu đầy đủ	A	A	.8s=800ms<900ms	—	—
+05	ai20k-codex-05-d-03	đối chiếu đầy đủ	A	A	Two single-failure tests isolate each sufficient condition	—	—
+05	ai20k-codex-05-d-04	đối chiếu đầy đủ	A	A	Handoff includes source/schedule/failure criteria/on-call	—	—
+05	ai20k-codex-05-d-05	đối chiếu đầy đủ	A	A	Mean doesn't determine upper tail mass	—	—
+05	ai20k-codex-05-d-06	đối chiếu đầy đủ	A	A	Different task relation not transitive	—	—
+05	ai20k-codex-05-d-07	đối chiếu đầy đủ	A	A	Premortem identifies risks and owner/control	—	—
+05	ai20k-codex-05-d-08	đối chiếu đầy đủ	A	A	Appeal with current source version and tracked invalidation	—	—
+05	ai20k-codex-05-d-09	đối chiếu đầy đủ	A	A	Synthetic/deidentified examples suffice with controlled audience	—	—
+05	ai20k-codex-05-d-10	đối chiếu đầy đủ	A	A	PPV varies with prevalence under fixed TPR/FPR, fairness criteria may conflict	—	—
+05	ai20k-codex-05-d-11	đối chiếu đầy đủ	A	A	Blind model identity and randomize order with common rubric	—	—
+05	ai20k-codex-05-d-12	đối chiếu đầy đủ	A	A	Log minimal policy events and identifiers without unnecessary content	—	—
+05	ai20k-codex-05-d-13	đối chiếu đầy đủ	A	A	Expected cost/value over actual load and peak sensitivity	—	—
+05	ai20k-codex-05-d-14	đối chiếu đầy đủ	A	A	Define who can roll back and trigger handling before pilot	—	—
+05	ai20k-codex-05-d-15	đối chiếu đầy đủ	A	A	Reporting behavior varies, measure bias with independent sample	—	—
 06	ai20k-codex-06-a-01	đối chiếu đầy đủ	0.08	0.08	1−.92	—	—
 06	ai20k-codex-06-a-02	đối chiếu đầy đủ	A	A	CDF definition P(L≤t)	—	—
 06	ai20k-codex-06-a-03	đối chiếu đầy đủ	A	A	Remove fraction from both tails; neither guarantees median nor sets variance	—	—

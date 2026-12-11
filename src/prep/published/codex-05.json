@@ -1231,7 +1231,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "code-output",
-      "question": "Đoạn trình duyệt dùng next với default trên iterator rỗng. Đầu ra Python là gì?",
+      "question": "Đoạn mã dùng next với default trên iterator rỗng. Đầu ra Python là gì?",
       "codeSnippet": "print(next(iter([]), \"missing\"))",
       "options": [
         {
@@ -1270,15 +1270,15 @@
         "locator": "batch-05/bp/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "23f4a247d0530603",
-      "semanticFingerprint": "882bed8ba412863f",
+      "contentHash": "91c045182698a71e",
+      "semanticFingerprint": "8795aaee76bef2dc",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.222Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đọc theo từng bước và đối chiếu trạng thái/đầu ra theo ngữ nghĩa của mã. Duyệt biên tập, chưa chạy sandbox."
+        "notes": "Sửa cách gọi iterator trong đề Python."
       }
     },
     {
@@ -1518,7 +1518,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Custom comparison NotImplemented",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Trong __eq__, khi kiểu đối số không được hỗ trợ, vì sao nên trả NotImplemented thay vì False trong trường hợp cần cho Python thử đối phương?",
@@ -1552,7 +1552,7 @@
         "bank-group:programming",
         "Custom comparison NotImplemented"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1560,15 +1560,15 @@
         "locator": "batch-05/bp/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "51aacebe68137fcf",
       "semanticFingerprint": "0f2f9c80c00098f8",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.222Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -1576,7 +1576,7 @@
       "module": "B",
       "topic": "Python & Thuật toán",
       "subtopic": "Hash consistency equality",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Một class custom có hai object x,y thỏa x==y. Nếu dùng chúng làm key dict theo hợp đồng Python, quan hệ hash nào cần đúng?",
@@ -1610,7 +1610,7 @@
         "bank-group:programming",
         "Hash consistency equality"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -1618,15 +1618,15 @@
         "locator": "batch-05/bp/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "7c9d2242a83d5a11",
       "semanticFingerprint": "780bd87521f0822a",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.222Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -1811,12 +1811,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
-      "question": "Có nhiều cập nhật cộng v vào đoạn [l,r] của mảng, rồi cần các giá trị cuối. Cấu trúc offline nào giảm mỗi cập nhật xuống O(1)?",
+      "question": "Có mảng dài n và nhiều cập nhật cộng v vào đoạn [l,r], với 0≤l≤r<n. Sau khi nhận xong cập nhật mới cần các giá trị cuối. Cách xử lý offline nào giảm mỗi cập nhật xuống O(1)?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Difference array với diff[l]+=v, diff[r+1]−=v rồi prefix sum"
+          "text": "Dùng difference array dài n+1, cộng v ở diff[l], trừ v ở diff[r+1], rồi cộng prefix sum của n ô đầu vào mảng gốc."
         },
         {
           "key": "B",
@@ -1830,13 +1830,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Đánh dấu nơi giá trị tăng và nơi ảnh hưởng kết thúc.",
+      "explanation": "Tác động bắt đầu ở l và kết thúc ngay trước r+1. Cấp ô n để biểu thức hợp lệ cả khi r=n−1. Prefix sum của các cập nhật cho số cần cộng ở từng vị trí.",
       "optionExplanations": {
-        "A": "Đánh dấu nơi giá trị tăng và nơi ảnh hưởng kết thúc.",
+        "A": "Tác động bắt đầu ở l và kết thúc ngay trước r+1. Cấp ô n để biểu thức hợp lệ cả khi r=n−1. Prefix sum của các cập nhật cho số cần cộng ở từng vị trí.",
         "B": "Tốn theo độ dài đoạn ở mỗi lần cập nhật.",
         "C": "Không phản ánh cập nhật trên mọi vị trí."
       },
-      "takeaways": "Đánh dấu nơi giá trị tăng và nơi ảnh hưởng kết thúc.",
+      "takeaways": "Tác động bắt đầu ở l và kết thúc ngay trước r+1. Cấp ô n để biểu thức hợp lệ cả khi r=n−1. Prefix sum của các cập nhật cho số cần cộng ở từng vị trí.",
       "hints": [],
       "tags": [
         "bank-group:programming",
@@ -1850,15 +1850,15 @@
         "locator": "batch-05/bp/15"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "badb857ba43d7ca9",
-      "semanticFingerprint": "69b8acf83e461b34",
+      "contentHash": "7bedf1bf41cad42f",
+      "semanticFingerprint": "351806547522af2f",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.223Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Cấp thêm một ô lính canh cho cập nhật chạm cuối mảng."
       }
     },
     {
@@ -2536,7 +2536,7 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "NumPy squeeze axis requirement",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "code-output",
       "question": "Mảng x shape (1,3,1). np.squeeze(x, axis=1) có kết quả thế nào?",
@@ -2570,7 +2570,7 @@
         "bank-group:data",
         "NumPy squeeze axis requirement"
       ],
-      "estimatedTime": 105,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -2578,15 +2578,15 @@
         "locator": "batch-05/bd/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "aef6a0903e811a0d",
       "semanticFingerprint": "fe6972e4e868abde",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.224Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -2829,12 +2829,12 @@
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "debugging",
-      "question": "Cột ID integer có vài missing bị ép sang float trong bảng. Bạn muốn giữ int nullable, tránh thay đổi biểu diễn quyền định danh. Chọn gì?",
+      "question": "File CSV chứa ID số nguyên 64-bit có dấu và ô thiếu. Một số ID lớn hơn 2⁵³. Cần DataFrame có cột ID nullable Int64 và giữ nguyên từng ID. Cách nạp nào phù hợp?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "Dùng dtype nullable Int64 của pandas hoặc string phù hợp contract"
+          "text": "Đọc cột thành văn bản, đổi trực tiếp chuỗi ID hợp lệ sang int, giữ ô thiếu, rồi tạo cột pandas Int64."
         },
         {
           "key": "B",
@@ -2842,19 +2842,19 @@
         },
         {
           "key": "C",
-          "text": "Ép int Python thô cho toàn cột mà bỏ qua NA"
+          "text": "Đọc qua float64 rồi chuyển cột thành Int64."
         }
       ],
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Int64 hỗ trợ NA mà không ép cả cột sang float.",
+      "explanation": "Chuyển từ chuỗi sang int giữ các chữ số chính xác trong miền đã cho. Int64 của pandas giữ riêng trạng thái thiếu. Nếu đi qua float64 trước, một số ID lớn đã bị làm tròn và cast sau đó không lấy lại được.",
       "optionExplanations": {
-        "A": "Int64 hỗ trợ NA mà không ép cả cột sang float.",
+        "A": "Chuyển từ chuỗi sang int giữ các chữ số chính xác trong miền đã cho. Int64 của pandas giữ riêng trạng thái thiếu. Nếu đi qua float64 trước, một số ID lớn đã bị làm tròn và cast sau đó không lấy lại được.",
         "B": "Có thể gộp dữ liệu thiếu với một thực thể hợp lệ.",
-        "C": "Có thể lỗi tại giá trị thiếu và không định nghĩa cách giữ missing."
+        "C": "Ví dụ 9007199254740993 bị làm tròn thành 9007199254740992 khi chuyển sang float64."
       },
-      "takeaways": "Int64 hỗ trợ NA mà không ép cả cột sang float.",
+      "takeaways": "Chuyển từ chuỗi sang int giữ các chữ số chính xác trong miền đã cho. Int64 của pandas giữ riêng trạng thái thiếu. Nếu đi qua float64 trước, một số ID lớn đã bị làm tròn và cast sau đó không lấy lại được.",
       "hints": [],
       "tags": [
         "bank-group:data",
@@ -2868,15 +2868,15 @@
         "locator": "batch-05/bd/10"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "bdee380603b49c26",
-      "semanticFingerprint": "1d064158a30c188f",
+      "contentHash": "54ae47a805887ccc",
+      "semanticFingerprint": "136d8fa81a9788e0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.225Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Giữ ID nguyên chính xác ngay khi đọc và chỉ dùng Nullable Int64 cho yêu cầu này."
       }
     },
     {
@@ -2887,7 +2887,7 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "numerical",
-      "question": "Fixture samples có value id=4 bằng 8. SELECT CASE WHEN value>=5 THEN 1 ELSE 0 END FROM samples WHERE id=4 trả số nào?",
+      "question": "Bảng samples có id là khóa chính. Dòng id=4 có value=8. SELECT CASE WHEN value>=5 THEN 1 ELSE 0 END FROM samples WHERE id=4 trả số nào?",
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [
@@ -2909,7 +2909,7 @@
         "locator": "batch-05/bd/11"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "check": {
         "kind": "sql-fixture",
@@ -2920,13 +2920,13 @@
           ]
         ]
       },
-      "contentHash": "abe8c70749f5c495",
-      "semanticFingerprint": "5eb3a3537bef5787",
+      "contentHash": "017a6ed828ae0b47",
+      "semanticFingerprint": "7fc314fc69a2f1db",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.225Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu kết quả truy vấn trên fixture SQLite của bank:review."
+        "notes": "Ghi rõ id là khóa chính của fixture."
       }
     },
     {
@@ -3150,7 +3150,7 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "Anti-join matching null policy",
-      "difficulty": "Expert",
+      "difficulty": "Medium",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Quy tắc nghiệp vụ coi hai key NULL là cùng thiếu và muốn join hai dòng đó. SQL equality thông thường không match NULL. Điều kiện nào biểu diễn policy rõ hơn?",
@@ -3184,7 +3184,7 @@
         "bank-group:data",
         "Anti-join matching null policy"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 75,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3192,15 +3192,15 @@
         "locator": "batch-05/bd/16"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "acace035aa8f86f7",
       "semanticFingerprint": "63deb5cebbd28dd0",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.447Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -3266,7 +3266,7 @@
       "module": "B",
       "topic": "NumPy, Pandas & SQL",
       "subtopic": "Event dedup watermark horizon",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Stream dedup event_id với state vô hạn gây tăng memory. Dữ liệu có độ trễ tối đa kỳ vọng và đồng ý xử lý outliers theo rule riêng. Cách giới hạn state?",
@@ -3300,7 +3300,7 @@
         "bank-group:data",
         "Event dedup watermark horizon"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -3308,15 +3308,15 @@
         "locator": "batch-05/bd/18"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "baf9194f11e14b3d",
       "semanticFingerprint": "774f906300e51fa7",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.447Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -4052,7 +4052,7 @@
       "module": "C",
       "topic": "Machine Learning",
       "subtopic": "Conformal exchangeability",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Khoảng conformal đạt coverage danh nghĩa trên split calibration ngẫu nhiên. Sau thay đổi miền, phép bảo đảm coverage gốc có tự giữ không?",
@@ -4086,7 +4086,7 @@
         "bank-group:ml",
         "Conformal exchangeability"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4094,15 +4094,15 @@
         "locator": "batch-05/cm/12"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "e7e3d72580452001",
       "semanticFingerprint": "f9d02dc28322d102",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.449Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -4167,40 +4167,23 @@
       "id": "ai20k-codex-05-cm-14",
       "module": "C",
       "topic": "Machine Learning",
-      "subtopic": "Neural sample leakage duplicate identifiers",
+      "subtopic": "Off-policy reward estimation from logged propensities",
       "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
-      "questionType": "debugging",
-      "question": "Offline eval lấy mỗi event một dòng, nhưng nhiều event thuộc cùng giao dịch và target lặp. Production muốn dự đoán giao dịch mới. Cách lấy đơn vị eval phù hợp?",
+      "questionType": "numerical",
+      "question": "Một log bandit có bốn dòng (hành động, reward, xác suất log đã chọn hành động đó) lần lượt là (A;1;0,4), (B;1;0,6), (A;0;0,4), (A;1;0,8). Policy mới luôn chọn A. Dùng IPS không tự chuẩn hóa, tức chia tổng reward có trọng số cho toàn bộ số dòng log. Ước lượng reward của policy mới là bao nhiêu?",
       "codeSnippet": "",
-      "options": [
-        {
-          "key": "A",
-          "text": "Giữ tất cả event cùng giao dịch trong một split và chấm theo đơn vị deploy đã định"
-        },
-        {
-          "key": "B",
-          "text": "Xóa ID khỏi feature nhưng vẫn split ngẫu nhiên theo event"
-        },
-        {
-          "key": "C",
-          "text": "Chỉ giữ event đầu trong test, để event cùng giao dịch ở train"
-        }
-      ],
+      "options": [],
       "correctAnswers": [
-        "A"
+        "0.9375"
       ],
-      "explanation": "Ngăn lẫn event rất liên quan xuyên split và không đếm quá mức giao dịch nhiều event.",
-      "optionExplanations": {
-        "A": "Ngăn lẫn event rất liên quan xuyên split và không đếm quá mức giao dịch nhiều event.",
-        "B": "Các đặc trưng và target liên quan vẫn có thể rò xuyên split.",
-        "C": "Vẫn rò ngữ cảnh cùng giao dịch."
-      },
-      "takeaways": "Ngăn lẫn event rất liên quan xuyên split và không đếm quá mức giao dịch nhiều event.",
+      "explanation": "Trọng số của hành động A là 1 chia propensity của dòng đó. Trọng số của B bằng 0 vì policy mới không chọn B. Các đóng góp lần lượt là 2,5; 0; 0; 1,25. Chia tổng 3,75 cho 4 được 0,9375.",
+      "optionExplanations": {},
+      "takeaways": "Trọng số của hành động A là 1 chia propensity của dòng đó. Trọng số của B bằng 0 vì policy mới không chọn B. Các đóng góp lần lượt là 2,5; 0; 0; 1,25. Chia tổng 3,75 cho 4 được 0,9375.",
       "hints": [],
       "tags": [
         "bank-group:ml",
-        "Neural sample leakage duplicate identifiers"
+        "Off-policy reward estimation from logged propensities"
       ],
       "estimatedTime": 105,
       "score": 1,
@@ -4210,15 +4193,19 @@
         "locator": "batch-05/cm/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "3364db414cdd776a",
-      "semanticFingerprint": "98c4545ad39cde5c",
+      "contentHash": "edb7cd345005a9e7",
+      "semanticFingerprint": "a5d043527aacfb55",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.449Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Thay bài tách nhóm lặp bằng tính ước lượng inverse propensity score."
+      },
+      "check": {
+        "kind": "arithmetic",
+        "expression": "(1/0.4+0+0/0.4+1/0.8)/4"
       }
     },
     {
@@ -4490,7 +4477,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Depth prediction scale ambiguity",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "scenario",
       "question": "Model monocular depth chỉ học thứ tự gần/xa, không train scale theo mét. Khi đánh giá sai số mét tuyệt đối cần xem xét gì?",
@@ -4524,7 +4511,7 @@
         "bank-group:dlcv",
         "Depth prediction scale ambiguity"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4532,15 +4519,15 @@
         "locator": "batch-05/cv/5"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "f6a2d1a33a97549d",
       "semanticFingerprint": "7981f0c6bf66c0ae",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.450Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -4664,7 +4651,7 @@
       "module": "C",
       "topic": "Deep Learning & Computer Vision",
       "subtopic": "Weight decay decoupling",
-      "difficulty": "Expert",
+      "difficulty": "Hard",
       "targetTrack": "Level 3 → 4",
       "questionType": "single-choice",
       "question": "Trong AdamW, vì sao weight decay được gọi là decoupled?",
@@ -4698,7 +4685,7 @@
         "bank-group:dlcv",
         "Weight decay decoupling"
       ],
-      "estimatedTime": 140,
+      "estimatedTime": 105,
       "score": 1,
       "source": {
         "kind": "original",
@@ -4706,15 +4693,15 @@
         "locator": "batch-05/cv/8"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "contentHash": "614f0f1966d219b3",
       "semanticFingerprint": "702632108f73ad59",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.453Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Hiệu chỉnh độ khó theo kiến thức tiền đề và độ dài suy luận."
       }
     },
     {
@@ -5689,9 +5676,9 @@
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [],
-      "explanation": "Lưu slot vùng và ngày có phiên bản theo phiên. Trạng thái incomplete tạo câu hỏi làm rõ, ready chỉ gọi tool sau validation. Thay đổi slot invalidates kết quả phụ thuộc và đưa về ready hoặc incomplete. Hủy dừng việc tiếp tục và tránh công bố kết quả cũ.",
+      "explanation": "Lưu vùng, ngày, trạng thái và revision theo phiên. Chỉ bắt đầu truy vấn khi đủ slot đã được kiểm tra. Gắn revision vào từng tool call và chỉ nhận kết quả nếu revision vẫn là revision hiện tại và phiên còn hoạt động. Khi sửa input, tăng revision, vô hiệu kết quả phụ thuộc và chạy lại khi đủ dữ kiện. Khi hủy, dừng tác vụ nếu có thể và bỏ kết quả muộn.",
       "optionExplanations": {},
-      "takeaways": "Lưu slot vùng và ngày có phiên bản theo phiên. Trạng thái incomplete tạo câu hỏi làm rõ, ready chỉ gọi tool sau validation. Thay đổi slot invalidates kết quả phụ thuộc và đưa về ready hoặc incomplete. Hủy dừng việc tiếp tục và tránh công bố kết quả cũ.",
+      "takeaways": "Lưu vùng, ngày, trạng thái và revision theo phiên. Chỉ bắt đầu truy vấn khi đủ slot đã được kiểm tra. Gắn revision vào từng tool call và chỉ nhận kết quả nếu revision vẫn là revision hiện tại và phiên còn hoạt động. Khi sửa input, tăng revision, vô hiệu kết quả phụ thuộc và chạy lại khi đủ dữ kiện. Khi hủy, dừng tác vụ nếu có thể và bỏ kết quả muộn.",
       "hints": [],
       "tags": [
         "bank-group:llm",
@@ -5705,19 +5692,19 @@
         "locator": "batch-05/cl/14"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "rubric": [
         "State lưu slot thiếu/đủ và version; chỉ chạy tool sau validation.",
-        "Input thay đổi hoặc hủy làm vô hiệu kết quả/stage liên quan mà không lẫn trạng thái giữa phiên."
+        "Input thay đổi hoặc hủy vô hiệu kết quả phụ thuộc. Có cơ chế nhận diện và bỏ kết quả cũ, kể cả khi hai truy vấn hoàn thành không theo thứ tự gọi."
       ],
       "contentHash": "9e16edd967ada141",
       "semanticFingerprint": "8180e33bc90b0097",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.454Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Bổ sung quy tắc loại kết quả cũ khi tool trả về muộn sau đổi input hoặc hủy."
       }
     },
     {
@@ -5844,12 +5831,12 @@
       "difficulty": "Medium",
       "targetTrack": "Level 2 → 3",
       "questionType": "scenario",
-      "question": "Một bảng feature được materialize mỗi giờ. Dùng dashboard giám sát độ mới của bảng thế nào?",
+      "question": "Bảng feature ghi lại mỗi giờ, nhưng job có thể thành công dù một partition không đọc được dữ liệu nguồn mới. Nguồn công bố mốc đầy đủ theo partition. Dashboard nên đo gì để phân biệt dữ liệu cũ với lần materialize vừa thành công?",
       "codeSnippet": "",
       "options": [
         {
           "key": "A",
-          "text": "So max event/materialization timestamp có ý nghĩa với mốc hiện tại theo SLA và ghi cả trạng thái job"
+          "text": "So mốc dữ liệu nguồn đã được xử lý đến của từng partition với mốc kỳ vọng. Ghi trạng thái job và thời điểm ghi bảng riêng."
         },
         {
           "key": "B",
@@ -5863,13 +5850,13 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Job chạy thành công không đảm bảo dữ liệu nguồn mới.",
+      "explanation": "Mốc đã xử lý theo partition cho biết feature dùng dữ liệu nguồn mới tới đâu. Timestamp ghi bảng có thể tiến lên dù nguồn bị kẹt. Một mốc gộp toàn bảng cũng có thể che partition đang trễ.",
       "optionExplanations": {
-        "A": "Job chạy thành công không đảm bảo dữ liệu nguồn mới.",
+        "A": "Mốc đã xử lý theo partition cho biết feature dùng dữ liệu nguồn mới tới đâu. Timestamp ghi bảng có thể tiến lên dù nguồn bị kẹt. Một mốc gộp toàn bảng cũng có thể che partition đang trễ.",
         "B": "Tên không xác nhận freshness.",
         "C": "Kích thước không biểu thị thời điểm cập nhật."
       },
-      "takeaways": "Job chạy thành công không đảm bảo dữ liệu nguồn mới.",
+      "takeaways": "Mốc đã xử lý theo partition cho biết feature dùng dữ liệu nguồn mới tới đâu. Timestamp ghi bảng có thể tiến lên dù nguồn bị kẹt. Một mốc gộp toàn bảng cũng có thể che partition đang trễ.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
@@ -5883,15 +5870,15 @@
         "locator": "batch-05/ci/2"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
-      "contentHash": "62bb997d37f268f7",
-      "semanticFingerprint": "38fa89b2318fe8ca",
+      "contentHash": "f9c550716735a2a6",
+      "semanticFingerprint": "6952d3ad0f44f3a6",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.454Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Phân biệt dữ liệu nguồn đã được xử lý và lúc ghi bảng."
       }
     },
     {
@@ -6138,9 +6125,9 @@
       "codeSnippet": "",
       "options": [],
       "correctAnswers": [],
-      "explanation": "Meter GPU thời gian hoặc chi phí ước lượng đã công bố theo request/tenant. Admission dựa vào quota tenant và ngân sách dùng chung, trả trạng thái throttle hoặc xếp batch ưu tiên thấp. Đối chiếu usage thực, thêm guardrail và theo dõi chênh lệch.",
+      "explanation": "Cộng thời gian sử dụng của từng GPU thành GPU-giờ và ghi theo tenant lẫn toàn hệ thống. Đặt giới hạn tenant thấp hơn ngân sách tổng. Trước khi nhận việc, giữ chỗ nguyên tử theo cận GPU-giờ của job trong cả hai ngân sách, kể cả các việc đang chạy. Giới hạn thời gian chạy để không vượt phần giữ chỗ. Đối chiếu chi phí thực và trả lại phần thừa khi xong. Khi không còn chỗ, báo giới hạn hoặc đưa vào hàng đợi cho kỳ ngân sách sau nếu SLA cho phép.",
       "optionExplanations": {},
-      "takeaways": "Meter GPU thời gian hoặc chi phí ước lượng đã công bố theo request/tenant. Admission dựa vào quota tenant và ngân sách dùng chung, trả trạng thái throttle hoặc xếp batch ưu tiên thấp. Đối chiếu usage thực, thêm guardrail và theo dõi chênh lệch.",
+      "takeaways": "Cộng thời gian sử dụng của từng GPU thành GPU-giờ và ghi theo tenant lẫn toàn hệ thống. Đặt giới hạn tenant thấp hơn ngân sách tổng. Trước khi nhận việc, giữ chỗ nguyên tử theo cận GPU-giờ của job trong cả hai ngân sách, kể cả các việc đang chạy. Giới hạn thời gian chạy để không vượt phần giữ chỗ. Đối chiếu chi phí thực và trả lại phần thừa khi xong. Khi không còn chỗ, báo giới hạn hoặc đưa vào hàng đợi cho kỳ ngân sách sau nếu SLA cho phép.",
       "hints": [],
       "tags": [
         "bank-group:mlops",
@@ -6154,19 +6141,19 @@
         "locator": "batch-05/ci/7"
       },
       "createdAt": "2026-12-11",
-      "version": 1,
+      "version": 2,
       "validationStatus": "Approved",
       "rubric": [
-        "Có accounting toàn hệ thống và theo tenant, cùng tiêu chí admission cụ thể.",
-        "Mô tả cơ chế cạn ngân sách, xử lý công bằng và đối chiếu usage thực."
+        "Có accounting GPU-giờ theo tenant/toàn hệ thống và giới hạn tenant thấp hơn 100 GPU-giờ.",
+        "Admission tính cả phần đã dùng và phần giữ chỗ cho các job đang chạy. Có cách throttle hoặc dời job khi ngân sách không đủ và đối chiếu chi phí thực."
       ],
       "contentHash": "db99cf389fefa659",
       "semanticFingerprint": "8a08231282873dec",
       "review": {
-        "reviewer": "Codex - bien tap noi dung",
-        "date": "2026-12-11T05:00:13.454Z",
+        "reviewer": "Codex - phản biện độc lập",
+        "date": "2026-12-11",
         "method": "editorial",
-        "notes": "Đối chiếu lập luận của đáp án và từng lựa chọn trong đợt biên soạn trực tiếp. Duyệt biên tập."
+        "notes": "Ràng buộc cả phần giữ chỗ của request đang chạy để ngân sách cứng có thể thực thi."
       }
     },
     {
