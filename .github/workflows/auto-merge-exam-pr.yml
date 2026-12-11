@@ -13,7 +13,7 @@ jobs:
   classify-and-enable-auto-merge:
     name: Classify exam-only PR and enable auto-merge
     if: >-
-      github.event.pull_request.draft == false &&
+      vars.ENABLE_EXAM_AUTO_MERGE == 'true' && github.event.pull_request.draft == false &&
       !contains(github.event.pull_request.labels.*.name, 'needs-review') &&
       !contains(github.event.pull_request.labels.*.name, 'do-not-merge')
     runs-on: ubuntu-latest

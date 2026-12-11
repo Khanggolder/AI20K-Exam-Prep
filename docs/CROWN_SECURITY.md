@@ -22,4 +22,4 @@ Mọi mật khẩu từng xuất hiện trong lịch sử repo phải được c
 
 Tên secret: `CROWN_PASSWORD`
 
-Không đặt giá trị vào source, file mẫu môi trường, README, pull request, commit message hoặc log. Workflow GitHub Pages dừng với lỗi nếu secret chưa tồn tại, chạy generator trong job build và chỉ upload `dist/`.
+Không đặt giá trị vào source, file mẫu môi trường, README, pull request, commit message hoặc log. Khi có secret, workflow GitHub Pages chạy generator trong job build và chỉ upload `dist/`. Khi thiếu secret, bản build bỏ cổng Crown và các khu luyện tập khác vẫn khả dụng.
